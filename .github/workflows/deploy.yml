@@ -1,0 +1,27 @@
+name: Restart Pterodactyl Server
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+env:
+  PTERO_API_URL: ${{ secrets.PTERO_API_URL }}
+  PTERO_API_KEY: ${{ secrets.PTERO_API_KEY }}
+  PTERO_SERVER_ID: ${{ secrets.PTERO_SERVER_ID }}
+
+jobs:
+  restart:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Restart server
+        run: |
+          curl -X POST "$PTERO_API_URL/api/client/servers/$PTERO_SERVER_ID/power" \
+            -H "Authorization: Bearer $PTERO_API_KEY" \
+            -H "Accept: application/vnd.pterodactyl.v1+json" \
+            -H "Content-Type: application/json" \
+            -d '{
+              "signal": "restart"
+            }'
