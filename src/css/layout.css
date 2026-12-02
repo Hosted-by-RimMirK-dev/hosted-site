@@ -81,6 +81,11 @@
 	color: var(--color-text);
 }
 
+.main-nav__link[aria-current='page'] {
+	color: var(--color-text);
+	background: var(--color-surface);
+}
+
 .main-nav__link--accent {
 	color: var(--color-accent);
 	border: 0.0625rem solid var(--color-accent);

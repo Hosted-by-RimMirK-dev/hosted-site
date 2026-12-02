@@ -6,7 +6,13 @@ import { copyDir, copyFile, emptyDir, writeText } from './lib/fs.mjs'
 import { loadLocales } from './lib/locales.mjs'
 import { buildMoneyData } from './lib/money-data.mjs'
 import { createEnv } from './lib/render.mjs'
-import { buildAlternates, buildJsonLd, buildRobots, buildSitemap } from './lib/seo.mjs'
+import {
+	buildAlternates,
+	buildJsonLd,
+	buildRimtubJsonLd,
+	buildRobots,
+	buildSitemap,
+} from './lib/seo.mjs'
 import { createTextHelpers } from './lib/text.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
@@ -36,6 +42,30 @@ const lastmod = new Date().toISOString().slice(0, 10)
 const pages = []
 const neededCurrencies = [...new Set(Object.values(configs.currencies.byLanguage).flat())]
 
+const rimtubPath = (language) => `${language.path}rimtub/`
+
+const pageDefinitions = [
+	{
+		key: 'home',
+		template: 'pages/index.njk',
+		getPath: (language) => language.path,
+		getMeta: (locale) => locale.meta,
+		getJsonLd: buildJsonLd,
+		priority: (language) =>
+			language.code === configs.site.defaultLanguage
+				? configs.site.sitemap.homePriority
+				: configs.site.sitemap.defaultPriority,
+	},
+	{
+		key: 'rimtub',
+		template: 'pages/rimtub.njk',
+		getPath: rimtubPath,
+		getMeta: (locale) => locale.rimtub.meta,
+		getJsonLd: buildRimtubJsonLd,
+		priority: () => configs.site.sitemap.rimtubPriority,
+	},
+]
+
 for (const language of configs.site.languages) {
 	const code = language.code
 	const locale = locales[code]
@@ -45,16 +75,6 @@ for (const language of configs.site.languages) {
 	env.addGlobal('rich', (text) => new nunjucks.runtime.SafeString(helpers.rich(text)))
 	env.addGlobal('plain', (text) => helpers.plain(text))
 
-	const canonical = configs.site.domain + language.path
-	const jsonLd = buildJsonLd({
-		site: configs.site,
-		locale,
-		lang: code,
-		canonical,
-		prices: configs.prices,
-		plain: helpers.plain,
-	})
-
 	const priceData = JSON.stringify({
 		base: configs.prices.baseCurrency,
 		apiUrl: configs.currencies.ratesApi,
@@ -63,6 +83,8 @@ for (const language of configs.site.languages) {
 		prices: {
 			monthlyFromCents: money.monthlyFromCents,
 			monthlyToCents: money.monthlyToCents,
+			rimtubDailyCents: money.rimtubDailyCents,
+			rimtubExtraAccountDailyCents: money.rimtubExtraAccountDailyCents,
 		},
 		currencies: configs.currencies.list,
 		rates: configs.rates.rates,
@@ -70,33 +92,51 @@ for (const language of configs.site.languages) {
 		symbolsByLanguage: configs.currencies.symbolsByLanguage,
 	}).replace(/</g, '\\u003c')
 
-	const html = env.render('pages/index.njk', {
-		site: configs.site,
-		locale,
-		lang: code,
-		currentLanguage: language,
-		languageMap: JSON.stringify(
-			Object.fromEntries(configs.site.languages.map((item) => [item.code, item.path]))
-		),
-		canonical,
-		alternates: buildAlternates(configs.site),
-		ogLocales: configs.site.languages,
-		widgets: configs.widgets,
-		partners: configs.partners.partners,
-		money,
-		approxPrices: money.approxPrices,
-		jsonLd,
-		priceData,
-	})
+	for (const definition of pageDefinitions) {
+		const pagePath = definition.getPath(language)
+		const canonical = configs.site.domain + pagePath
+		const jsonLd = definition.getJsonLd({
+			site: configs.site,
+			locale,
+			lang: code,
+			canonical,
+			prices: configs.prices,
+			plain: helpers.plain,
+		})
+		const languagePaths = Object.fromEntries(
+			configs.site.languages.map((item) => [item.code, definition.getPath(item)])
+		)
 
-	const relative =
-		language.path === '/' ? 'index.html' : path.join(language.path.slice(1), 'index.html')
-	writeText(path.join(dist, relative), html)
-	pages.push({ language, relative, money })
+		const html = env.render(definition.template, {
+			site: configs.site,
+			locale,
+			lang: code,
+			currentLanguage: language,
+			pageKey: definition.key,
+			homePath: language.path,
+			rimtubPath: rimtubPath(language),
+			languagePaths,
+			languageMap: JSON.stringify(languagePaths),
+			canonical,
+			alternates: buildAlternates(configs.site, definition.getPath),
+			ogLocales: configs.site.languages,
+			widgets: configs.widgets,
+			partners: configs.partners.partners,
+			meta: definition.getMeta(locale),
+			money,
+			approxPrices: money.approxPrices,
+			jsonLd,
+			priceData,
+		})
+
+		const relative = pagePath === '/' ? 'index.html' : path.join(pagePath.slice(1), 'index.html')
+		writeText(path.join(dist, relative), html)
+		pages.push({ language, key: definition.key, relative, money })
+	}
 }
 
 writeText(path.join(dist, '404.html'), env.render('pages/404.njk', { site: configs.site }))
-writeText(path.join(dist, 'sitemap.xml'), buildSitemap(configs.site, lastmod))
+writeText(path.join(dist, 'sitemap.xml'), buildSitemap(configs.site, lastmod, pageDefinitions))
 writeText(path.join(dist, 'robots.txt'), buildRobots(configs.site))
 
 copyDir(path.join(root, 'src/img'), path.join(dist, 'img'))
@@ -132,8 +172,7 @@ writeText(
 
 console.log('Сборка готова: dist/')
 for (const page of pages) {
-	console.log(
-		`  ${page.language.code.padEnd(3)} ${page.relative.padEnd(16)} ${page.money.priceRange}`
-	)
+	const price = page.key === 'home' ? page.money.priceRange : page.money.rimtubDaily
+	console.log(`  ${page.language.code.padEnd(3)} ${page.relative.padEnd(22)} ${price}`)
 }
 console.log(`  sitemap.xml, robots.txt, 404.html, css/main.css, js/, img/, icons/`)

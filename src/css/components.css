@@ -27,6 +27,17 @@
 	filter: brightness(1.1);
 }
 
+.button--secondary {
+	background: transparent;
+	color: var(--color-accent);
+	border: 0.0625rem solid var(--color-accent);
+}
+
+.button--secondary:hover {
+	background: var(--color-surface);
+	filter: none;
+}
+
 .text-link {
 	color: var(--color-text-muted);
 	font-size: 0.9375rem;
@@ -325,4 +336,41 @@
 .faq-item__answer {
 	padding: 0 1rem;
 	color: var(--color-text-muted);
+}
+
+/* RimTUB */
+.rimtub-promo {
+	margin-top: 1.25rem;
+	padding: 1rem 1.125rem;
+	background: var(--color-surface);
+	border: 0.0625rem solid var(--color-border);
+	border-left: 0.1875rem solid var(--color-accent);
+	border-radius: 0.625rem;
+}
+
+.rimtub-promo__title {
+	margin: 0 0 0.375rem;
+	color: var(--color-accent);
+	font: 700 1rem var(--font-mono);
+}
+
+.rimtub-promo__text {
+	margin: 0 0 0.875rem;
+	color: var(--color-text-soft);
+}
+
+.rimtub-badge {
+	display: inline-block;
+	margin: 0 0 0.75rem;
+	padding: 0.25rem 0.625rem;
+	border: 0.0625rem solid var(--color-accent);
+	border-radius: 0.375rem;
+	color: var(--color-accent);
+	font: 600 0.75rem var(--font-mono);
+}
+
+.pricing__rimtub {
+	margin-top: 1.25rem;
+	padding-top: 1.25rem;
+	border-top: 0.0625rem solid var(--color-border);
 }

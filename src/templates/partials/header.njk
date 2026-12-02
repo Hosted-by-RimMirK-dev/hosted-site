@@ -1,14 +1,14 @@
 <header class="site-header">
 	<div class="page-container">
 		<div class="site-header__top">
-			<a class="site-logo" href="#about">{{ site.brand.prefix }}<span class="site-logo__accent">{{ site.brand.accent }}</span>{{ site.brand.suffix }}</a>
+			<a class="site-logo" href="{{ homePath }}#about">{{ site.brand.prefix }}<span class="site-logo__accent">{{ site.brand.accent }}</span>{{ site.brand.suffix }}</a>
 
 			<div aria-label="{{ locale.ui.langLabel }}" class="language-switcher">
 				{% for item in site.languages %}
 				<a
 					{% if item.code == lang %}aria-current="true"{% endif %}
 					class="language-switcher__link"
-					href="{{ item.path }}"
+					href="{{ languagePaths[item.code] }}"
 					hreflang="{{ item.code }}"
 					lang="{{ item.code }}"
 					>{{ item.label }}</a>
@@ -18,12 +18,13 @@
 
 		<nav aria-label="{{ locale.ui.navLabel }}" class="main-nav">
 			<ul class="main-nav__list">
-				<li><a class="main-nav__link" href="#about">{{ locale.nav.about }}</a></li>
-				<li><a class="main-nav__link" href="#features">{{ locale.nav.features }}</a></li>
-				<li><a class="main-nav__link" href="#audience">{{ locale.nav.audience }}</a></li>
-				<li><a class="main-nav__link" href="#how-it-works">{{ locale.nav.howItWorks }}</a></li>
-				<li><a class="main-nav__link" href="#pricing">{{ locale.nav.pricing }}</a></li>
-				<li><a class="main-nav__link" href="#faq">{{ locale.nav.faq }}</a></li>
+				<li><a class="main-nav__link" href="{{ homePath }}#about">{{ locale.nav.about }}</a></li>
+				<li><a class="main-nav__link" href="{{ homePath }}#features">{{ locale.nav.features }}</a></li>
+				<li><a class="main-nav__link" href="{{ homePath }}#audience">{{ locale.nav.audience }}</a></li>
+				<li><a class="main-nav__link" href="{{ homePath }}#how-it-works">{{ locale.nav.howItWorks }}</a></li>
+				<li><a class="main-nav__link" href="{{ homePath }}#pricing">{{ locale.nav.pricing }}</a></li>
+				<li><a class="main-nav__link" href="{{ homePath }}#faq">{{ locale.nav.faq }}</a></li>
+				<li><a class="main-nav__link" href="{{ rimtubPath }}"{% if pageKey == 'rimtub' %} aria-current="page"{% endif %}>{{ locale.nav.rimtub }}</a></li>
 				<li><a class="main-nav__link main-nav__link--accent" href="{{ site.links.telegram }}" rel="noopener noreferrer" target="_blank">{{ locale.nav.order }}</a></li>
 			</ul>
 		</nav>

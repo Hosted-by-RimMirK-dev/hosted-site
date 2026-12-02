@@ -4,6 +4,11 @@
 			<h1>{{ locale.about.title }}</h1>
 			<p class="hero__text">{{ rich(locale.about.lead) }}</p>
 			<p class="hero__text">{{ rich(locale.about.secondary) }}</p>
+			<div class="rimtub-promo">
+				<p class="rimtub-promo__title">{{ locale.about.rimtubTitle }}</p>
+				<p class="rimtub-promo__text">{{ rich(locale.about.rimtubText) }}</p>
+				<a class="button button--secondary" href="{{ rimtubPath }}">{{ locale.about.rimtubButton }}</a>
+			</div>
 			<div class="button-group">
 				<a class="button" href="{{ site.links.telegram }}" rel="noopener noreferrer" target="_blank"
 					>{{ locale.about.orderButton }}</a

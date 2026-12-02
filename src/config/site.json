@@ -23,16 +23,20 @@
 		"panel": "https://panel.hosted.by.rimmirk.dev",
 		"site": "https://rimmirk.dev",
 		"github": "https://github.com/RimMirK",
-		"trustpilot": "https://www.trustpilot.com/review/hosted.by.rimmirk.dev"
+		"trustpilot": "https://www.trustpilot.com/review/hosted.by.rimmirk.dev",
+		"rimtub": "https://stage.hosted.rimtub.app/",
+		"repository": "https://github.com/Hosted-by-RimMirK-dev/hosted-site",
+		"license": "https://github.com/Hosted-by-RimMirK-dev/hosted-site/blob/main/LICENSE"
 	},
 	"developer": {
-		"enabled": false,
-		"name": "",
-		"url": ""
+		"enabled": true,
+		"name": "KingOffDarkness",
+		"url": "https://t.me/kingoffdarkness"
 	},
 	"sitemap": {
 		"changefreq": "monthly",
 		"defaultPriority": "0.9",
-		"homePriority": "1.0"
+		"homePriority": "1.0",
+		"rimtubPriority": "0.8"
 	}
 }

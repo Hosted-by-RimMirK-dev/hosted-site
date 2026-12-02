@@ -1,0 +1,246 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+<section class="page-section page-section--hero" id="rimtub-hero">
+	<div class="page-container hero">
+		<div class="hero__content">
+			<p class="rimtub-badge">{{ locale.rimtub.hero.badge }}</p>
+			<h1>{{ locale.rimtub.hero.title }}</h1>
+			<p class="hero__text">{{ rich(locale.rimtub.hero.lead) }}</p>
+			<p class="hero__text">{{ rich(locale.rimtub.hero.secondary) }}</p>
+			<div class="button-group">
+				<a class="button" href="{{ site.links.rimtub }}" rel="noopener noreferrer" target="_blank"
+					>{{ locale.rimtub.hero.primaryButton }}</a
+				><a class="text-link" href="{{ site.links.telegram }}" rel="noopener noreferrer" target="_blank"
+					>{{ locale.rimtub.hero.secondaryButton }}</a
+				>
+			</div>
+		</div>
+		<div class="hero__terminal">
+			<div aria-hidden="true" class="terminal-card">
+				<div class="terminal-card__bar">
+					<span class="terminal-card__dot"></span>
+					<span class="terminal-card__dot"></span>
+					<span class="terminal-card__dot"></span>
+				</div>
+				<div class="terminal-card__body">
+					<span class="terminal-card__prompt">$</span> rimtub --hosted<br />
+					{% for line in locale.rimtub.hero.terminal %}
+						<span class="terminal-card__status">ok</span> {{ line }}<br />
+					{% endfor %}
+					<span class="terminal-card__prompt">$</span> <span class="terminal-card__status">_</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-features">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/features</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.rimtub.features.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.rimtub.features.title }}
+				</h2>
+				<div class="content-columns">
+					{% for item in locale.rimtub.features.items %}
+						<div class="feature-item">
+							<h3 class="feature-item__title">{{ item.title }}</h3>
+							<p class="feature-item__text">{{ rich(item.text) }}</p>
+						</div>
+					{% endfor %}
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-how-it-works">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/how-it-works</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.rimtub.howItWorks.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.rimtub.howItWorks.title }}
+				</h2>
+				<ol class="steps-list">
+					{% for item in locale.rimtub.howItWorks.steps %}
+						<li class="steps-list__item">{{ rich(item.text) }}</li>
+					{% endfor %}
+				</ol>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-pricing">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/pricing</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.rimtub.pricing.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.rimtub.pricing.title }}
+				</h2>
+				<div class="content-columns">
+					<div class="info-card">
+						<p class="info-card__price">{{ money.rimtubDaily }}</p>
+						<p class="pricing__monthly-label">{{ locale.rimtub.pricing.dailyLabel }}</p>
+						<p class="pricing__note">{{ rich(locale.rimtub.pricing.extra) }}</p>
+						<p class="pricing__text">{{ rich(locale.rimtub.pricing.note) }}</p>
+						<div class="button-group button-group--compact">
+							<a
+								class="button"
+								href="{{ site.links.rimtub }}"
+								rel="noopener noreferrer"
+								target="_blank"
+								>{{ locale.rimtub.pricing.button }}</a
+							>
+						</div>
+					</div>
+					<div class="pricing__details">
+						<h3>{{ locale.rimtub.included.title }}</h3>
+						<ul class="check-list">
+							{% for item in locale.rimtub.included.items %}
+								<li class="check-list__item">{{ rich(item.text) }}</li>
+							{% endfor %}
+						</ul>
+						<p class="pricing__details-text">{{ rich(locale.rimtub.included.note) }}</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-security">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/security</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.rimtub.security.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.rimtub.security.title }}
+				</h2>
+				<div class="content-columns">
+					{% for item in locale.rimtub.security.items %}
+						<div class="security__item">
+							<h3>{{ item.title }}</h3>
+							<p class="security__text">{{ rich(item.text) }}</p>
+						</div>
+					{% endfor %}
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-terms">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/terms</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.rimtub.terms.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.rimtub.terms.title }}
+				</h2>
+				<p class="terms__text">{{ rich(locale.rimtub.terms.text) }}</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-faq">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/faq</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.rimtub.faq.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.rimtub.faq.title }}
+				</h2>
+				{% for item in locale.rimtub.faq.items %}
+					<details class="faq-item">
+						<summary class="faq-item__question">{{ item.question }}</summary>
+						<p class="faq-item__answer">{{ rich(item.answer) }}</p>
+					</details>
+				{% endfor %}
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-cta">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/start</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.rimtub.cta.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.rimtub.cta.title }}
+				</h2>
+				<p class="terms__text">{{ rich(locale.rimtub.cta.text) }}</p>
+				<div class="button-group">
+					<a class="button" href="{{ site.links.rimtub }}" rel="noopener noreferrer" target="_blank"
+						>{{ locale.rimtub.cta.button }}</a
+					><a class="text-link" href="{{ site.links.telegram }}" rel="noopener noreferrer" target="_blank"
+						>{{ locale.rimtub.cta.secondaryButton }}</a
+					>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+{% endblock %}

@@ -1,8 +1,8 @@
 <meta charset="utf-8" />
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
-<title>{{ plain(locale.meta.title) }}</title>
-<meta content="{{ plain(locale.meta.description) }}" name="description" />
-<meta content="{{ plain(locale.meta.keywords) }}" name="keywords" />
+<title>{{ plain(meta.title) }}</title>
+<meta content="{{ plain(meta.description) }}" name="description" />
+<meta content="{{ plain(meta.keywords) }}" name="keywords" />
 <meta content="{{ site.author }}" name="author" />
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots" />
 <meta content="index, follow, max-image-preview:large, max-snippet:-1" name="googlebot" />
@@ -28,8 +28,8 @@
 <meta content="website" property="og:type" />
 <meta content="{{ site.name }}" property="og:site_name" />
 <meta content="{{ canonical }}" property="og:url" />
-<meta content="{{ plain(locale.meta.ogTitle) }}" property="og:title" />
-<meta content="{{ plain(locale.meta.ogDescription) }}" property="og:description" />
+<meta content="{{ plain(meta.ogTitle) }}" property="og:title" />
+<meta content="{{ plain(meta.ogDescription) }}" property="og:description" />
 <meta content="{{ currentLanguage.ogLocale }}" property="og:locale" />
 {% for item in ogLocales %}
 {% if item.code != lang %}
@@ -41,13 +41,13 @@
 <meta content="image/png" property="og:image:type" />
 <meta content="512" property="og:image:width" />
 <meta content="512" property="og:image:height" />
-<meta content="{{ plain(locale.meta.ogImageAlt) }}" property="og:image:alt" />
+<meta content="{{ plain(meta.ogImageAlt) }}" property="og:image:alt" />
 
 <meta content="summary" name="twitter:card" />
-<meta content="{{ plain(locale.meta.twitterTitle) }}" name="twitter:title" />
-<meta content="{{ plain(locale.meta.twitterDescription) }}" name="twitter:description" />
+<meta content="{{ plain(meta.twitterTitle) }}" name="twitter:title" />
+<meta content="{{ plain(meta.twitterDescription) }}" name="twitter:description" />
 <meta content="{{ site.domain }}{{ site.ogImage }}" name="twitter:image" />
-<meta content="{{ plain(locale.meta.twitterImageAlt) }}" name="twitter:image:alt" />
+<meta content="{{ plain(meta.twitterImageAlt) }}" name="twitter:image:alt" />
 
 <link href="/favicon.ico" rel="icon" sizes="any" />
 <link href="/favicon.svg" rel="icon" type="image/svg+xml" />

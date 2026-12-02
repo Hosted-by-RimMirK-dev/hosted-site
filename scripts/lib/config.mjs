@@ -65,7 +65,13 @@ export function validateConfigs(configs) {
 		}
 	}
 
-	for (const key of ['monthlyFrom', 'monthlyTo', 'subdomainPrice']) {
+	for (const key of [
+		'monthlyFrom',
+		'monthlyTo',
+		'subdomainPrice',
+		'rimtubDaily',
+		'rimtubExtraAccountDaily',
+	]) {
 		if (!Number.isFinite(prices[key]) || prices[key] < 0) {
 			errors.push(`prices.json: ${key} должен быть неотрицательным числом`)
 		}
@@ -73,6 +79,10 @@ export function validateConfigs(configs) {
 
 	if (prices.monthlyFrom > prices.monthlyTo) {
 		errors.push('prices.json: monthlyFrom больше monthlyTo')
+	}
+
+	if (!site.sitemap.rimtubPriority) {
+		errors.push('site.json: sitemap.rimtubPriority не заполнен')
 	}
 
 	for (const partner of partners.partners) {
@@ -99,7 +109,16 @@ export function validateConfigs(configs) {
 		errors.push('site.json: developer.enabled = true, но name или url пустые')
 	}
 
-	for (const key of ['telegram', 'panel', 'site', 'github', 'trustpilot']) {
+	for (const key of [
+		'telegram',
+		'panel',
+		'site',
+		'github',
+		'trustpilot',
+		'rimtub',
+		'repository',
+		'license',
+	]) {
 		if (!site.links[key]) errors.push(`site.json: links.${key} не заполнен`)
 	}
 

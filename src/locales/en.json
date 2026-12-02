@@ -27,14 +27,18 @@
 		"howItWorks": "Getting started",
 		"pricing": "Pricing",
 		"faq": "FAQ",
-		"order": "Order hosting"
+		"order": "Order hosting",
+		"rimtub": "RimTUB"
 	},
 	"about": {
 		"title": "Affordable hosting for your projects",
 		"lead": "Have a project but don't know where to run it? Or maybe a client received a website or a bot and now has no idea what to do with it? I host small projects on my own hosting: websites, APIs, Telegram bots, and other apps. You discuss the task with me, and after setup you get access to the panel and can manage the project yourself.",
 		"secondary": "This is a small personal service for developers, students, and people who need to launch their own project without renting a full-fledged VPS. We work directly, with no sales department and no tickets.",
 		"orderButton": "Order hosting",
-		"panelLink": "Pterodactyl client panel"
+		"panelLink": "Pterodactyl client panel",
+		"rimtubTitle": "RimTUB Hosted",
+		"rimtubText": "A separate service: native hosting for RimTUB. Launch takes a couple of minutes, and you enter the settings yourself in the panel — no need to share passwords or tokens with me.",
+		"rimtubButton": "More about RimTUB"
 	},
 	"summary": {
 		"title": "At a glance",
@@ -128,6 +132,10 @@
 			{
 				"id": "stack-6",
 				"text": "Game servers - by separate arrangement and more expensive due to resource requirements"
+			},
+			{
+				"id": "stack-7",
+				"text": "RimTUB — Telegram userbot (separate service)"
 			}
 		],
 		"note": "Other stacks can be discussed too. A suitable Pterodactyl template (Egg) is required to run a project."
@@ -159,6 +167,10 @@
 			{
 				"id": "good-6",
 				"text": "Don't want to administer a VPS yourself"
+			},
+			{
+				"id": "good-7",
+				"text": "Want to run RimTUB without setting up a server manually"
 			}
 		],
 		"badTitle": "Not a good fit if you need",
@@ -221,7 +233,10 @@
 		"domainTitle": "Domain name",
 		"domainText": "You can use your own domain or take a hosted.by.rimmirk.dev subdomain for about {{subdomainPrice}} per month. SSL/TLS is included in the price for the subdomain. If you don't need a domain, you can skip this.",
 		"paymentTitle": "Payment",
-		"paymentText": "Orders and balance top-ups go through me in Telegram; the terms and available payment methods are agreed before launch. After that, you can manage the server and the rental yourself in the billing panel, with rentals available from 1 day."
+		"paymentText": "Orders and balance top-ups go through me in Telegram; the terms and available payment methods are agreed before launch. After that, you can manage the server and the rental yourself in the billing panel, with rentals available from 1 day.",
+		"rimtubTitle": "RimTUB Hosted",
+		"rimtubText": "A separate service for RimTUB: from {{rimtubDaily}} per day per account, {{rimtubExtraAccountDaily}} per day for each extra account. Terms and launch details are on the dedicated page.",
+		"rimtubLink": "More about RimTUB"
 	},
 	"terms": {
 		"title": "Terms of service",
@@ -240,6 +255,11 @@
 				"id": "term-3",
 				"title": "Restrictions",
 				"text": "I don't host spam, phishing, malware, **casinos**, illegal projects, and anything in a gray area. Project source code is checked with special software. If a project's purpose might raise questions, it's better to discuss it before ordering."
+			},
+			{
+				"id": "term-4",
+				"title": "RimTUB",
+				"text": "Separate terms apply to RimTUB. They are described on the RimTUB Hosted page."
 			}
 		]
 	},
@@ -255,6 +275,11 @@
 				"id": "security-2",
 				"title": "Server location",
 				"text": "Ask me directly about the server location and available infrastructure. Client panel address: {{panel}}."
+			},
+			{
+				"id": "security-3",
+				"title": "RimTUB access",
+				"text": "You enter all RimTUB settings, phone numbers, passwords and tokens yourself through a convenient form in the control panel. You do not need to send them to me."
 			}
 		]
 	},
@@ -263,7 +288,8 @@
 		"text1": "I'm a Python developer, mostly working on Telegram bots and userbots. ALL my projects run on this hosting, including this website. If you're reading this page, bingo: the hosting is already working and showing it in practice. I don't disclose client projects.",
 		"text2": "Direct contact via Telegram: {{telegram}}. You can write in any language. I reply ASAP, as soon as I see your message.",
 		"links": "{{site}} {{github}}",
-		"note": "Detailed information about me and my projects is available on my website, on GitHub, and in the channel pinned in my Telegram profile."
+		"note": "Detailed information about me and my projects is available on my website, on GitHub, and in the channel pinned in my Telegram profile.",
+		"rimtub": "I am also the developer of RimTUB — the project that has a dedicated hosting service here."
 	},
 	"faq": {
 		"title": "Frequently asked questions",
@@ -361,6 +387,183 @@
 		"partners": {
 			"mranuke": "Payment partner in Russia:"
 		},
-		"developerLabel": "Website development:"
+		"developerLabel": "Website development:",
+		"openSource": "Open source:",
+		"license": "License:"
+	},
+	"rimtub": {
+		"meta": {
+			"title": "RimTUB Hosted — hosting for RimTUB | hosted.by.rimmirk.dev",
+			"description": "Native hosting for RimTUB: launch in minutes, Docker isolation and a clear panel. You enter settings, phone numbers and tokens yourself — no need to share them.",
+			"keywords": "RimTUB, RimTUB Hosted, RimTUB hosting, userbot hosting, Telegram userbot, Pterodactyl, Docker",
+			"ogTitle": "RimTUB Hosted — native hosting for RimTUB",
+			"ogDescription": "Launch RimTUB in minutes: Docker isolation, a clear panel and settings you enter yourself.",
+			"ogImageAlt": "RimTUB Hosted on hosted.by.rimmirk.dev",
+			"twitterTitle": "RimTUB Hosted — native hosting for RimTUB",
+			"twitterDescription": "Launch RimTUB in minutes: Docker isolation, a clear panel and settings you enter yourself.",
+			"twitterImageAlt": "RimTUB Hosted on hosted.by.rimmirk.dev"
+		},
+		"jsonLd": {
+			"serviceName": "RimTUB Hosted",
+			"serviceDescription": "Native hosting for RimTUB: a dedicated Docker container, a clear panel and self-service access setup.",
+			"offerDescription": "One day of RimTUB hosting with one Telegram account"
+		},
+		"hero": {
+			"badge": "RimTUB Hosted",
+			"title": "Native hosting for RimTUB",
+			"lead": "RimTUB Hosted is a separate service for those who need RimTUB specifically. Launch takes a couple of minutes: you get panel access, fill in the settings and start your userbot.",
+			"secondary": "No need to rent a VPS, prepare a server manually or deal with the console. Everything is managed through a clear Pterodactyl panel.",
+			"primaryButton": "Go to RimTUB Hosted",
+			"secondaryButton": "Discuss launch",
+			"terminal": ["native environment", "docker container", "panel access", "credentials by you"]
+		},
+		"features": {
+			"title": "Why RimTUB Hosted",
+			"items": [
+				{
+					"id": "rimtub-feature-1",
+					"title": "Native hosting",
+					"text": "RimTUB Hosted is hosting prepared specifically for RimTUB. You do not need to find a suitable template or build the environment manually: the container is already configured to run the userbot."
+				},
+				{
+					"id": "rimtub-feature-2",
+					"title": "Docker isolation",
+					"text": "Each RimTUB runs in its own Docker container. It has its own files, processes and resources, so projects do not interfere with each other."
+				},
+				{
+					"id": "rimtub-feature-3",
+					"title": "Clear panel",
+					"text": "Management goes through Pterodactyl: start, stop, console, files and settings in one interface. You do not have to type console commands."
+				},
+				{
+					"id": "rimtub-feature-4",
+					"title": "Developer support",
+					"text": "RimTUB is my project, so help with launch and setup comes from the person who knows it inside out."
+				}
+			]
+		},
+		"howItWorks": {
+			"title": "How it works",
+			"steps": [
+				{
+					"id": "rimtub-step-1",
+					"text": "Message me on Telegram and briefly describe that you want to run RimTUB."
+				},
+				{
+					"id": "rimtub-step-2",
+					"text": "I prepare a separate container and give you access to the Pterodactyl panel."
+				},
+				{
+					"id": "rimtub-step-3",
+					"text": "In the panel, open RimTUB and fill in the settings form: phone number, bot token and other parameters."
+				},
+				{
+					"id": "rimtub-step-4",
+					"text": "You enter passwords, phone numbers and tokens yourself. You do not need to send them to me."
+				},
+				{
+					"id": "rimtub-step-5",
+					"text": "Start the container and authorize in Telegram using the code from the console. Your userbot is ready."
+				}
+			]
+		},
+		"included": {
+			"title": "What is included",
+			"items": [
+				{
+					"id": "rimtub-included-1",
+					"text": "One Telegram account for RimTUB"
+				},
+				{
+					"id": "rimtub-included-2",
+					"text": "300 MB RAM and 300 MB disk space"
+				},
+				{
+					"id": "rimtub-included-3",
+					"text": "A dedicated Docker container"
+				},
+				{
+					"id": "rimtub-included-4",
+					"text": "Access to the Pterodactyl panel"
+				},
+				{
+					"id": "rimtub-included-5",
+					"text": "Help with launch and setup"
+				}
+			],
+			"note": "If you need more accounts or resources, we can discuss it separately."
+		},
+		"pricing": {
+			"title": "Pricing",
+			"dailyLabel": "per day for one Telegram account",
+			"extra": "+ {{rimtubExtraAccountDaily}} per day for each extra account",
+			"note": "Billed daily through your balance. We will agree on the exact price and available payment methods before launch.",
+			"button": "Go to RimTUB Hosted"
+		},
+		"security": {
+			"title": "Security and access",
+			"items": [
+				{
+					"id": "rimtub-security-1",
+					"title": "You enter the data yourself",
+					"text": "You enter all settings, phone numbers, passwords and tokens through a convenient form in the control panel. You do not need to send them to me."
+				},
+				{
+					"id": "rimtub-security-2",
+					"title": "Separate environment",
+					"text": "RimTUB runs in its own Docker container and has no access to other projects or files on the server."
+				},
+				{
+					"id": "rimtub-security-3",
+					"title": "Access only for you",
+					"text": "Panel access is issued personally. Your account password and tokens stay with you — I do not store or request them."
+				}
+			]
+		},
+		"terms": {
+			"title": "Terms",
+			"text": "Separate terms apply to RimTUB. You review them before launch and can ask questions. The general hosting terms on this site also apply."
+		},
+		"faq": {
+			"title": "RimTUB FAQ",
+			"items": [
+				{
+					"id": "rimtub-q1",
+					"question": "What is RimTUB Hosted?",
+					"answer": "It is a separate hosting service for RimTUB: a ready Docker container and a control panel where you configure and launch the userbot yourself."
+				},
+				{
+					"id": "rimtub-q2",
+					"question": "Do I need to give you my password or phone number?",
+					"answer": "No. You enter phone numbers, passwords and tokens yourself in the settings form in the panel. You do not need to send this data to me."
+				},
+				{
+					"id": "rimtub-q3",
+					"question": "How much does RimTUB Hosted cost?",
+					"answer": "{{rimtubDaily}} per day for one Telegram account and {{rimtubExtraAccountDaily}} per day for each extra account. We will agree on the exact terms before launch."
+				},
+				{
+					"id": "rimtub-q4",
+					"question": "How many resources are included?",
+					"answer": "By default, 300 MB RAM and 300 MB disk. That is enough for several accounts; if you need more, we will discuss it separately."
+				},
+				{
+					"id": "rimtub-q5",
+					"question": "Can I run multiple accounts?",
+					"answer": "Yes. Each extra account is paid separately and configured in the same panel."
+				},
+				{
+					"id": "rimtub-q6",
+					"question": "Is this the official RimTUB hosting?",
+					"answer": "This is a separate hosting service that I prepared for RimTUB as the project developer. It is not affiliated with other services and runs on my server."
+				}
+			]
+		},
+		"cta": {
+			"title": "Ready to launch RimTUB?",
+			"text": "Message me on Telegram or go to the RimTUB Hosted website — we will discuss launch, resources and terms.",
+			"button": "Go to RimTUB Hosted",
+			"secondaryButton": "Message on Telegram"
+		}
 	}
 }

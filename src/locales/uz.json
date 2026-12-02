@@ -27,14 +27,18 @@
 		"howItWorks": "Qanday boshlash",
 		"pricing": "Narxi",
 		"faq": "Savollar",
-		"order": "Hosting buyurtma qilish"
+		"order": "Hosting buyurtma qilish",
+		"rimtub": "RimTUB"
 	},
 	"about": {
 		"title": "Loyihalaringiz uchun arzon hosting",
 		"lead": "Loyihangiz tayyor, lekin uni qayerda ishga tushirishni bilmayapsizmi? Yoki buyurtmachi sayt yoki bot olib, endi u bilan nima qilishni bilmay qoldimi? Men kichik loyihalarni oʻz hostingimda joylashtiraman: saytlar, API, Telegram-botlar va boshqa ilovalar. Vazifani men bilan muhokama qilasiz, sozlashdan keyin esa panelga kirish huquqini olasiz va loyihani mustaqil boshqara olasiz.",
 		"secondary": "Bu dasturchilar, talabalar va toʻliq VPS ijaraga olmasdan oʻz loyihasini ishga tushirishi kerak boʻlgan odamlar uchun kichik shaxsiy xizmat. Bevosita ishlaymiz, savdo boʻlimisiz va tiketlarsiz.",
 		"orderButton": "Hosting buyurtma qilish",
-		"panelLink": "Mijozlar uchun Pterodactyl paneli"
+		"panelLink": "Mijozlar uchun Pterodactyl paneli",
+		"rimtubTitle": "RimTUB Hosted",
+		"rimtubText": "Alohida xizmat: RimTUB uchun nativ hosting. Ishga tushirish bir necha daqiqa oladi, sozlamalarni panelda o'zingiz kiritasiz — parollar va tokenlarni menga yuborish shart emas.",
+		"rimtubButton": "RimTUB haqida batafsil"
 	},
 	"summary": {
 		"title": "Qisqacha asosiy narsalar",
@@ -128,6 +132,10 @@
 			{
 				"id": "stack-6",
 				"text": "Oʻyin serverlari - alohida muhokama asosida va resurs talablari tufayli qimmatroq"
+			},
+			{
+				"id": "stack-7",
+				"text": "RimTUB — Telegram userbot (alohida xizmat)"
 			}
 		],
 		"note": "Boshqa texnologiyalarni ham muhokama qilish mumkin. Ishga tushirish uchun mos Pterodactyl shabloni (Egg) kerak."
@@ -159,6 +167,10 @@
 			{
 				"id": "good-6",
 				"text": "VPS’ni mustaqil administratorlik qilishni xohlamaysiz"
+			},
+			{
+				"id": "good-7",
+				"text": "RimTUBni serverni qo'lda sozlamasdan ishga tushirmoqchisiz"
 			}
 		],
 		"badTitle": "Quyidagilar kerak boʻlsa, mos kelmaydi",
@@ -221,7 +233,10 @@
 		"domainTitle": "Sayt manzili",
 		"domainText": "Oʻz domeningizdan foydalanishingiz yoki hosted.by.rimmirk.dev subdomenini oyiga taxminan {{subdomainPrice}} ga olishingiz mumkin. Subdomen uchun SSL/TLS narxga kiritilgan. Agar domen kerak boʻlmasa, bu bandni oʻtkazib yuborishingiz mumkin.",
 		"paymentTitle": "Toʻlov",
-		"paymentText": "Buyurtma berish va balansni toʻldirish Telegramda men orqali amalga oshiriladi, shartlar va mavjud toʻlov usullarini ishga tushirishdan oldin kelishamiz. Keyin server va ijarani billing-panelda mustaqil boshqarishingiz mumkin, ijara 1 kundan boshlab mavjud."
+		"paymentText": "Buyurtma berish va balansni toʻldirish Telegramda men orqali amalga oshiriladi, shartlar va mavjud toʻlov usullarini ishga tushirishdan oldin kelishamiz. Keyin server va ijarani billing-panelda mustaqil boshqarishingiz mumkin, ijara 1 kundan boshlab mavjud.",
+		"rimtubTitle": "RimTUB Hosted",
+		"rimtubText": "RimTUB uchun alohida xizmat: akkaunt uchun kuniga {{rimtubDaily}}dan, qo'shimcha akkaunt uchun kuniga {{rimtubExtraAccountDaily}}. Shartlar va ishga tushirish alohida sahifada.",
+		"rimtubLink": "RimTUB haqida batafsil"
 	},
 	"terms": {
 		"title": "Ish shartlari",
@@ -240,6 +255,11 @@
 				"id": "term-3",
 				"title": "Cheklovlar",
 				"text": "Spam, fishing, zararli dasturiy ta’minot, **kazino**, noqonuniy loyihalar va kulrang zonadagi narsalarni joylashtirmayman. Loyihalarning manba kodi maxsus dasturiy ta’minot yordamida tekshiriladi. Agar loyihaning vazifasi savol tugʻdirishi mumkin boʻlsa, uni buyurtmadan oldin muhokama qilgan ma’qul."
+			},
+			{
+				"id": "term-4",
+				"title": "RimTUB",
+				"text": "RimTUB uchun alohida foydalanish shartlari amal qiladi. Ular RimTUB Hosted sahifasida tavsiflangan."
 			}
 		]
 	},
@@ -255,6 +275,11 @@
 				"id": "security-2",
 				"title": "Joylashuv",
 				"text": "Server joylashuvi va mavjud infratuzilmani shaxsan aniqlashtiring. Mijozlar uchun panel manzili: {{panel}}."
+			},
+			{
+				"id": "security-3",
+				"title": "RimTUB kirish ma'lumotlari",
+				"text": "RimTUB uchun barcha sozlamalar, telefon raqamlari, parollar va tokenlarni boshqaruv panelidagi qulay forma orqali o'zingiz kiritasiz. Ularni menga aytish shart emas."
 			}
 		]
 	},
@@ -263,7 +288,8 @@
 		"text1": "Men Python-dasturchiman, asosan Telegram-botlar va userbotlar bilan shugʻullanaman. Shu hostingda BARCHA loyihalarim ishlaydi, shu jumladan ushbu sayt ham. Agar siz ushbu sahifani oʻqiyotgan boʻlsangiz, bingo: hosting allaqachon ishlayapti va buni amalda koʻrsatib turibdi. Mijozlar loyihalarini oshkor qilmayman.",
 		"text2": "Toʻgʻridan-toʻgʻri Telegram orqali aloqa: {{telegram}}. Istalgan tilda yozishingiz mumkin. Xabarni koʻrishim bilan imkon qadar tez javob beraman.",
 		"links": "{{site}} {{github}}",
-		"note": "Men va loyihalarim haqida batafsil ma’lumot saytda, GitHub’da va Telegram profilimga mahkamlangan kanalda bor."
+		"note": "Men va loyihalarim haqida batafsil ma’lumot saytda, GitHub’da va Telegram profilimga mahkamlangan kanalda bor.",
+		"rimtub": "Men ham RimTUB dasturchisiman — bu loyiha uchun shu yerda alohida hosting xizmati mavjud."
 	},
 	"faq": {
 		"title": "Koʻp beriladigan savollar",
@@ -361,6 +387,188 @@
 		"partners": {
 			"mranuke": "Rossiyadagi toʻlov boʻyicha hamkor:"
 		},
-		"developerLabel": "Sayt ishlab chiqish:"
+		"developerLabel": "Sayt ishlab chiqish:",
+		"openSource": "Ochiq kod:",
+		"license": "Litsenziya:"
+	},
+	"rimtub": {
+		"meta": {
+			"title": "RimTUB Hosted — RimTUB uchun hosting | hosted.by.rimmirk.dev",
+			"description": "RimTUB uchun nativ hosting: bir necha daqiqada ishga tushirish, Docker izolyatsiyasi va tushunarli panel. Sozlamalar, telefon raqamlari va tokenlarni o'zingiz kiritasiz — ularni berish shart emas.",
+			"keywords": "RimTUB, RimTUB Hosted, RimTUB hosting, userbot hosting, Telegram userbot, Pterodactyl, Docker",
+			"ogTitle": "RimTUB Hosted — RimTUB uchun nativ hosting",
+			"ogDescription": "RimTUBni bir necha daqiqada ishga tushiring: Docker izolyatsiyasi, tushunarli panel va o'zingiz kiritadigan sozlamalar.",
+			"ogImageAlt": "RimTUB Hosted hosted.by.rimmirk.dev hostingida",
+			"twitterTitle": "RimTUB Hosted — RimTUB uchun nativ hosting",
+			"twitterDescription": "RimTUBni bir necha daqiqada ishga tushiring: Docker izolyatsiyasi, tushunarli panel va o'zingiz kiritadigan sozlamalar.",
+			"twitterImageAlt": "RimTUB Hosted hosted.by.rimmirk.dev hostingida"
+		},
+		"jsonLd": {
+			"serviceName": "RimTUB Hosted",
+			"serviceDescription": "RimTUB uchun nativ hosting: alohida Docker konteyneri, tushunarli panel va kirish ma'lumotlarini o'zingiz sozlash.",
+			"offerDescription": "Bitta Telegram akkaunti bilan RimTUB hostingining bir kuni"
+		},
+		"hero": {
+			"badge": "RimTUB Hosted",
+			"title": "RimTUB uchun nativ hosting",
+			"lead": "RimTUB Hosted — aynan RimTUB kerak boʻlganlar uchun alohida xizmat. Ishga tushirish bir necha daqiqa oladi: panelga kirish olasiz, sozlamalarni toʻldirib, userbotni ishga tushirasiz.",
+			"secondary": "VPS ijaraga olish, serverni qo'lda tayyorlash va konsol bilan shug'ullanish shart emas. Barcha boshqaruv Pterodactyl panelida.",
+			"primaryButton": "RimTUB Hostedga o'tish",
+			"secondaryButton": "Ishga tushirishni muhokama qilish",
+			"terminal": [
+				"nativ muhit",
+				"Docker konteyneri",
+				"panelga kirish",
+				"ma'lumotlarni o'zingiz kiritasiz"
+			]
+		},
+		"features": {
+			"title": "Nega RimTUB Hosted",
+			"items": [
+				{
+					"id": "rimtub-feature-1",
+					"title": "Nativ hosting",
+					"text": "RimTUB Hosted — RimTUB uchun maxsus tayyorlangan hosting. Mos shablon izlash va muhitni qo'lda yig'ish shart emas: konteyner userbotni ishga tushirishga sozlangan."
+				},
+				{
+					"id": "rimtub-feature-2",
+					"title": "Docker izolyatsiyasi",
+					"text": "Har bir RimTUB alohida Docker konteynerida ishlaydi. Uning o'z fayllari, jarayonlari va resurslari bor, shuning uchun loyihalar bir-biriga xalaqit bermaydi."
+				},
+				{
+					"id": "rimtub-feature-3",
+					"title": "Tushunarli panel",
+					"text": "Boshqaruv Pterodactyl orqali amalga oshiriladi: ishga tushirish, to'xtatish, konsol, fayllar va sozlamalar bitta interfeysda. Konsolga buyruq yozish shart emas."
+				},
+				{
+					"id": "rimtub-feature-4",
+					"title": "Dasturchi qo'llab-quvvatlashi",
+					"text": "RimTUB — mening loyiham, shuning uchun ishga tushirish va sozlash bo'yicha yordam uni ichidan biladigan odamdan keladi."
+				}
+			]
+		},
+		"howItWorks": {
+			"title": "Bu qanday ishlaydi",
+			"steps": [
+				{
+					"id": "rimtub-step-1",
+					"text": "Telegramga yozing va RimTUBni ishga tushirmoqchi ekaningizni qisqacha ayting."
+				},
+				{
+					"id": "rimtub-step-2",
+					"text": "Men alohida konteyner tayyorlab, Pterodactyl paneliga kirish beraman."
+				},
+				{
+					"id": "rimtub-step-3",
+					"text": "Panelda RimTUBni oching va sozlamalar formasini to'ldiring: telefon raqami, bot tokeni va boshqa parametrlar."
+				},
+				{
+					"id": "rimtub-step-4",
+					"text": "Parollar, telefon raqamlari va tokenlarni o'zingiz kiritasiz. Ularni menga aytish shart emas."
+				},
+				{
+					"id": "rimtub-step-5",
+					"text": "Konteynerni ishga tushiring va konsoldagi kod orqali Telegramda avtorizatsiyadan o'ting. Shundan so'ng userbot ishlashga tayyor."
+				}
+			]
+		},
+		"included": {
+			"title": "Nimalar kiradi",
+			"items": [
+				{
+					"id": "rimtub-included-1",
+					"text": "RimTUB uchun bitta Telegram akkaunti"
+				},
+				{
+					"id": "rimtub-included-2",
+					"text": "300 MB RAM va 300 MB disk maydoni"
+				},
+				{
+					"id": "rimtub-included-3",
+					"text": "Alohida Docker konteyneri"
+				},
+				{
+					"id": "rimtub-included-4",
+					"text": "Pterodactyl paneliga kirish"
+				},
+				{
+					"id": "rimtub-included-5",
+					"text": "Ishga tushirish va sozlashda yordam"
+				}
+			],
+			"note": "Agar ko'proq akkaunt yoki resurs kerak bo'lsa, buni alohida muhokama qilish mumkin."
+		},
+		"pricing": {
+			"title": "Narx",
+			"dailyLabel": "bitta Telegram akkaunti uchun kuniga",
+			"extra": "+ har bir qo'shimcha akkaunt uchun kuniga {{rimtubExtraAccountDaily}}",
+			"note": "To'lov har kuni balans orqali amalga oshiriladi. Aniq narx va mavjud to'lov usullarini ishga tushirishdan oldin kelishamiz.",
+			"button": "RimTUB Hostedga o'tish"
+		},
+		"security": {
+			"title": "Xavfsizlik va kirish ma'lumotlari",
+			"items": [
+				{
+					"id": "rimtub-security-1",
+					"title": "Ma'lumotlarni o'zingiz kiritasiz",
+					"text": "Barcha sozlamalar, telefon raqamlari, parollar va tokenlarni boshqaruv panelidagi qulay forma orqali o'zingiz kiritasiz. Ularni menga aytish shart emas."
+				},
+				{
+					"id": "rimtub-security-2",
+					"title": "Alohida muhit",
+					"text": "RimTUB o'z Docker konteynerida ishlaydi va serverdagi boshqa loyihalar hamda fayllarga kira olmaydi."
+				},
+				{
+					"id": "rimtub-security-3",
+					"title": "Kirish faqat sizda",
+					"text": "Panelga kirish shaxsan beriladi. Akkaunt paroli va tokenlar sizda qoladi — men ularni saqlamayman va so'ramayman."
+				}
+			]
+		},
+		"terms": {
+			"title": "Shartlar",
+			"text": "RimTUB uchun alohida foydalanish shartlari amal qiladi. Ishga tushirishdan oldin ular bilan tanishasiz va savol berishingiz mumkin. Ushbu saytdagi umumiy hosting shartlari ham amal qiladi."
+		},
+		"faq": {
+			"title": "RimTUB haqida savollar",
+			"items": [
+				{
+					"id": "rimtub-q1",
+					"question": "RimTUB Hosted nima?",
+					"answer": "Bu RimTUB uchun alohida hosting xizmati: tayyor Docker konteyneri va userbotni o'zingiz sozlab, ishga tushiradigan boshqaruv paneli."
+				},
+				{
+					"id": "rimtub-q2",
+					"question": "Parol yoki telefon raqamimni berishim kerakmi?",
+					"answer": "Yo'q. Telefon raqamlari, parollar va tokenlarni paneldagi sozlamalar formasida o'zingiz kiritasiz. Bu ma'lumotlarni menga aytish shart emas."
+				},
+				{
+					"id": "rimtub-q3",
+					"question": "RimTUB Hosted qancha turadi?",
+					"answer": "Bitta Telegram akkaunti uchun kuniga {{rimtubDaily}} va har bir qo'shimcha akkaunt uchun kuniga {{rimtubExtraAccountDaily}}. Aniq shartlarni ishga tushirishdan oldin kelishamiz."
+				},
+				{
+					"id": "rimtub-q4",
+					"question": "Qancha resurs ajratiladi?",
+					"answer": "Asosan — 300 MB RAM va 300 MB disk. Bu bir nechta akkauntga yetadi; ko'proq kerak bo'lsa, alohida muhokama qilamiz."
+				},
+				{
+					"id": "rimtub-q5",
+					"question": "Bir nechta akkauntni ishga tushirsam bo'ladimi?",
+					"answer": "Ha. Har bir qo'shimcha akkaunt alohida to'lanadi, sozlash o'sha panelda bajariladi."
+				},
+				{
+					"id": "rimtub-q6",
+					"question": "Bu RimTUBning rasmiy hostingimi?",
+					"answer": "Bu — loyiha dasturchisi sifatida men RimTUB uchun tayyorlagan alohida hosting. U boshqa xizmatlar bilan bogʻliq emas va mening serverimda ishlaydi."
+				}
+			]
+		},
+		"cta": {
+			"title": "RimTUBni ishga tushirishga tayyormisiz?",
+			"text": "Telegramga yozing yoki RimTUB Hosted saytiga o'ting — ishga tushirish, resurslar va shartlarni muhokama qilamiz.",
+			"button": "RimTUB Hostedga o'tish",
+			"secondaryButton": "Telegramga yozish"
+		}
 	}
 }
