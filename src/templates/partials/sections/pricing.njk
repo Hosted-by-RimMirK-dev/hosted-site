@@ -1,0 +1,49 @@
+<section class="page-section" id="pricing">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/pricing</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.pricing.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.pricing.title }}
+				</h2>
+				<div class="content-columns">
+					<div class="info-card">
+						<p class="info-card__price">{{ money.priceRange }}</p>
+						<p class="pricing__monthly-label">{{ locale.pricing.monthlyLabel }}</p>
+						<p class="pricing__approx-title">{{ locale.pricing.approxTitle }}</p>
+						<ul class="pricing__approx-list">
+							{% for item in approxPrices %}
+								<li data-currency="{{ item.code }}" data-price-range>{{ item.text }}</li>
+							{% endfor %}
+						</ul>
+						<p class="pricing__note">{{ locale.pricing.approxNote }}</p>
+						<p class="pricing__text">{{ rich(locale.pricing.noFixed) }}</p>
+						<div class="button-group button-group--compact">
+							<a
+								class="button"
+								href="{{ site.links.telegram }}"
+								rel="noopener noreferrer"
+								target="_blank"
+								>{{ locale.pricing.orderButton }}</a
+							>
+						</div>
+					</div>
+					<div class="pricing__details">
+						<h3>{{ locale.pricing.domainTitle }}</h3>
+						<p class="pricing__details-text">{{ rich(locale.pricing.domainText) }}</p>
+						<h3>{{ locale.pricing.paymentTitle }}</h3>
+						<p class="pricing__details-text">{{ rich(locale.pricing.paymentText) }}</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

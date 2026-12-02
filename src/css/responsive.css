@@ -1,0 +1,27 @@
+/* Мобильные правки */
+@media (max-width: 35rem) {
+	.site-header__top {
+		align-items: flex-start;
+	}
+
+	.site-logo {
+		padding-top: 0.4375rem;
+	}
+
+	.language-switcher__link {
+		padding: 0.3125rem 0.4375rem;
+	}
+
+	.page-section {
+		padding: 0.875rem 0;
+	}
+
+	.summary-list {
+		grid-template-columns: 1fr;
+		gap: 0;
+	}
+
+	.summary-list__value {
+		margin-bottom: 0.625rem;
+	}
+}

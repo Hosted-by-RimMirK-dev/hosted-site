@@ -1,0 +1,366 @@
+{
+	"meta": {
+		"title": "Hosting for Telegram Bots & Websites from {{priceFrom}} | hosted.by.rimmirk.dev",
+		"description": "Affordable hosting for small projects: Telegram bots, websites, APIs and student work. Separate Docker container, Pterodactyl panel, from {{priceFrom}} per month.",
+		"keywords": "hosting, telegram bot hosting, cheap hosting, website hosting, API hosting, Docker hosting, Pterodactyl, python bot hosting, student hosting",
+		"ogTitle": "Hosting for Telegram bots and websites from {{priceFrom}}",
+		"ogDescription": "A separate Docker container and Pterodactyl panel for your bot, website or API. From {{priceFrom}} per month.",
+		"ogImageAlt": "hosted.by.rimmirk.dev logo: terminal icon",
+		"twitterTitle": "Hosting for Telegram bots and websites from {{priceFrom}}",
+		"twitterDescription": "A separate Docker container and Pterodactyl panel for your bot, website or API. From {{priceFrom}} per month.",
+		"twitterImageAlt": "hosted.by.rimmirk.dev logo: terminal icon"
+	},
+	"jsonLd": {
+		"serviceName": "Hosting for small projects",
+		"serviceDescription": "Affordable hosting for small projects: Telegram bots, websites, APIs and student work. Separate Docker container, Pterodactyl panel, from {{priceFrom}} per month.",
+		"offerDescription": "One month of hosting for a small project in a separate Docker container"
+	},
+	"ui": {
+		"langLabel": "Language",
+		"navLabel": "Main menu",
+		"copyLinkPrefix": "Copy link to section:"
+	},
+	"nav": {
+		"about": "Home",
+		"features": "Features",
+		"audience": "Who it's for",
+		"howItWorks": "Getting started",
+		"pricing": "Pricing",
+		"faq": "FAQ",
+		"order": "Order hosting"
+	},
+	"about": {
+		"title": "Affordable hosting for your projects",
+		"lead": "Have a project but don't know where to run it? Or maybe a client received a website or a bot and now has no idea what to do with it? I host small projects on my own hosting: websites, APIs, Telegram bots, and other apps. You discuss the task with me, and after setup you get access to the panel and can manage the project yourself.",
+		"secondary": "This is a small personal service for developers, students, and people who need to launch their own project without renting a full-fledged VPS. We work directly, with no sales department and no tickets.",
+		"orderButton": "Order hosting",
+		"panelLink": "Pterodactyl client panel"
+	},
+	"summary": {
+		"title": "At a glance",
+		"items": [
+			{
+				"id": "summary-1",
+				"label": "format",
+				"value": "Docker container for a single project, not a VPS"
+			},
+			{
+				"id": "summary-2",
+				"label": "cost",
+				"value": "usually around {{priceRange}} per month for a small project"
+			},
+			{
+				"id": "summary-3",
+				"label": "launch",
+				"value": "usually takes a couple of minutes after agreement and payment"
+			},
+			{
+				"id": "summary-4",
+				"label": "period",
+				"value": "rental from 1 day, renewed by yourself in the Telegram billing panel"
+			},
+			{
+				"id": "summary-5",
+				"label": "discussion",
+				"value": "we agree on the terms personally before launch"
+			},
+			{
+				"id": "summary-6",
+				"label": "contact",
+				"value": "Telegram, you can write in any language"
+			}
+		],
+		"note": "First, we'll discuss what exactly you need to run. If the format suits you, we'll agree on the terms and get started."
+	},
+	"features": {
+		"title": "How the hosting works",
+		"items": [
+			{
+				"id": "feature-1",
+				"title": "Separate for each project",
+				"text": "Each project has its own Docker container. If you need to host two bots and a website, that's three separate projects. This format is convenient for small apps, but it doesn't replace a VPS: there's no root access to the server itself."
+			},
+			{
+				"id": "feature-2",
+				"title": "Management via Pterodactyl",
+				"text": "Pterodactyl is a convenient panel for managing game servers and applications, and one of the main reasons you don't have to fiddle with a server by hand. From a single interface you can start and stop the project, watch the console, work with files, and configure startup. There's no need to connect to the server over SSH every time for routine tasks."
+			},
+			{
+				"id": "feature-3",
+				"title": "Telegram billing panel",
+				"text": "You can manage your servers yourself through the billing panel in Telegram and rent from 1 day. Orders and balance top-ups still go through me, but there's no need to message me to extend by a day: you do it in the panel."
+			},
+			{
+				"id": "feature-4",
+				"title": "Additional features",
+				"text": "If your project needs extra ports, a database, or backups, this can be discussed in advance. Availability and cost depend on the specific task."
+			},
+			{
+				"id": "feature-5",
+				"title": "Help with launching",
+				"text": "If a project won't start or you're not sure what to do with the files and settings, you can ask for help. It's usually free, but complex tasks may require an extra fee."
+			}
+		]
+	},
+	"stack": {
+		"title": "What you can run",
+		"items": [
+			{
+				"id": "stack-1",
+				"text": "Telegram bots in Python and Node.js"
+			},
+			{
+				"id": "stack-2",
+				"text": "Websites and backend applications"
+			},
+			{
+				"id": "stack-3",
+				"text": "APIs and other small services"
+			},
+			{
+				"id": "stack-4",
+				"text": "Static HTML pages"
+			},
+			{
+				"id": "stack-5",
+				"text": "Educational, personal, and small client projects"
+			},
+			{
+				"id": "stack-6",
+				"text": "Game servers - by separate arrangement and more expensive due to resource requirements"
+			}
+		],
+		"note": "Other stacks can be discussed too. A suitable Pterodactyl template (Egg) is required to run a project."
+	},
+	"audience": {
+		"title": "Who it's for—and who it's not",
+		"goodTitle": "A good fit if you",
+		"good": [
+			{
+				"id": "good-1",
+				"text": "Develop Telegram bots, websites, or APIs"
+			},
+			{
+				"id": "good-2",
+				"text": "Are studying and want to host a study project"
+			},
+			{
+				"id": "good-3",
+				"text": "Are building something for yourself or a small client"
+			},
+			{
+				"id": "good-4",
+				"text": "Have a ready-made project but don't know where to run it"
+			},
+			{
+				"id": "good-5",
+				"text": "Are just starting to figure out application hosting"
+			},
+			{
+				"id": "good-6",
+				"text": "Don't want to administer a VPS yourself"
+			}
+		],
+		"badTitle": "Not a good fit if you need",
+		"bad": [
+			{
+				"id": "bad-1",
+				"text": "Host a large project with high resource requirements"
+			},
+			{
+				"id": "bad-2",
+				"text": "Get a full-fledged VPS and root access"
+			},
+			{
+				"id": "bad-3",
+				"text": "Work in a large team or on behalf of a company"
+			},
+			{
+				"id": "bad-4",
+				"text": "Fully automatic sign-up without personal communication"
+			},
+			{
+				"id": "bad-5",
+				"text": "Host scam, malicious, or illegal projects"
+			}
+		],
+		"note": "Everything is discussed personally on Telegram before launch. If this format doesn't suit you, it's better to choose another service."
+	},
+	"howItWorks": {
+		"title": "Getting started",
+		"steps": [
+			{
+				"id": "step-1",
+				"text": "Message me on Telegram and briefly tell me about the project: what it is, what it's written in, and what you need hosting for."
+			},
+			{
+				"id": "step-2",
+				"text": "I'll look at the requirements and tell you whether the project is suitable for hosting. If extra resources or features are needed, we'll discuss them separately."
+			},
+			{
+				"id": "step-3",
+				"text": "If we agree, you review the terms. All questions and disputed points can be discussed before work begins."
+			},
+			{
+				"id": "step-4",
+				"text": "After the terms are agreed, you top up your balance through me for the rental period you need."
+			},
+			{
+				"id": "step-5",
+				"text": "I prepare the container and give you access to the Pterodactyl panel. After that, you manage the project yourself, extend the rental in the Telegram billing panel, or ask for help with setup."
+			}
+		]
+	},
+	"pricing": {
+		"title": "Pricing",
+		"monthlyLabel": "per month for a small project",
+		"approxTitle": "Approximately in other currencies:",
+		"approxNote": "Amounts in other currencies are approximate and depend on the exchange rate.",
+		"noFixed": "There are no fixed plans: the price depends on the project and the resources needed. Tell me what you want to run, and we'll discuss the cost.",
+		"orderButton": "Order",
+		"domainTitle": "Domain name",
+		"domainText": "You can use your own domain or take a hosted.by.rimmirk.dev subdomain for about {{subdomainPrice}} per month. SSL/TLS is included in the price for the subdomain. If you don't need a domain, you can skip this.",
+		"paymentTitle": "Payment",
+		"paymentText": "Orders and balance top-ups go through me in Telegram; the terms and available payment methods are agreed before launch. After that, you can manage the server and the rental yourself in the billing panel, with rentals available from 1 day."
+	},
+	"terms": {
+		"title": "Terms of service",
+		"items": [
+			{
+				"id": "term-1",
+				"title": "Terms",
+				"text": "Before starting work, you review the agreement. It sets out the main arrangements, the parties' obligations, and the way we work. If anything raises questions, we discuss it in advance, not after launch."
+			},
+			{
+				"id": "term-2",
+				"title": "Prepayment",
+				"text": "Payment is made in advance by topping up the balance, and you can rent a server from 1 day. This is my personal server, not the infrastructure of a large company: I'm a student and can't know in advance what will happen in a few months. So I don't want to promise stable operation for a long period that I can't guarantee."
+			},
+			{
+				"id": "term-3",
+				"title": "Restrictions",
+				"text": "I don't host spam, phishing, malware, **casinos**, illegal projects, and anything in a gray area. Project source code is checked with special software. If a project's purpose might raise questions, it's better to discuss it before ordering."
+			}
+		]
+	},
+	"security": {
+		"title": "Technical details",
+		"items": [
+			{
+				"id": "security-1",
+				"title": "Project isolation",
+				"text": "Docker is one of the most widespread containerization technologies. It's used by companies of all sizes, because containers help package applications into separate environments and run them predictably on different systems. Each project here has its own files and processes, and Pterodactyl helps manage startup and resources. This is an additional layer of isolation, not a magic shield: neither Docker nor any other technology guarantees absolute security."
+			},
+			{
+				"id": "security-2",
+				"title": "Server location",
+				"text": "Ask me directly about the server location and available infrastructure. Client panel address: {{panel}}."
+			}
+		]
+	},
+	"me": {
+		"title": "About me",
+		"text1": "I'm a Python developer, mostly working on Telegram bots and userbots. ALL my projects run on this hosting, including this website. If you're reading this page, bingo: the hosting is already working and showing it in practice. I don't disclose client projects.",
+		"text2": "Direct contact via Telegram: {{telegram}}. You can write in any language. I reply ASAP, as soon as I see your message.",
+		"links": "{{site}} {{github}}",
+		"note": "Detailed information about me and my projects is available on my website, on GitHub, and in the channel pinned in my Telegram profile."
+	},
+	"faq": {
+		"title": "Frequently asked questions",
+		"items": [
+			{
+				"id": "q1",
+				"question": "Is this a VPS?",
+				"answer": "No. It's application hosting via Pterodactyl: a separate Docker container for the project, without root access to the server itself."
+			},
+			{
+				"id": "q2",
+				"question": "What does “separate container” mean?",
+				"answer": "It's a separate environment in which one project runs. Several independent apps are hosted separately and count as separate orders."
+			},
+			{
+				"id": "q3",
+				"question": "Is it suitable for a Telegram bot?",
+				"answer": "Yes. Telegram bots in Python and Node.js are among the most common projects on this hosting."
+			},
+			{
+				"id": "q4",
+				"question": "Can I host a website or an API?",
+				"answer": "Yes, if the application is suitable for running in Pterodactyl. We can discuss websites, APIs, backends, and simple HTML pages."
+			},
+			{
+				"id": "q5",
+				"question": "Can I connect a domain?",
+				"answer": "Yes, you can use your own domain. We can also discuss the hosted.by.rimmirk.dev subdomain with SSL/TLS."
+			},
+			{
+				"id": "q6",
+				"question": "Can I host several projects?",
+				"answer": "Yes. Each independent project gets a separate container and is arranged separately."
+			},
+			{
+				"id": "q7",
+				"question": "What is an Egg?",
+				"answer": "An Egg in Pterodactyl is an application startup template. A suitable template is needed for hosting. If you don't know which one your project needs, write to me and we'll figure it out."
+			},
+			{
+				"id": "q8",
+				"question": "How much does hosting cost?",
+				"answer": "There are no fixed plans. The price depends on the project's requirements; for a small, typical application the guideline is {{priceRange}} per month."
+			},
+			{
+				"id": "q9",
+				"question": "Can I rent a server for less than a month?",
+				"answer": "Yes. In the billing panel in Telegram you can rent from 1 day and extend the rental yourself. Orders and balance top-ups still go through me."
+			},
+			{
+				"id": "q10",
+				"question": "How do I get panel access?",
+				"answer": "After the terms are agreed and payment is made, the container is prepared, and then I give you access to the panel: {{panel}}."
+			},
+			{
+				"id": "q11",
+				"question": "What if I need additional resources?",
+				"answer": "Write to me on Telegram. We'll check whether a project with such requirements can be hosted, and discuss the cost separately."
+			},
+			{
+				"id": "q12",
+				"question": "Where is the server located?",
+				"answer": "Ask me about the server location directly."
+			},
+			{
+				"id": "q13",
+				"question": "How quickly can a project be launched?",
+				"answer": "After the requirements are agreed and payment is made, launch usually takes a couple of minutes. The response time depends on when I see your message."
+			},
+			{
+				"id": "q14",
+				"question": "Will you help me launch my application?",
+				"answer": "Yes, you can ask for help with installation and setup. It's usually free, but complex tasks may require an extra fee."
+			},
+			{
+				"id": "q15",
+				"question": "Can I host a game server?",
+				"answer": "Possibly, but game servers require noticeably more resources and cost more. First, we need to discuss the specific project."
+			},
+			{
+				"id": "q16",
+				"question": "Which projects can't be hosted?",
+				"answer": "Spam, phishing, malware, **casinos**, illegal projects, and anything in a gray area. The source code is checked with special software. Questionable cases are discussed before ordering."
+			},
+			{
+				"id": "q17",
+				"question": "How can I contact you?",
+				"answer": "Write to me on Telegram: {{telegram}}. The language doesn't matter."
+			}
+		]
+	},
+	"footer": {
+		"copyright": "Hosted by RimMirK. All rights reserved.",
+		"panel": "Pterodactyl client panel",
+		"partners": {
+			"mranuke": "Payment partner in Russia:"
+		},
+		"developerLabel": "Website development:"
+	}
+}

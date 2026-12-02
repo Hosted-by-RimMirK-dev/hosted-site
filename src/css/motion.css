@@ -1,0 +1,78 @@
+/* Анимации */
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+}
+
+.info-card,
+.terminal-window,
+.terminal-card,
+.button,
+.faq-item,
+.steps-list__item {
+	transition:
+		transform 0.16s ease,
+		border-color 0.16s ease,
+		filter 0.16s ease;
+}
+
+@media (hover: hover) {
+	.info-card:hover,
+	.terminal-card:hover {
+		transform: translateY(-0.125rem);
+		border-color: #344252;
+	}
+
+	.button:hover {
+		transform: translateY(-0.0625rem);
+	}
+}
+
+.section-reveal {
+	opacity: 0;
+	transform: translateY(0.4375rem);
+	transition:
+		opacity 0.28s ease,
+		transform 0.28s ease;
+}
+
+.section-reveal--visible {
+	opacity: 1;
+	transform: none;
+}
+
+.section-title--copyable {
+	cursor: pointer;
+	text-decoration: none;
+	text-decoration-color: var(--color-accent);
+	text-decoration-thickness: 0.0625rem;
+	text-underline-offset: 0.3125rem;
+}
+
+.section-title--copyable:hover,
+.section-title--copyable:focus-visible,
+.section-title--copied {
+	text-decoration: underline;
+}
+
+.section-title--copied::after {
+	content: ' ✓';
+	font: 0.75rem var(--font-mono);
+	color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		scroll-behavior: auto !important;
+		transition: none !important;
+		animation: none !important;
+	}
+
+	.section-reveal {
+		opacity: 1;
+		transform: none;
+	}
+}

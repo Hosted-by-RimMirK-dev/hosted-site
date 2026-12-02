@@ -1,0 +1,366 @@
+{
+	"meta": {
+		"title": "Telegram-botlar va saytlar uchun hosting {{priceFrom}}-dan | hosted.by.rimmirk.dev",
+		"description": "Kichik loyihalar uchun arzon hosting: Telegram-botlar, saytlar, API va oʻquv ishlari. Alohida Docker-konteyner, Pterodactyl paneli, oyiga {{priceFrom}}-dan.",
+		"keywords": "hosting, telegram bot hosting, arzon hosting, sayt hosting, API hosting, Docker hosting, Pterodactyl, python bot uchun hosting, talabalar uchun hosting",
+		"ogTitle": "Telegram-botlar va saytlar uchun hosting {{priceFrom}}-dan",
+		"ogDescription": "Botingiz, saytingiz yoki API’ingiz uchun alohida Docker-konteyner va Pterodactyl paneli. Oyiga {{priceFrom}}-dan.",
+		"ogImageAlt": "hosted.by.rimmirk.dev logotipi: terminal belgisi",
+		"twitterTitle": "Telegram-botlar va saytlar uchun hosting {{priceFrom}}-dan",
+		"twitterDescription": "Botingiz, saytingiz yoki API’ingiz uchun alohida Docker-konteyner va Pterodactyl paneli. Oyiga {{priceFrom}}-dan.",
+		"twitterImageAlt": "hosted.by.rimmirk.dev logotipi: terminal belgisi"
+	},
+	"jsonLd": {
+		"serviceName": "Kichik loyihalar uchun hosting",
+		"serviceDescription": "Kichik loyihalar uchun arzon hosting: Telegram-botlar, saytlar, API va oʻquv ishlari. Alohida Docker-konteyner, Pterodactyl paneli, oyiga {{priceFrom}}-dan.",
+		"offerDescription": "Kichik loyihani alohida Docker-konteynerda bir oy hostingda joylashtirish"
+	},
+	"ui": {
+		"langLabel": "Til",
+		"navLabel": "Asosiy menyu",
+		"copyLinkPrefix": "Boʻlim havolasini nusxalash:"
+	},
+	"nav": {
+		"about": "Bosh sahifa",
+		"features": "Ichida nima bor",
+		"audience": "Kimlar uchun",
+		"howItWorks": "Qanday boshlash",
+		"pricing": "Narxi",
+		"faq": "Savollar",
+		"order": "Hosting buyurtma qilish"
+	},
+	"about": {
+		"title": "Loyihalaringiz uchun arzon hosting",
+		"lead": "Loyihangiz tayyor, lekin uni qayerda ishga tushirishni bilmayapsizmi? Yoki buyurtmachi sayt yoki bot olib, endi u bilan nima qilishni bilmay qoldimi? Men kichik loyihalarni oʻz hostingimda joylashtiraman: saytlar, API, Telegram-botlar va boshqa ilovalar. Vazifani men bilan muhokama qilasiz, sozlashdan keyin esa panelga kirish huquqini olasiz va loyihani mustaqil boshqara olasiz.",
+		"secondary": "Bu dasturchilar, talabalar va toʻliq VPS ijaraga olmasdan oʻz loyihasini ishga tushirishi kerak boʻlgan odamlar uchun kichik shaxsiy xizmat. Bevosita ishlaymiz, savdo boʻlimisiz va tiketlarsiz.",
+		"orderButton": "Hosting buyurtma qilish",
+		"panelLink": "Mijozlar uchun Pterodactyl paneli"
+	},
+	"summary": {
+		"title": "Qisqacha asosiy narsalar",
+		"items": [
+			{
+				"id": "summary-1",
+				"label": "format",
+				"value": "bitta loyiha uchun Docker-konteyner, VPS emas"
+			},
+			{
+				"id": "summary-2",
+				"label": "narx",
+				"value": "kichik loyiha uchun odatda oyiga taxminan {{priceRange}}"
+			},
+			{
+				"id": "summary-3",
+				"label": "ishga tushirish",
+				"value": "kelishuv va toʻlovdan keyin odatda bir necha daqiqa oladi"
+			},
+			{
+				"id": "summary-4",
+				"label": "davr",
+				"value": "1 kundan ijara, Telegram’dagi billing-panelda mustaqil uzaytirish"
+			},
+			{
+				"id": "summary-5",
+				"label": "muhokama",
+				"value": "shartlarni ishga tushirishdan oldin shaxsan kelishamiz"
+			},
+			{
+				"id": "summary-6",
+				"label": "aloqa",
+				"value": "Telegram, istalgan tilda yozishingiz mumkin"
+			}
+		],
+		"note": "Avval aynan nimani ishga tushirish kerakligini muhokama qilamiz. Format mos kelsa, shartlarni kelishib olamiz va boshlaymiz."
+	},
+	"features": {
+		"title": "Hosting qanday ishlaydi",
+		"items": [
+			{
+				"id": "feature-1",
+				"title": "Har bir loyiha uchun alohida",
+				"text": "Har bir loyihaning oʻz Docker-konteyneri bor. Agar ikkita bot va bitta saytni joylashtirish kerak boʻlsa, bu uchta alohida loyiha hisoblanadi. Bunday format kichik ilovalar uchun qulay, lekin VPS oʻrnini bosmaydi: serverning oʻziga root-kirish yoʻq."
+			},
+			{
+				"id": "feature-2",
+				"title": "Pterodactyl orqali boshqarish",
+				"text": "Pterodactyl - oʻyin serverlari va ilovalarni boshqarish uchun qulay panel, shuningdek serverni qoʻlda sozlash bilan ovora boʻlmaslikning asosiy sabablaridan biri. Bitta interfeysdan loyihani ishga tushirish va toʻxtatish, konsolni kuzatish, fayllar bilan ishlash va ishga tushirishni sozlash mumkin. Oddiy vazifalar uchun har safar serverga SSH orqali ulanish shart emas."
+			},
+			{
+				"id": "feature-3",
+				"title": "Telegram’dagi billing-panel",
+				"text": "Serverlarni Telegram’dagi billing-panel orqali mustaqil boshqarish va ijarani 1 kundan boshlab olish mumkin. Buyurtma berish va balansni toʻldirish avvalgidek men orqali amalga oshiriladi, lekin bir kunga uzaytirish uchun menga yozish endi shart emas: buni panelda oʻzingiz qilasiz."
+			},
+			{
+				"id": "feature-4",
+				"title": "Qoʻshimcha imkoniyatlar",
+				"text": "Agar loyihaga qoʻshimcha portlar, ma’lumotlar bazasi yoki zaxira nusxalar kerak boʻlsa, buni oldindan muhokama qilish mumkin. Imkoniyat va narx aniq vazifaga bogʻliq."
+			},
+			{
+				"id": "feature-5",
+				"title": "Ishga tushirishda yordam",
+				"text": "Agar loyiha ishga tushmasa yoki fayllar va sozlamalar bilan nima qilishni bilmasangiz, yordam soʻrashingiz mumkin. Odatda bu bepul, lekin murakkab vazifalar uchun qoʻshimcha toʻlov talab qilinishi mumkin."
+			}
+		]
+	},
+	"stack": {
+		"title": "Nimalarni ishga tushirish mumkin",
+		"items": [
+			{
+				"id": "stack-1",
+				"text": "Python va Node.js asosidagi Telegram-botlar"
+			},
+			{
+				"id": "stack-2",
+				"text": "Saytlar va backend-ilovalar"
+			},
+			{
+				"id": "stack-3",
+				"text": "API va boshqa kichik xizmatlar"
+			},
+			{
+				"id": "stack-4",
+				"text": "Statik HTML-sahifalar"
+			},
+			{
+				"id": "stack-5",
+				"text": "Oʻquv, shaxsiy va kichik mijoz loyihalari"
+			},
+			{
+				"id": "stack-6",
+				"text": "Oʻyin serverlari - alohida muhokama asosida va resurs talablari tufayli qimmatroq"
+			}
+		],
+		"note": "Boshqa texnologiyalarni ham muhokama qilish mumkin. Ishga tushirish uchun mos Pterodactyl shabloni (Egg) kerak."
+	},
+	"audience": {
+		"title": "Kimlarga mos, kimlarga mos emas",
+		"goodTitle": "Quyidagilar sizga tegishli boʻlsa, mos keladi",
+		"good": [
+			{
+				"id": "good-1",
+				"text": "Telegram-botlar, saytlar yoki API ishlab chiqasiz"
+			},
+			{
+				"id": "good-2",
+				"text": "Oʻqiysiz va oʻquv loyihangizni joylashtirmoqchisiz"
+			},
+			{
+				"id": "good-3",
+				"text": "Oʻzingiz yoki kichik buyurtmachi uchun biror narsa qilyapsiz"
+			},
+			{
+				"id": "good-4",
+				"text": "Tayyor loyiha oldingiz, lekin uni qayerda ishga tushirishni bilmaysiz"
+			},
+			{
+				"id": "good-5",
+				"text": "Ilovalarni joylashtirish bilan endigina tanishyapsiz"
+			},
+			{
+				"id": "good-6",
+				"text": "VPS’ni mustaqil administratorlik qilishni xohlamaysiz"
+			}
+		],
+		"badTitle": "Quyidagilar kerak boʻlsa, mos kelmaydi",
+		"bad": [
+			{
+				"id": "bad-1",
+				"text": "Resurs talablari yuqori boʻlgan katta loyihani joylashtirish"
+			},
+			{
+				"id": "bad-2",
+				"text": "Toʻliq VPS va root-kirishga ega boʻlish"
+			},
+			{
+				"id": "bad-3",
+				"text": "Katta jamoada yoki kompaniya nomidan ishlash"
+			},
+			{
+				"id": "bad-4",
+				"text": "Shaxsiy muloqotsiz toʻliq avtomatik rasmiylashtirish"
+			},
+			{
+				"id": "bad-5",
+				"text": "Skam, zararli yoki noqonuniy loyihalarni joylashtirish"
+			}
+		],
+		"note": "Ishga tushirishdan oldin hammasi Telegramda shaxsan muhokama qilinadi. Agar bunday format sizga mos kelmasa, boshqa xizmatni tanlagan ma’qul."
+	},
+	"howItWorks": {
+		"title": "Qanday boshlash mumkin",
+		"steps": [
+			{
+				"id": "step-1",
+				"text": "Telegramda menga yozing va loyiha haqida qisqacha gapirib bering: bu nima, nimada yozilgan va hosting nima uchun kerak."
+			},
+			{
+				"id": "step-2",
+				"text": "Men talablarni koʻrib chiqaman va loyiha joylashtirish uchun mos yoki mos emasligini aytaman. Agar qoʻshimcha resurslar yoki imkoniyatlar kerak boʻlsa, ularni alohida muhokama qilamiz."
+			},
+			{
+				"id": "step-3",
+				"text": "Kelishsak, siz shartlar bilan tanishasiz. Barcha savollar va bahsli jihatlarni ish boshlanishidan oldin muhokama qilish mumkin."
+			},
+			{
+				"id": "step-4",
+				"text": "Shartlar kelishilgach, kerakli ijara muddati uchun balansni men orqali toʻldirasiz."
+			},
+			{
+				"id": "step-5",
+				"text": "Men konteynerni tayyorlayman va Pterodactyl paneliga kirish huquqini beraman. Keyin loyihani mustaqil boshqarasiz, ijarani Telegram’dagi billing-panelda uzaytirasiz yoki sozlash boʻyicha yordam soʻrab murojaat qilasiz."
+			}
+		]
+	},
+	"pricing": {
+		"title": "Bu qancha turadi",
+		"monthlyLabel": "kichik loyiha uchun oyiga",
+		"approxTitle": "Taxminan boshqa valyutalarda:",
+		"approxNote": "Boshqa valyutalardagi summalar taxminiy va kursga bogʻliq.",
+		"noFixed": "Qat’iy tariflar yoʻq: narx loyihaga va kerakli resurslarga bogʻliq. Nimani ishga tushirmoqchi ekaningizni yozing, narxni birga muhokama qilamiz.",
+		"orderButton": "Buyurtma berish",
+		"domainTitle": "Sayt manzili",
+		"domainText": "Oʻz domeningizdan foydalanishingiz yoki hosted.by.rimmirk.dev subdomenini oyiga taxminan {{subdomainPrice}} ga olishingiz mumkin. Subdomen uchun SSL/TLS narxga kiritilgan. Agar domen kerak boʻlmasa, bu bandni oʻtkazib yuborishingiz mumkin.",
+		"paymentTitle": "Toʻlov",
+		"paymentText": "Buyurtma berish va balansni toʻldirish Telegramda men orqali amalga oshiriladi, shartlar va mavjud toʻlov usullarini ishga tushirishdan oldin kelishamiz. Keyin server va ijarani billing-panelda mustaqil boshqarishingiz mumkin, ijara 1 kundan boshlab mavjud."
+	},
+	"terms": {
+		"title": "Ish shartlari",
+		"items": [
+			{
+				"id": "term-1",
+				"title": "Shartlar",
+				"text": "Ish boshlashdan oldin siz shartnoma bilan tanishasiz. Unda asosiy kelishuvlar, tomonlarning majburiyatlari va ish tartibi mustahkamlab qoʻyilgan. Agar biror narsa savol tugʻdirsa, buni ishga tushirgandan keyin emas, oldindan muhokama qilamiz."
+			},
+			{
+				"id": "term-2",
+				"title": "Oldindan toʻlov",
+				"text": "Toʻlov balansni toʻldirish orqali oldindan kiritiladi, serverni esa 1 kundan boshlab ijaraga olish mumkin. Bu mening shaxsiy serverim, yirik kompaniya infratuzilmasi emas: men talabaman va bir necha oydan keyin nima boʻlishini oldindan bila olmayman. Shu sababli kafolatlay olmaydigan uzoq muddat davomida barqaror ishlashni va’da qilishni xohlamayman."
+			},
+			{
+				"id": "term-3",
+				"title": "Cheklovlar",
+				"text": "Spam, fishing, zararli dasturiy ta’minot, **kazino**, noqonuniy loyihalar va kulrang zonadagi narsalarni joylashtirmayman. Loyihalarning manba kodi maxsus dasturiy ta’minot yordamida tekshiriladi. Agar loyihaning vazifasi savol tugʻdirishi mumkin boʻlsa, uni buyurtmadan oldin muhokama qilgan ma’qul."
+			}
+		]
+	},
+	"security": {
+		"title": "Texnik tomoni",
+		"items": [
+			{
+				"id": "security-1",
+				"title": "Loyihalarni izolyatsiya qilish",
+				"text": "Docker - eng keng tarqalgan konteynerlash texnologiyalaridan biri. Undan turli miqyosdagi kompaniyalar foydalanadi, chunki konteynerlar ilovalarni alohida muhitlarga joylashtirishga va ularni turli tizimlarda bashorat qilinadigan tarzda ishga tushirishga yordam beradi. Bu yerda har bir loyihaning oʻz fayllari va jarayonlari bor, Pterodactyl esa ishga tushirish va resurslarni boshqarishga yordam beradi. Bu qoʻshimcha izolyatsiya darajasi, sehrli qalqon emas: mutlaq xavfsizlikni na Docker, na boshqa biror texnologiya kafolatlaydi."
+			},
+			{
+				"id": "security-2",
+				"title": "Joylashuv",
+				"text": "Server joylashuvi va mavjud infratuzilmani shaxsan aniqlashtiring. Mijozlar uchun panel manzili: {{panel}}."
+			}
+		]
+	},
+	"me": {
+		"title": "Bu ortida kim turibdi",
+		"text1": "Men Python-dasturchiman, asosan Telegram-botlar va userbotlar bilan shugʻullanaman. Shu hostingda BARCHA loyihalarim ishlaydi, shu jumladan ushbu sayt ham. Agar siz ushbu sahifani oʻqiyotgan boʻlsangiz, bingo: hosting allaqachon ishlayapti va buni amalda koʻrsatib turibdi. Mijozlar loyihalarini oshkor qilmayman.",
+		"text2": "Toʻgʻridan-toʻgʻri Telegram orqali aloqa: {{telegram}}. Istalgan tilda yozishingiz mumkin. Xabarni koʻrishim bilan imkon qadar tez javob beraman.",
+		"links": "{{site}} {{github}}",
+		"note": "Men va loyihalarim haqida batafsil ma’lumot saytda, GitHub’da va Telegram profilimga mahkamlangan kanalda bor."
+	},
+	"faq": {
+		"title": "Koʻp beriladigan savollar",
+		"items": [
+			{
+				"id": "q1",
+				"question": "Bu VPS mi?",
+				"answer": "Yoʻq. Bu Pterodactyl orqali ilovalar hostingi: loyiha uchun alohida Docker-konteyner, serverning oʻziga root-kirishsiz."
+			},
+			{
+				"id": "q2",
+				"question": "«Alohida konteyner» nima degani?",
+				"answer": "Bu bitta loyiha ishlaydigan alohida muhit. Bir nechta mustaqil ilova alohida joylashtiriladi va alohida buyurtma hisoblanadi."
+			},
+			{
+				"id": "q3",
+				"question": "Telegram-bot uchun mos keladimi?",
+				"answer": "Ha. Python va Node.js asosidagi Telegram-botlar ushbu hostingdagi eng keng tarqalgan loyihalardan hisoblanadi."
+			},
+			{
+				"id": "q4",
+				"question": "Sayt yoki API joylashtirish mumkinmi?",
+				"answer": "Ha, agar ilova Pterodactyl’da ishga tushirish uchun mos boʻlsa. Saytlar, API, backend va oddiy HTML-sahifalarni muhokama qilish mumkin."
+			},
+			{
+				"id": "q5",
+				"question": "Domenni ulash mumkinmi?",
+				"answer": "Ha, oʻz domeningizdan foydalanishingiz mumkin. Shuningdek, SSL/TLS bilan hosted.by.rimmirk.dev subdomenini ham muhokama qilish mumkin."
+			},
+			{
+				"id": "q6",
+				"question": "Bir nechta loyihani joylashtirish mumkinmi?",
+				"answer": "Ha. Har bir mustaqil loyiha alohida konteyner oladi va alohida rasmiylashtiriladi."
+			},
+			{
+				"id": "q7",
+				"question": "Egg nima?",
+				"answer": "Pterodactyl’dagi Egg - bu ilovani ishga tushirish shabloni. Joylashtirish uchun mos shablon kerak. Loyihangizga qaysi biri kerakligini bilmasangiz, yozing, birga aniqlaymiz."
+			},
+			{
+				"id": "q8",
+				"question": "Joylashtirish qancha turadi?",
+				"answer": "Qat’iy tariflar yoʻq. Narx loyiha talablariga bogʻliq; kichik oddiy ilova uchun moʻljal oyiga {{priceRange}} ni tashkil etadi."
+			},
+			{
+				"id": "q9",
+				"question": "Serverni bir oydan kam muddatga ijaraga olish mumkinmi?",
+				"answer": "Ha. Telegram’dagi billing-panelda ijarani 1 kundan boshlab olish va mustaqil uzaytirish mumkin. Buyurtma berish va balansni toʻldirish avvalgidek men orqali amalga oshiriladi."
+			},
+			{
+				"id": "q10",
+				"question": "Panelga qanday kirish mumkin?",
+				"answer": "Shartlar kelishilib, toʻlov qilingandan keyin konteyner tayyorlanadi, soʻng men panelga kirish huquqini beraman: {{panel}}."
+			},
+			{
+				"id": "q11",
+				"question": "Qoʻshimcha resurslar kerak boʻlsa, nima qilish kerak?",
+				"answer": "Telegramda yozing. Shunday talablar bilan loyihani joylashtirish mumkinligini tekshiramiz va narxni alohida muhokama qilamiz."
+			},
+			{
+				"id": "q12",
+				"question": "Server qayerda joylashgan?",
+				"answer": "Server joylashuvini shaxsan aniqlashtiring."
+			},
+			{
+				"id": "q13",
+				"question": "Loyihani qanchalik tez ishga tushirish mumkin?",
+				"answer": "Talablar kelishilib, toʻlov qilingandan keyin ishga tushirish odatda bir necha daqiqa oladi. Javob vaqti xabarni qachon koʻrishimga bogʻliq."
+			},
+			{
+				"id": "q14",
+				"question": "Ilovani ishga tushirishga yordam berasizmi?",
+				"answer": "Ha, oʻrnatish va sozlash boʻyicha yordam soʻrab murojaat qilishingiz mumkin. Odatda bu bepul, lekin murakkab vazifalar uchun qoʻshimcha toʻlov boʻlishi mumkin."
+			},
+			{
+				"id": "q15",
+				"question": "Oʻyin serverini joylashtirish mumkinmi?",
+				"answer": "Mumkin, lekin oʻyin serverlari sezilarli darajada koʻproq resurs talab qiladi va qimmatroq turadi. Avval aniq loyihani muhokama qilish kerak."
+			},
+			{
+				"id": "q16",
+				"question": "Qanday loyihalarni joylashtirish mumkin emas?",
+				"answer": "Spam, fishing, zararli dasturiy ta’minot, **kazino**, noqonuniy loyihalar va kulrang zonadagi narsalar. Manba kodi maxsus dasturiy ta’minot yordamida tekshiriladi. Shubhali holatlar buyurtmadan oldin muhokama qilinadi."
+			},
+			{
+				"id": "q17",
+				"question": "Qanday bogʻlanish mumkin?",
+				"answer": "Telegramda yozing: {{telegram}}. Muloqot tili muhim emas."
+			}
+		]
+	},
+	"footer": {
+		"copyright": "Hosted by RimMirK. All rights reserved.",
+		"panel": "Mijozlar uchun Pterodactyl paneli",
+		"partners": {
+			"mranuke": "Rossiyadagi toʻlov boʻyicha hamkor:"
+		},
+		"developerLabel": "Sayt ishlab chiqish:"
+	}
+}

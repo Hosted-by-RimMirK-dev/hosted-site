@@ -1,0 +1,12 @@
+{
+	"trustpilot": {
+		"enabled": true,
+		"templateId": "56278e9abfbbba0bdcd568bc",
+		"businessUnitId": "6b057033dfcbffc160f95269",
+		"locale": "en-US",
+		"theme": "dark",
+		"height": "52px",
+		"width": "100%",
+		"script": "https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js"
+	}
+}

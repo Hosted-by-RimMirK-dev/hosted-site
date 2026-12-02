@@ -1,0 +1,38 @@
+{
+	"name": "hosted.by.rimmirk.dev",
+	"shortName": "hosted by RimMirK",
+	"domain": "https://hosted.by.rimmirk.dev",
+	"defaultLanguage": "ru",
+	"languages": [
+		{ "code": "ru", "label": "RU", "path": "/", "ogLocale": "ru_RU" },
+		{ "code": "en", "label": "EN", "path": "/en/", "ogLocale": "en_US" },
+		{ "code": "uk", "label": "UK", "path": "/uk/", "ogLocale": "uk_UA" },
+		{ "code": "kk", "label": "KK", "path": "/kk/", "ogLocale": "kk_KZ" },
+		{ "code": "uz", "label": "UZ", "path": "/uz/", "ogLocale": "uz_UZ" }
+	],
+	"brand": {
+		"prefix": "hosted.by.",
+		"accent": "RimMirK",
+		"suffix": ".dev"
+	},
+	"author": "RimMirK",
+	"themeColor": "#0b0e13",
+	"ogImage": "/img/logo_512x512.png",
+	"links": {
+		"telegram": "https://t.me/RimMirK",
+		"panel": "https://panel.hosted.by.rimmirk.dev",
+		"site": "https://rimmirk.dev",
+		"github": "https://github.com/RimMirK",
+		"trustpilot": "https://www.trustpilot.com/review/hosted.by.rimmirk.dev"
+	},
+	"developer": {
+		"enabled": false,
+		"name": "",
+		"url": ""
+	},
+	"sitemap": {
+		"changefreq": "monthly",
+		"defaultPriority": "0.9",
+		"homePriority": "1.0"
+	}
+}

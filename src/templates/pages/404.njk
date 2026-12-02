@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>404 | {{ site.name }}</title>
+		<meta name="robots" content="noindex, nofollow" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="{{ site.themeColor }}" />
+		<link rel="icon" href="/favicon.ico" sizes="any" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		<link rel="stylesheet" href="/css/main.css" />
+	</head>
+	<body class="error-page">
+		<main>
+			<h1 class="error-page__code">404</h1>
+			<p>$ page not found</p>
+			<p class="error-page__links">
+				{% for item in site.languages -%}
+				<a href="{{ item.path }}">{% if item.code == 'ru' %}/ RU{% else %}/{{ item.code }}{% endif %}</a>
+				{%- if not loop.last %}&nbsp;·&nbsp;{% endif %}
+				{%- endfor -%}
+			</p>
+		</main>
+	</body>
+</html>

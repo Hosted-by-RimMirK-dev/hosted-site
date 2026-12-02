@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+
+<head>
+	{% include "partials/head.njk" %}
+</head>
+
+<body>
+	{% include "partials/header.njk" %}
+	<main>
+		{% include "partials/sections/about.njk" %}
+		{% include "partials/sections/summary.njk" %}
+		{% include "partials/sections/features.njk" %}
+		{% include "partials/sections/stack.njk" %}
+		{% include "partials/sections/audience.njk" %}
+		{% include "partials/sections/how-it-works.njk" %}
+		{% include "partials/sections/pricing.njk" %}
+		{% include "partials/sections/terms.njk" %}
+		{% include "partials/sections/security.njk" %}
+		{% include "partials/sections/me.njk" %}
+		{% include "partials/sections/faq.njk" %}
+	</main>
+	{% include "partials/footer.njk" %}
+	<script id="price-data" type="application/json">{{ priceData | safe }}</script>
+	<script src="/js/main.js" type="module"></script>
+</body>
+
+</html>

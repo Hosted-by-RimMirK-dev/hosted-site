@@ -1,0 +1,52 @@
+{
+	"ratesApi": "https://open.er-api.com/v6/latest/{base}",
+	"refreshHours": 6,
+	"byLanguage": {
+		"ru": ["UAH", "RUB", "KZT"],
+		"en": ["UAH", "RUB", "KZT"],
+		"uk": ["UAH", "RUB", "KZT"],
+		"kk": ["UAH", "RUB", "KZT"],
+		"uz": ["UZS", "UAH", "RUB", "KZT"]
+	},
+	"symbolsByLanguage": {
+		"en": { "UAH": "UAH", "RUB": "RUB", "KZT": "KZT" },
+		"uz": { "UAH": "UAH", "RUB": "RUB", "KZT": "KZT" }
+	},
+	"list": {
+		"USD": {
+			"symbol": "$",
+			"position": "before",
+			"decimals": 2,
+			"roundTo": 0.01,
+			"space": false
+		},
+		"UAH": {
+			"symbol": "грн",
+			"position": "after",
+			"decimals": 0,
+			"roundTo": 10,
+			"space": true
+		},
+		"RUB": {
+			"symbol": "руб.",
+			"position": "after",
+			"decimals": 0,
+			"roundTo": 5,
+			"space": true
+		},
+		"KZT": {
+			"symbol": "₸",
+			"position": "after",
+			"decimals": 0,
+			"roundTo": 10,
+			"space": true
+		},
+		"UZS": {
+			"symbol": "soʻm",
+			"position": "after",
+			"decimals": 0,
+			"roundTo": 1000,
+			"space": true
+		}
+	}
+}

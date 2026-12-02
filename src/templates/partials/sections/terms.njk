@@ -1,0 +1,28 @@
+<section class="page-section" id="terms">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/terms</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.terms.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.terms.title }}
+				</h2>
+				<div class="content-columns">
+					{% for item in locale.terms.items %}
+						<div class="terms__item">
+							<h3>{{ item.title }}</h3>
+							<p class="terms__text">{{ rich(item.text) }}</p>
+						</div>
+					{% endfor %}
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

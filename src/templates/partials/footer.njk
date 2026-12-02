@@ -1,0 +1,22 @@
+<footer class="site-footer">
+	<div class="page-container site-footer__inner">
+		<span>{{ locale.footer.copyright }}</span>
+		<a href="{{ site.links.panel }}" rel="noopener" target="_blank">{{ locale.footer.panel }}</a>
+		{% for partner in partners %}
+			<span
+				>{{ locale.footer.partners[partner.labelKey] }}
+				<a href="{{ partner.url }}" rel="noopener noreferrer" target="_blank"
+					>{{ partner.name }}</a
+				></span
+			>
+		{% endfor %}
+		{% if site.developer.enabled and site.developer.name %}
+			<span
+				>{{ locale.footer.developerLabel }}
+				<a href="{{ site.developer.url }}" rel="noopener" target="_blank"
+					>{{ site.developer.name }}</a
+				></span
+			>
+		{% endif %}
+	</div>
+</footer>

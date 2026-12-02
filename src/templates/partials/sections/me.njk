@@ -1,0 +1,23 @@
+<section class="page-section" id="me">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span><span class="terminal-window__path">~/me</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.me.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.me.title }}
+				</h2>
+				<p class="author__text">{{ rich(locale.me.text1) }}</p>
+				<p class="author__text">{{ rich(locale.me.text2) }}</p>
+				<p class="author__links">{{ rich(locale.me.links) }}</p>
+				<p class="author__note">{{ rich(locale.me.note) }}</p>
+			</div>
+		</div>
+	</div>
+</section>

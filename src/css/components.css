@@ -1,0 +1,328 @@
+/* Компоненты */
+
+/* Кнопки */
+.button-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-top: 1.5rem;
+	align-items: center;
+}
+
+.button-group--compact {
+	margin-top: 0.75rem;
+}
+
+.button {
+	display: inline-block;
+	background: var(--color-accent);
+	color: var(--color-button-text);
+	font-weight: 700;
+	text-decoration: none;
+	padding: 0.75rem 1.625rem;
+	border-radius: 0.5rem;
+}
+
+.button:hover {
+	filter: brightness(1.1);
+}
+
+.text-link {
+	color: var(--color-text-muted);
+	font-size: 0.9375rem;
+}
+
+/* Терминал */
+.terminal-card {
+	background: var(--color-surface);
+	border: 0.0625rem solid var(--color-border);
+	border-radius: 0.625rem;
+	font: 0.8125rem/1.8 var(--font-mono);
+	overflow: hidden;
+}
+
+.terminal-card__bar {
+	display: flex;
+	gap: 0.375rem;
+	padding: 0.625rem 0.875rem;
+	border-bottom: 0.0625rem solid var(--color-border);
+}
+
+.terminal-card__dot {
+	width: 0.625rem;
+	height: 0.625rem;
+	border-radius: 50%;
+	background: var(--color-border);
+}
+
+.terminal-card__body {
+	padding: 0.875rem 1rem;
+	overflow-x: auto;
+	white-space: nowrap;
+}
+
+.terminal-card__prompt {
+	color: var(--color-text-muted);
+}
+
+.terminal-card__status {
+	color: var(--color-accent);
+}
+
+/* Карточка */
+.info-card {
+	background: var(--color-surface);
+	border: 0.0625rem solid var(--color-border);
+	border-radius: 0.625rem;
+	padding: 1.125rem;
+}
+
+.section-title::before {
+	content: '$ ';
+	color: var(--color-accent);
+	font-family: var(--font-mono);
+}
+
+.info-card__price {
+	font: 700 clamp(1.5rem, 4.67vw, 2.5rem) var(--font-mono);
+	color: var(--color-text-soft);
+	margin: 0 0 0.75rem;
+}
+
+.pricing__monthly-label {
+	color: var(--color-text);
+	font-size: 1.125rem;
+	font-weight: 600;
+	margin: 0 0 0.75rem;
+}
+
+.pricing__approx-title {
+	color: var(--color-text);
+	font-size: 1rem;
+	font-weight: 600;
+	margin: 0 0 0.375rem;
+}
+
+.pricing__approx-list {
+	margin: 0 0 0.875rem;
+	padding-left: 1.375rem;
+	color: var(--color-text);
+	font-size: 1rem;
+}
+
+.pricing__note {
+	font-size: 0.9375rem;
+	color: var(--color-text-muted);
+	margin: 0 0 0.75rem;
+}
+
+.pricing__text {
+	color: var(--color-text-muted);
+	font-size: 0.9375rem;
+	margin: 0 0 0.75rem;
+}
+
+/* Списки */
+.check-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.625rem;
+}
+
+.check-list__item {
+	padding-left: 1.625rem;
+	position: relative;
+}
+
+.check-list__item::before {
+	content: '>';
+	position: absolute;
+	left: 0;
+	color: var(--color-accent);
+	font-family: var(--font-mono);
+}
+
+.check-list--negative .check-list__item::before {
+	content: 'x';
+	color: var(--color-text-muted);
+}
+
+/* Шаги */
+.steps-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.625rem;
+	counter-reset: step;
+}
+
+.steps-list__item {
+	counter-increment: step;
+	display: flex;
+	gap: 0.875rem;
+	background: var(--color-surface);
+	border: 0.0625rem solid var(--color-border);
+	border-radius: 0.625rem;
+	padding: 0.875rem 1rem;
+}
+
+.steps-list__item::before {
+	content: counter(step);
+	font: 700 0.9375rem var(--font-mono);
+	color: var(--color-accent);
+	flex: none;
+}
+
+/* Окно раздела */
+.terminal-window {
+	border: 0.0625rem solid var(--color-border);
+	border-radius: 0.625rem;
+	background: var(--color-surface);
+	overflow: hidden;
+}
+
+.terminal-window__bar {
+	display: flex;
+	align-items: center;
+	gap: 0.375rem;
+	padding: 0.5625rem 0.875rem;
+	border-bottom: 0.0625rem solid var(--color-border);
+	font: 0.75rem var(--font-mono);
+	color: var(--color-text-muted);
+}
+
+.terminal-window__dot {
+	width: 0.625rem;
+	height: 0.625rem;
+	border-radius: 50%;
+	background: var(--color-border);
+}
+
+.terminal-window__path {
+	margin-left: 0.5rem;
+}
+
+.terminal-window__body {
+	padding: 1.375rem 1.25rem;
+}
+
+.terminal-window .content-columns {
+	gap: 1.25rem 2rem;
+}
+
+.terminal-window .info-card,
+.terminal-window .faq-item,
+.terminal-window .steps-list__item {
+	background: var(--color-background);
+}
+
+.terminal-window h3 {
+	margin-top: 1.125rem;
+}
+
+.terminal-window__body > .content-columns > div > h3:first-child,
+.terminal-window .info-card h3 {
+	margin-top: 0;
+}
+
+.feature-item__text,
+.terms__text,
+.security__text,
+.pricing__details-text {
+	color: var(--color-text-soft);
+	margin: 0 0 0.75rem;
+}
+
+/* Коротко о главном */
+.summary-list {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 0.375rem 1.25rem;
+	margin: 0 0 0.875rem;
+	font: 0.875rem/1.6 var(--font-mono);
+}
+
+.summary-list__term {
+	color: var(--color-accent);
+}
+
+.summary-list__value {
+	margin: 0;
+}
+
+.summary__note,
+.audience__note,
+.author__note {
+	color: var(--color-text-muted);
+}
+
+.audience__note {
+	font-size: 0.8125rem;
+	margin: 0 0 0.75rem;
+}
+
+.summary__note {
+	margin: 0 0 0.75rem;
+}
+
+/* Стек и обо мне */
+.stack__note,
+.author__text {
+	max-width: 47.5rem;
+	color: var(--color-text-soft);
+	margin: 0 0 0.75rem;
+}
+
+.stack__note {
+	margin-top: 1rem;
+}
+
+.author__links {
+	color: var(--color-text-soft);
+	margin: 0 0 0.75rem;
+}
+
+.author__note {
+	margin: 0 0 0.75rem;
+	font-size: 0.8125rem;
+}
+
+/* Вопросы */
+.faq-item {
+	background: var(--color-surface);
+	border: 0.0625rem solid var(--color-border);
+	border-radius: 0.625rem;
+	margin-bottom: 0.625rem;
+}
+
+.faq-item__question {
+	cursor: pointer;
+	padding: 0.875rem 1rem;
+	font-weight: 600;
+	list-style: none;
+	display: flex;
+	justify-content: space-between;
+	gap: 0.75rem;
+}
+
+.faq-item__question::-webkit-details-marker {
+	display: none;
+}
+
+.faq-item__question::after {
+	content: '+';
+	font-family: var(--font-mono);
+	color: var(--color-accent);
+}
+
+.faq-item[open] .faq-item__question::after {
+	content: '-';
+}
+
+.faq-item__answer {
+	padding: 0 1rem;
+	color: var(--color-text-muted);
+}

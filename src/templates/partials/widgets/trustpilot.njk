@@ -1,0 +1,14 @@
+{% if widgets.trustpilot.enabled %}
+	<div class="trustpilot">
+		<div
+			class="trustpilot-widget"
+			data-businessunit-id="{{ widgets.trustpilot.businessUnitId }}"
+			data-locale="{{ widgets.trustpilot.locale }}"
+			data-style-height="{{ widgets.trustpilot.height }}"
+			data-style-width="{{ widgets.trustpilot.width }}"
+			data-template-id="{{ widgets.trustpilot.templateId }}"
+			data-theme="{{ widgets.trustpilot.theme }}">
+			<a href="{{ site.links.trustpilot }}" rel="noopener" target="_blank">Trustpilot</a>
+		</div>
+	</div>
+{% endif %}

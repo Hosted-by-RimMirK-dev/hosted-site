@@ -1,0 +1,26 @@
+<section class="page-section" id="stack">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/stack</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.stack.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.stack.title }}
+				</h2>
+				<ul class="check-list">
+					{% for item in locale.stack.items %}
+						<li class="check-list__item">{{ rich(item.text) }}</li>
+					{% endfor %}
+				</ul>
+				<p class="stack__note">{{ rich(locale.stack.note) }}</p>
+			</div>
+		</div>
+	</div>
+</section>

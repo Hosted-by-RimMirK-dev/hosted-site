@@ -1,0 +1,25 @@
+<section class="page-section" id="how-it-works">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/how-it-works</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.howItWorks.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.howItWorks.title }}
+				</h2>
+				<ol class="steps-list">
+					{% for step in locale.howItWorks.steps %}
+						<li class="steps-list__item"><span>{{ rich(step.text) }}</span></li>
+					{% endfor %}
+				</ol>
+			</div>
+		</div>
+	</div>
+</section>

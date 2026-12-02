@@ -1,0 +1,99 @@
+<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+<title>{{ plain(locale.meta.title) }}</title>
+<meta content="{{ plain(locale.meta.description) }}" name="description" />
+<meta content="{{ plain(locale.meta.keywords) }}" name="keywords" />
+<meta content="{{ site.author }}" name="author" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="googlebot" />
+<meta content="strict-origin-when-cross-origin" name="referrer" />
+<meta content="telephone=no" name="format-detection" />
+
+<link href="{{ canonical }}" rel="canonical" />
+{% for alternate in alternates %}
+<link href="{{ alternate.href }}" hreflang="{{ alternate.hreflang }}" rel="alternate" />
+{% endfor %}
+
+<meta content="dark" name="color-scheme" />
+<meta content="{{ site.themeColor }}" name="theme-color" />
+<meta content="{{ site.name }}" name="application-name" />
+<meta content="hosted.by" name="apple-mobile-web-app-title" />
+<meta content="yes" name="mobile-web-app-capable" />
+<meta content="yes" name="apple-mobile-web-app-capable" />
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style" />
+<meta content="#0d1117" name="msapplication-TileColor" />
+<meta content="/icons/mstile-150x150.png" name="msapplication-TileImage" />
+<meta content="/browserconfig.xml" name="msapplication-config" />
+
+<meta content="website" property="og:type" />
+<meta content="{{ site.name }}" property="og:site_name" />
+<meta content="{{ canonical }}" property="og:url" />
+<meta content="{{ plain(locale.meta.ogTitle) }}" property="og:title" />
+<meta content="{{ plain(locale.meta.ogDescription) }}" property="og:description" />
+<meta content="{{ currentLanguage.ogLocale }}" property="og:locale" />
+{% for item in ogLocales %}
+{% if item.code != lang %}
+<meta content="{{ item.ogLocale }}" property="og:locale:alternate" />
+{% endif %}
+{% endfor %}
+<meta content="{{ site.domain }}{{ site.ogImage }}" property="og:image" />
+<meta content="{{ site.domain }}{{ site.ogImage }}" property="og:image:secure_url" />
+<meta content="image/png" property="og:image:type" />
+<meta content="512" property="og:image:width" />
+<meta content="512" property="og:image:height" />
+<meta content="{{ plain(locale.meta.ogImageAlt) }}" property="og:image:alt" />
+
+<meta content="summary" name="twitter:card" />
+<meta content="{{ plain(locale.meta.twitterTitle) }}" name="twitter:title" />
+<meta content="{{ plain(locale.meta.twitterDescription) }}" name="twitter:description" />
+<meta content="{{ site.domain }}{{ site.ogImage }}" name="twitter:image" />
+<meta content="{{ plain(locale.meta.twitterImageAlt) }}" name="twitter:image:alt" />
+
+<link href="/favicon.ico" rel="icon" sizes="any" />
+<link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+<link href="/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+<link href="/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="/icons/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png" />
+<link href="/icons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png" />
+<link href="/icons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png" />
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" />
+<link href="/icons/apple-touch-icon-57x57.png" rel="apple-touch-icon" sizes="57x57" />
+<link href="/icons/apple-touch-icon-60x60.png" rel="apple-touch-icon" sizes="60x60" />
+<link href="/icons/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72" />
+<link href="/icons/apple-touch-icon-76x76.png" rel="apple-touch-icon" sizes="76x76" />
+<link href="/icons/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114" />
+<link href="/icons/apple-touch-icon-120x120.png" rel="apple-touch-icon" sizes="120x120" />
+<link href="/icons/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144" />
+<link href="/icons/apple-touch-icon-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+<link href="/icons/apple-touch-icon-167x167.png" rel="apple-touch-icon" sizes="167x167" />
+<link href="/icons/apple-touch-icon-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+<link color="#58d68d" href="/icons/safari-pinned-tab.svg" rel="mask-icon" />
+<link href="/site.webmanifest" rel="manifest" />
+<link href="/css/main.css" rel="stylesheet" />
+
+<script>
+	;(function () {
+		const searchParams = new URLSearchParams(location.search)
+		const requestedLanguage = (searchParams.get('l') || '').toLowerCase()
+		const languagePaths = {{ languageMap | safe }}
+
+		if (
+			!Object.prototype.hasOwnProperty.call(languagePaths, requestedLanguage) ||
+			(location.pathname !== '/' && location.pathname !== '/index.html')
+		) {
+			return
+		}
+
+		searchParams.delete('l')
+		const query = searchParams.toString()
+		location.replace(languagePaths[requestedLanguage] + (query ? '?' + query : '') + location.hash)
+	})()
+</script>
+
+{% for item in jsonLd %}
+<script type="application/ld+json">{{ item | jsonLd | safe }}</script>
+{% endfor %}
+
+{% if widgets.trustpilot.enabled %}
+<script src="{{ widgets.trustpilot.script }}" async></script>
+{% endif %}

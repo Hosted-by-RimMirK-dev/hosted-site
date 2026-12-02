@@ -1,0 +1,17 @@
+/* Виджеты */
+.trustpilot {
+	color-scheme: light;
+	width: min(100%, 18.75rem);
+	min-height: 3.25rem;
+	margin-top: 0.875rem;
+	text-align: center;
+}
+
+.trustpilot .trustpilot-widget {
+	min-height: 3.25rem;
+}
+
+.trustpilot .trustpilot-widget a {
+	color: var(--color-text-muted);
+	font-size: 0.875rem;
+}

@@ -1,0 +1,27 @@
+<section class="page-section" id="summary">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/summary</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.summary.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.summary.title }}
+				</h2>
+				<dl class="summary-list">
+					{% for item in locale.summary.items %}
+						<dt class="summary-list__term">{{ item.label }}</dt>
+						<dd class="summary-list__value">{{ rich(item.value) }}</dd>
+					{% endfor %}
+				</dl>
+				<p class="summary__note">{{ rich(locale.summary.note) }}</p>
+			</div>
+		</div>
+	</div>
+</section>

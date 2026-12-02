@@ -1,0 +1,39 @@
+<section class="page-section" id="audience">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/audience</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="{{ locale.ui.copyLinkPrefix }} {{ locale.audience.title }}"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					{{ locale.audience.title }}
+				</h2>
+				<div class="content-columns">
+					<div class="audience__column">
+						<h3>{{ locale.audience.goodTitle }}</h3>
+						<ul class="check-list">
+							{% for item in locale.audience.good %}
+								<li class="check-list__item">{{ rich(item.text) }}</li>
+							{% endfor %}
+						</ul>
+					</div>
+					<div class="audience__column">
+						<h3>{{ locale.audience.badTitle }}</h3>
+						<ul class="check-list check-list--negative">
+							{% for item in locale.audience.bad %}
+								<li class="check-list__item">{{ rich(item.text) }}</li>
+							{% endfor %}
+						</ul>
+						<p class="audience__note">{{ rich(locale.audience.note) }}</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
