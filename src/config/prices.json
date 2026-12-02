@@ -1,7 +1,7 @@
 {
 	"baseCurrency": "USD",
 	"monthlyFrom": 1.5,
-	"monthlyTo": 2.0,
+	"monthlyTo": 5.0,
 	"subdomainPrice": 0.2,
 	"rimtubDaily": 0.05,
 	"rimtubExtraAccountDaily": 0.01
