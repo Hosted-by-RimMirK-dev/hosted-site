@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+	<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+<title>RimTUB Hosted — RimTUB үшін хостинг | hosted.by.rimmirk.dev</title>
+<meta content="RimTUB үшін нативті хостинг: бірнеше минутта іске қосу, Docker оқшаулауы және түсінікті панель. Параметрлерді, телефон нөмірлерін және токендерді өзіңіз енгізесіз — оларды берудің қажеті жоқ." name="description" />
+<meta content="RimTUB, RimTUB Hosted, RimTUB хостингі, юзербот хостингі, Telegram юзербот, Pterodactyl, Docker" name="keywords" />
+<meta content="RimMirK" name="author" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="googlebot" />
+<meta content="strict-origin-when-cross-origin" name="referrer" />
+<meta content="telephone=no" name="format-detection" />
+
+<link href="https://hosted.by.rimmirk.dev/kk/rimtub/" rel="canonical" />
+
+<link href="https://hosted.by.rimmirk.dev/rimtub/" hreflang="ru" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/en/rimtub/" hreflang="en" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uk/rimtub/" hreflang="uk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/kk/rimtub/" hreflang="kk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uz/rimtub/" hreflang="uz" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/rimtub/" hreflang="x-default" rel="alternate" />
+
+
+<meta content="dark" name="color-scheme" />
+<meta content="#0b0e13" name="theme-color" />
+<meta content="hosted.by.rimmirk.dev" name="application-name" />
+<meta content="hosted.by" name="apple-mobile-web-app-title" />
+<meta content="yes" name="mobile-web-app-capable" />
+<meta content="yes" name="apple-mobile-web-app-capable" />
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style" />
+<meta content="#0d1117" name="msapplication-TileColor" />
+<meta content="/icons/mstile-150x150.png" name="msapplication-TileImage" />
+<meta content="/browserconfig.xml" name="msapplication-config" />
+
+<meta content="website" property="og:type" />
+<meta content="hosted.by.rimmirk.dev" property="og:site_name" />
+<meta content="https://hosted.by.rimmirk.dev/kk/rimtub/" property="og:url" />
+<meta content="RimTUB Hosted — RimTUB үшін нативті хостинг" property="og:title" />
+<meta content="RimTUB-ты бірнеше минутта іске қосыңыз: Docker оқшаулауы, түсінікті панель және өзіңіз енгізетін параметрлер." property="og:description" />
+<meta content="kk_KZ" property="og:locale" />
+
+
+<meta content="ru_RU" property="og:locale:alternate" />
+
+
+
+<meta content="en_US" property="og:locale:alternate" />
+
+
+
+<meta content="uk_UA" property="og:locale:alternate" />
+
+
+
+
+
+<meta content="uz_UZ" property="og:locale:alternate" />
+
+
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image:secure_url" />
+<meta content="image/png" property="og:image:type" />
+<meta content="512" property="og:image:width" />
+<meta content="512" property="og:image:height" />
+<meta content="RimTUB Hosted hosted.by.rimmirk.dev хостингінде" property="og:image:alt" />
+
+<meta content="summary" name="twitter:card" />
+<meta content="RimTUB Hosted — RimTUB үшін нативті хостинг" name="twitter:title" />
+<meta content="RimTUB-ты бірнеше минутта іске қосыңыз: Docker оқшаулауы, түсінікті панель және өзіңіз енгізетін параметрлер." name="twitter:description" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" name="twitter:image" />
+<meta content="RimTUB Hosted hosted.by.rimmirk.dev хостингінде" name="twitter:image:alt" />
+
+<link href="/favicon.ico" rel="icon" sizes="any" />
+<link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+<link href="/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+<link href="/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="/icons/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png" />
+<link href="/icons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png" />
+<link href="/icons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png" />
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" />
+<link href="/icons/apple-touch-icon-57x57.png" rel="apple-touch-icon" sizes="57x57" />
+<link href="/icons/apple-touch-icon-60x60.png" rel="apple-touch-icon" sizes="60x60" />
+<link href="/icons/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72" />
+<link href="/icons/apple-touch-icon-76x76.png" rel="apple-touch-icon" sizes="76x76" />
+<link href="/icons/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114" />
+<link href="/icons/apple-touch-icon-120x120.png" rel="apple-touch-icon" sizes="120x120" />
+<link href="/icons/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144" />
+<link href="/icons/apple-touch-icon-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+<link href="/icons/apple-touch-icon-167x167.png" rel="apple-touch-icon" sizes="167x167" />
+<link href="/icons/apple-touch-icon-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+<link color="#58d68d" href="/icons/safari-pinned-tab.svg" rel="mask-icon" />
+<link href="/site.webmanifest" rel="manifest" />
+<link href="/css/main.css" rel="stylesheet" />
+
+<script>
+	;(function () {
+		const searchParams = new URLSearchParams(location.search)
+		const requestedLanguage = (searchParams.get('l') || '').toLowerCase()
+		const languagePaths = {"ru":"/rimtub/","en":"/en/rimtub/","uk":"/uk/rimtub/","kk":"/kk/rimtub/","uz":"/uz/rimtub/"}
+
+		if (
+			!Object.prototype.hasOwnProperty.call(languagePaths, requestedLanguage) ||
+			(location.pathname !== '/' && location.pathname !== '/index.html')
+		) {
+			return
+		}
+
+		searchParams.delete('l')
+		const query = searchParams.toString()
+		location.replace(languagePaths[requestedLanguage] + (query ? '?' + query : '') + location.hash)
+	})()
+</script>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"hosted.by.rimmirk.dev","url":"https://hosted.by.rimmirk.dev/","inLanguage":"kk"}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"RimTUB Hosted","serviceType":"RimTUB hosting","url":"https://hosted.by.rimmirk.dev/kk/rimtub/","inLanguage":"kk","description":"RimTUB үшін нативті хостинг: жеке Docker контейнері, түсінікті панель және қатынасты өзіңіз баптау.","image":"https://hosted.by.rimmirk.dev/img/logo_512x512.png","provider":{"@type":"Person","name":"RimMirK","url":"https://rimmirk.dev","sameAs":["https://t.me/RimMirK","https://github.com/RimMirK"]},"areaServed":"Worldwide","offers":{"@type":"Offer","priceCurrency":"USD","price":"0.05","description":"Бір Telegram аккаунтымен RimTUB хостингінің бір күні"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"kk","mainEntity":[{"@type":"Question","name":"RimTUB Hosted дегеніміз не?","acceptedAnswer":{"@type":"Answer","text":"Бұл RimTUB үшін бөлек хостинг қызметі: дайын Docker контейнері және юзерботты өзіңіз баптап, іске қосатын басқару панелі."}},{"@type":"Question","name":"Құпия сөзді немесе телефон нөмірін беруім керек пе?","acceptedAnswer":{"@type":"Answer","text":"Жоқ. Телефон нөмірлерін, құпия сөздерді және токендерді панельдегі параметрлер формасында өзіңіз енгізесіз. Бұл деректерді маған хабарлаудың қажеті жоқ."}},{"@type":"Question","name":"RimTUB Hosted қанша тұрады?","acceptedAnswer":{"@type":"Answer","text":"Бір Telegram аккаунты үшін күніне $0.05, әр қосымша аккаунт үшін күніне $0.01. Нақты шарттарды іске қосу алдында келісеміз."}},{"@type":"Question","name":"Қанша ресурс бөлінеді?","acceptedAnswer":{"@type":"Answer","text":"Негізінде — 300 МБ RAM және 300 МБ диск. Бұл бірнеше аккаунтқа жетеді; көбірек қажет болса, бөлек талқылаймыз."}},{"@type":"Question","name":"Бірнеше аккаунтты іске қосуға бола ма?","acceptedAnswer":{"@type":"Answer","text":"Иә. Әр қосымша аккаунт бөлек төленеді, баптау сол панельде орындалады."}},{"@type":"Question","name":"Бұл RimTUB ресми хостингі ме?","acceptedAnswer":{"@type":"Answer","text":"Бұл — жобаның әзірлеушісі ретінде мен RimTUB үшін дайындаған бөлек хостинг. Ол басқа сервистермен байланысты емес және менің серверімде жұмыс істейді."}}]}</script>
+
+
+
+<script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+
+
+</head>
+
+<body>
+	<header class="site-header">
+	<div class="page-container">
+		<div class="site-header__top">
+			<a class="site-logo" href="/kk/#about">hosted.by.<span class="site-logo__accent">RimMirK</span>.dev</a>
+
+			<div aria-label="Тіл" class="language-switcher">
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/rimtub/"
+					hreflang="ru"
+					lang="ru"
+					>RU</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/en/rimtub/"
+					hreflang="en"
+					lang="en"
+					>EN</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/uk/rimtub/"
+					hreflang="uk"
+					lang="uk"
+					>UK</a>
+				
+				<a
+					aria-current="true"
+					class="language-switcher__link"
+					href="/kk/rimtub/"
+					hreflang="kk"
+					lang="kk"
+					>KK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/uz/rimtub/"
+					hreflang="uz"
+					lang="uz"
+					>UZ</a>
+				
+			</div>
+		</div>
+
+		<nav aria-label="Негізгі мәзір" class="main-nav">
+			<ul class="main-nav__list">
+				<li><a class="main-nav__link" href="/kk/#about">Басты бет</a></li>
+				<li><a class="main-nav__link" href="/kk/#features">Мүмкіндіктер</a></li>
+				<li><a class="main-nav__link" href="/kk/#audience">Кімге арналған</a></li>
+				<li><a class="main-nav__link" href="/kk/#how-it-works">Қалай бастауға болады</a></li>
+				<li><a class="main-nav__link" href="/kk/#pricing">Бағасы</a></li>
+				<li><a class="main-nav__link" href="/kk/#faq">Сұрақтар</a></li>
+				<li><a class="main-nav__link" href="/kk/rimtub/" aria-current="page">RimTUB</a></li>
+				<li><a class="main-nav__link main-nav__link--accent" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">Хостингке тапсырыс беру</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+	<main>
+		
+<section class="page-section page-section--hero" id="rimtub-hero">
+	<div class="page-container hero">
+		<div class="hero__content">
+			<p class="rimtub-badge">RimTUB Hosted</p>
+			<h1>RimTUB үшін нативті хостинг</h1>
+			<p class="hero__text">RimTUB Hosted — дәл RimTUB қажет адамдарға арналған бөлек қызмет. Іске қосу бірнеше минут алады: панельге қатынас аласыз, параметрлерді толтырып, юзерботты іске қосасыз.</p>
+			<p class="hero__text">VPS жалдаудың, серверді қолмен дайындаудың және консольмен айналысудың қажеті жоқ. Барлық басқару Pterodactyl панелінде.</p>
+			<div class="button-group">
+				<a class="button" href="https://stage.hosted.rimtub.app/" rel="noopener noreferrer" target="_blank"
+					>RimTUB Hosted-қа өту</a
+				><a class="text-link" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank"
+					>Іске қосуды талқылау</a
+				>
+			</div>
+		</div>
+		<div class="hero__terminal">
+			<div aria-hidden="true" class="terminal-card">
+				<div class="terminal-card__bar">
+					<span class="terminal-card__dot"></span>
+					<span class="terminal-card__dot"></span>
+					<span class="terminal-card__dot"></span>
+				</div>
+				<div class="terminal-card__body">
+					<span class="terminal-card__prompt">$</span> rimtub --hosted<br />
+					
+						<span class="terminal-card__status">ok</span> нативті орта<br />
+					
+						<span class="terminal-card__status">ok</span> Docker контейнері<br />
+					
+						<span class="terminal-card__status">ok</span> панельге қатынас<br />
+					
+						<span class="terminal-card__status">ok</span> деректерді өзіңіз енгізесіз<br />
+					
+					<span class="terminal-card__prompt">$</span> <span class="terminal-card__status">_</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-features">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/features</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Бөлімге сілтемені көшіру: Неге RimTUB Hosted"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Неге RimTUB Hosted
+				</h2>
+				<div class="content-columns">
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Нативті хостинг</h3>
+							<p class="feature-item__text">RimTUB Hosted — RimTUB үшін арнайы дайындалған хостинг. Сәйкес шаблон іздеудің және ортаны қолмен жинаудың қажеті жоқ: контейнер юзерботты іске қосуға дайын.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Docker оқшаулауы</h3>
+							<p class="feature-item__text">Әр RimTUB жеке Docker контейнерінде жұмыс істейді. Оның өз файлдары, процестері және ресурстары бар, сондықтан жобалар бір-біріне кедергі жасамайды.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Түсінікті панель</h3>
+							<p class="feature-item__text">Басқару Pterodactyl арқылы жүреді: іске қосу, тоқтату, консоль, файлдар және параметрлер бір интерфейсте. Консольге команда жазу міндетті емес.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Әзірлеуші қолдауы</h3>
+							<p class="feature-item__text">RimTUB — менің жобам, сондықтан іске қосу және баптау бойынша көмек оны ішінен білетін адамнан келеді.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-how-it-works">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/how-it-works</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Бөлімге сілтемені көшіру: Бұл қалай жұмыс істейді"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Бұл қалай жұмыс істейді
+				</h2>
+				<ol class="steps-list">
+					
+						<li class="steps-list__item">Telegram-ға жазып, RimTUB-ты іске қосқыңыз келетінін қысқаша айтыңыз.</li>
+					
+						<li class="steps-list__item">Мен жеке контейнер дайындап, Pterodactyl панеліне қатынас беремін.</li>
+					
+						<li class="steps-list__item">Панельде RimTUB-ты ашып, параметрлер формасын толтырыңыз: телефон нөмірі, бот токені және басқа параметрлер.</li>
+					
+						<li class="steps-list__item">Құпия сөздерді, телефон нөмірлерін және токендерді өзіңіз енгізесіз. Оларды маған хабарлаудың қажеті жоқ.</li>
+					
+						<li class="steps-list__item">Контейнерді іске қосып, консольдегі код арқылы Telegram-да авторизациядан өтіңіз. Содан кейін юзербот жұмысқа дайын.</li>
+					
+				</ol>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-pricing">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/pricing</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Бөлімге сілтемені көшіру: Құны"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Құны
+				</h2>
+				<div class="content-columns">
+					<div class="info-card">
+						<p class="info-card__price">$0.05</p>
+						<p class="pricing__monthly-label">бір Telegram аккаунты үшін күніне</p>
+						<p class="pricing__note">+ әр қосымша аккаунт үшін күніне $0.01</p>
+						<p class="pricing__text">Төлем күн сайын баланс арқылы жүреді. Нақты құны мен қолжетімді төлем әдістерін іске қосу алдында келісеміз.</p>
+						<div class="button-group button-group--compact">
+							<a
+								class="button"
+								href="https://stage.hosted.rimtub.app/"
+								rel="noopener noreferrer"
+								target="_blank"
+								>RimTUB Hosted-қа өту</a
+							>
+						</div>
+					</div>
+					<div class="pricing__details">
+						<h3>Не кіреді</h3>
+						<ul class="check-list">
+							
+								<li class="check-list__item">RimTUB үшін бір Telegram аккаунты</li>
+							
+								<li class="check-list__item">300 МБ RAM және 300 МБ дискілік орын</li>
+							
+								<li class="check-list__item">Жеке Docker контейнері</li>
+							
+								<li class="check-list__item">Pterodactyl панеліне қатынас</li>
+							
+								<li class="check-list__item">Іске қосу және баптау бойынша көмек</li>
+							
+						</ul>
+						<p class="pricing__details-text">Көбірек аккаунт немесе ресурс қажет болса, оны бөлек талқылауға болады.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-security">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/security</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Бөлімге сілтемені көшіру: Қауіпсіздік және қатынас"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Қауіпсіздік және қатынас
+				</h2>
+				<div class="content-columns">
+					
+						<div class="security__item">
+							<h3>Деректерді өзіңіз енгізесіз</h3>
+							<p class="security__text">Барлық параметрлерді, телефон нөмірлерін, құпия сөздер мен токендерді басқару панеліндегі ыңғайлы форма арқылы өзіңіз енгізесіз. Оларды маған хабарлаудың қажеті жоқ.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Жеке орта</h3>
+							<p class="security__text">RimTUB өз Docker контейнерінде жұмыс істейді және сервердегі басқа жобалар мен файлдарға қатынаса алмайды.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Қатынас тек сізде</h3>
+							<p class="security__text">Панельге қатынас жеке беріледі. Аккаунт құпия сөзі мен токендер сізде қалады — мен оларды сақтамаймын және сұрамаймын.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-terms">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/terms</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Бөлімге сілтемені көшіру: Шарттар"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Шарттар
+				</h2>
+				<p class="terms__text">RimTUB үшін бөлек пайдалану шарттары қолданылады. Іске қосу алдында олармен танысып, сұрақ қоя аласыз. Осы сайттағы жалпы хостинг шарттары да күшінде қалады.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-faq">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/faq</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Бөлімге сілтемені көшіру: RimTUB туралы жиі сұрақтар"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					RimTUB туралы жиі сұрақтар
+				</h2>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">RimTUB Hosted дегеніміз не?</summary>
+						<p class="faq-item__answer">Бұл RimTUB үшін бөлек хостинг қызметі: дайын Docker контейнері және юзерботты өзіңіз баптап, іске қосатын басқару панелі.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Құпия сөзді немесе телефон нөмірін беруім керек пе?</summary>
+						<p class="faq-item__answer">Жоқ. Телефон нөмірлерін, құпия сөздерді және токендерді панельдегі параметрлер формасында өзіңіз енгізесіз. Бұл деректерді маған хабарлаудың қажеті жоқ.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">RimTUB Hosted қанша тұрады?</summary>
+						<p class="faq-item__answer">Бір Telegram аккаунты үшін күніне $0.05, әр қосымша аккаунт үшін күніне $0.01. Нақты шарттарды іске қосу алдында келісеміз.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Қанша ресурс бөлінеді?</summary>
+						<p class="faq-item__answer">Негізінде — 300 МБ RAM және 300 МБ диск. Бұл бірнеше аккаунтқа жетеді; көбірек қажет болса, бөлек талқылаймыз.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Бірнеше аккаунтты іске қосуға бола ма?</summary>
+						<p class="faq-item__answer">Иә. Әр қосымша аккаунт бөлек төленеді, баптау сол панельде орындалады.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Бұл RimTUB ресми хостингі ме?</summary>
+						<p class="faq-item__answer">Бұл — жобаның әзірлеушісі ретінде мен RimTUB үшін дайындаған бөлек хостинг. Ол басқа сервистермен байланысты емес және менің серверімде жұмыс істейді.</p>
+					</details>
+				
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-cta">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/start</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Бөлімге сілтемені көшіру: RimTUB-ты іске қосуға дайынсыз ба?"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					RimTUB-ты іске қосуға дайынсыз ба?
+				</h2>
+				<p class="terms__text">Telegram-ға жазыңыз немесе RimTUB Hosted сайтына өтіңіз — іске қосу, ресурстар және шарттарды талқылаймыз.</p>
+				<div class="button-group">
+					<a class="button" href="https://stage.hosted.rimtub.app/" rel="noopener noreferrer" target="_blank"
+						>RimTUB Hosted-қа өту</a
+					><a class="text-link" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank"
+						>Telegram-ға жазу</a
+					>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	</main>
+	<footer class="site-footer">
+	<div class="page-container site-footer__inner">
+		<span>Hosted by RimMirK. All rights reserved.</span>
+		<a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">Клиенттерге арналған Pterodactyl панелі</a>
+		
+			<span
+				>РФ-тағы төлем бойынша серіктес:
+				<a href="https://t.me/MRanuke" rel="noopener noreferrer" target="_blank"
+					>@MRanuke</a
+				></span
+			>
+		
+		
+			<span
+				>Сайт әзірлеу:
+				<a href="https://t.me/kingoffdarkness" rel="noopener" target="_blank"
+					>KingOffDarkness</a
+				></span
+			>
+		
+		<span
+			>Ашық код:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site" rel="noopener noreferrer" target="_blank">GitHub</a></span
+		>
+		<span
+			>Лицензия:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site/blob/main/LICENSE" rel="noopener noreferrer" target="_blank"
+				>GNU GPL-3.0</a
+			></span
+		>
+	</div>
+</footer>
+
+	<script id="price-data" type="application/json">{"base":"USD","apiUrl":"https://open.er-api.com/v6/latest/{base}","refreshHours":6,"needed":["UAH","RUB","KZT","UZS"],"prices":{"monthlyFromCents":150,"monthlyToCents":500,"rimtubDailyCents":5,"rimtubExtraAccountDailyCents":1},"currencies":{"USD":{"symbol":"$","position":"before","decimals":2,"roundTo":0.01,"space":false},"UAH":{"symbol":"грн","position":"after","decimals":0,"roundTo":10,"space":true},"RUB":{"symbol":"руб.","position":"after","decimals":0,"roundTo":5,"space":true},"KZT":{"symbol":"₸","position":"after","decimals":0,"roundTo":10,"space":true},"UZS":{"symbol":"soʻm","position":"after","decimals":0,"roundTo":1000,"space":true}},"rates":{"USD":1,"UAH":45.057937,"RUB":82.142513,"KZT":458.0581,"UZS":11987.812365},"lang":"kk","symbolsByLanguage":{"en":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"},"uz":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"}}}</script>
+	<script src="/js/main.js" type="module"></script>
+</body>
+
+</html>

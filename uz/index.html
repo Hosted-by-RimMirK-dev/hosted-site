@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+	<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+<title>Telegram-botlar va saytlar uchun hosting $1.50-dan | hosted.by.rimmirk.dev</title>
+<meta content="Kichik loyihalar uchun arzon hosting: Telegram-botlar, saytlar, API va oʻquv ishlari. Alohida Docker-konteyner, Pterodactyl paneli, oyiga $1.50-dan." name="description" />
+<meta content="hosting, telegram bot hosting, arzon hosting, sayt hosting, API hosting, Docker hosting, Pterodactyl, python bot uchun hosting, talabalar uchun hosting" name="keywords" />
+<meta content="RimMirK" name="author" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="googlebot" />
+<meta content="strict-origin-when-cross-origin" name="referrer" />
+<meta content="telephone=no" name="format-detection" />
+
+<link href="https://hosted.by.rimmirk.dev/uz/" rel="canonical" />
+
+<link href="https://hosted.by.rimmirk.dev/" hreflang="ru" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/en/" hreflang="en" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uk/" hreflang="uk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/kk/" hreflang="kk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uz/" hreflang="uz" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/" hreflang="x-default" rel="alternate" />
+
+
+<meta content="dark" name="color-scheme" />
+<meta content="#0b0e13" name="theme-color" />
+<meta content="hosted.by.rimmirk.dev" name="application-name" />
+<meta content="hosted.by" name="apple-mobile-web-app-title" />
+<meta content="yes" name="mobile-web-app-capable" />
+<meta content="yes" name="apple-mobile-web-app-capable" />
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style" />
+<meta content="#0d1117" name="msapplication-TileColor" />
+<meta content="/icons/mstile-150x150.png" name="msapplication-TileImage" />
+<meta content="/browserconfig.xml" name="msapplication-config" />
+
+<meta content="website" property="og:type" />
+<meta content="hosted.by.rimmirk.dev" property="og:site_name" />
+<meta content="https://hosted.by.rimmirk.dev/uz/" property="og:url" />
+<meta content="Telegram-botlar va saytlar uchun hosting $1.50-dan" property="og:title" />
+<meta content="Botingiz, saytingiz yoki API’ingiz uchun alohida Docker-konteyner va Pterodactyl paneli. Oyiga $1.50-dan." property="og:description" />
+<meta content="uz_UZ" property="og:locale" />
+
+
+<meta content="ru_RU" property="og:locale:alternate" />
+
+
+
+<meta content="en_US" property="og:locale:alternate" />
+
+
+
+<meta content="uk_UA" property="og:locale:alternate" />
+
+
+
+<meta content="kk_KZ" property="og:locale:alternate" />
+
+
+
+
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image:secure_url" />
+<meta content="image/png" property="og:image:type" />
+<meta content="512" property="og:image:width" />
+<meta content="512" property="og:image:height" />
+<meta content="hosted.by.rimmirk.dev logotipi: terminal belgisi" property="og:image:alt" />
+
+<meta content="summary" name="twitter:card" />
+<meta content="Telegram-botlar va saytlar uchun hosting $1.50-dan" name="twitter:title" />
+<meta content="Botingiz, saytingiz yoki API’ingiz uchun alohida Docker-konteyner va Pterodactyl paneli. Oyiga $1.50-dan." name="twitter:description" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" name="twitter:image" />
+<meta content="hosted.by.rimmirk.dev logotipi: terminal belgisi" name="twitter:image:alt" />
+
+<link href="/favicon.ico" rel="icon" sizes="any" />
+<link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+<link href="/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+<link href="/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="/icons/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png" />
+<link href="/icons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png" />
+<link href="/icons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png" />
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" />
+<link href="/icons/apple-touch-icon-57x57.png" rel="apple-touch-icon" sizes="57x57" />
+<link href="/icons/apple-touch-icon-60x60.png" rel="apple-touch-icon" sizes="60x60" />
+<link href="/icons/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72" />
+<link href="/icons/apple-touch-icon-76x76.png" rel="apple-touch-icon" sizes="76x76" />
+<link href="/icons/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114" />
+<link href="/icons/apple-touch-icon-120x120.png" rel="apple-touch-icon" sizes="120x120" />
+<link href="/icons/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144" />
+<link href="/icons/apple-touch-icon-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+<link href="/icons/apple-touch-icon-167x167.png" rel="apple-touch-icon" sizes="167x167" />
+<link href="/icons/apple-touch-icon-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+<link color="#58d68d" href="/icons/safari-pinned-tab.svg" rel="mask-icon" />
+<link href="/site.webmanifest" rel="manifest" />
+<link href="/css/main.css" rel="stylesheet" />
+
+<script>
+	;(function () {
+		const searchParams = new URLSearchParams(location.search)
+		const requestedLanguage = (searchParams.get('l') || '').toLowerCase()
+		const languagePaths = {"ru":"/","en":"/en/","uk":"/uk/","kk":"/kk/","uz":"/uz/"}
+
+		if (
+			!Object.prototype.hasOwnProperty.call(languagePaths, requestedLanguage) ||
+			(location.pathname !== '/' && location.pathname !== '/index.html')
+		) {
+			return
+		}
+
+		searchParams.delete('l')
+		const query = searchParams.toString()
+		location.replace(languagePaths[requestedLanguage] + (query ? '?' + query : '') + location.hash)
+	})()
+</script>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"hosted.by.rimmirk.dev","url":"https://hosted.by.rimmirk.dev/","inLanguage":"uz"}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Kichik loyihalar uchun hosting","serviceType":"Web hosting","url":"https://hosted.by.rimmirk.dev/uz/","inLanguage":"uz","description":"Kichik loyihalar uchun arzon hosting: Telegram-botlar, saytlar, API va oʻquv ishlari. Alohida Docker-konteyner, Pterodactyl paneli, oyiga $1.50-dan.","image":"https://hosted.by.rimmirk.dev/img/logo_512x512.png","provider":{"@type":"Person","name":"RimMirK","url":"https://rimmirk.dev","sameAs":["https://t.me/RimMirK","https://github.com/RimMirK"]},"areaServed":"Worldwide","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"1.50","highPrice":"5.00","description":"Kichik loyihani alohida Docker-konteynerda bir oy hostingda joylashtirish"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"uz","mainEntity":[{"@type":"Question","name":"Bu VPS mi?","acceptedAnswer":{"@type":"Answer","text":"Yoʻq. Bu Pterodactyl orqali ilovalar hostingi: loyiha uchun alohida Docker-konteyner, serverning oʻziga root-kirishsiz."}},{"@type":"Question","name":"«Alohida konteyner» nima degani?","acceptedAnswer":{"@type":"Answer","text":"Bu bitta loyiha ishlaydigan alohida muhit. Bir nechta mustaqil ilova alohida joylashtiriladi va alohida buyurtma hisoblanadi."}},{"@type":"Question","name":"Telegram-bot uchun mos keladimi?","acceptedAnswer":{"@type":"Answer","text":"Ha. Python va Node.js asosidagi Telegram-botlar ushbu hostingdagi eng keng tarqalgan loyihalardan hisoblanadi."}},{"@type":"Question","name":"Sayt yoki API joylashtirish mumkinmi?","acceptedAnswer":{"@type":"Answer","text":"Ha, agar ilova Pterodactyl’da ishga tushirish uchun mos boʻlsa. Saytlar, API, backend va oddiy HTML-sahifalarni muhokama qilish mumkin."}},{"@type":"Question","name":"Domenni ulash mumkinmi?","acceptedAnswer":{"@type":"Answer","text":"Ha, oʻz domeningizdan foydalanishingiz mumkin. Shuningdek, SSL/TLS bilan hosted.by.rimmirk.dev subdomenini ham muhokama qilish mumkin."}},{"@type":"Question","name":"Bir nechta loyihani joylashtirish mumkinmi?","acceptedAnswer":{"@type":"Answer","text":"Ha. Har bir mustaqil loyiha alohida konteyner oladi va alohida rasmiylashtiriladi."}},{"@type":"Question","name":"Egg nima?","acceptedAnswer":{"@type":"Answer","text":"Pterodactyl’dagi Egg - bu ilovani ishga tushirish shabloni. Joylashtirish uchun mos shablon kerak. Loyihangizga qaysi biri kerakligini bilmasangiz, yozing, birga aniqlaymiz."}},{"@type":"Question","name":"Joylashtirish qancha turadi?","acceptedAnswer":{"@type":"Answer","text":"Qat’iy tariflar yoʻq. Narx loyiha talablariga bogʻliq; kichik oddiy ilova uchun moʻljal oyiga $1.50 – 5.00 ni tashkil etadi."}},{"@type":"Question","name":"Serverni bir oydan kam muddatga ijaraga olish mumkinmi?","acceptedAnswer":{"@type":"Answer","text":"Ha. Telegram’dagi billing-panelda ijarani 1 kundan boshlab olish va mustaqil uzaytirish mumkin. Buyurtma berish va balansni toʻldirish avvalgidek men orqali amalga oshiriladi."}},{"@type":"Question","name":"Panelga qanday kirish mumkin?","acceptedAnswer":{"@type":"Answer","text":"Shartlar kelishilib, toʻlov qilingandan keyin konteyner tayyorlanadi, soʻng men panelga kirish huquqini beraman: panel.hosted.by.rimmirk.dev."}},{"@type":"Question","name":"Qoʻshimcha resurslar kerak boʻlsa, nima qilish kerak?","acceptedAnswer":{"@type":"Answer","text":"Telegramda yozing. Shunday talablar bilan loyihani joylashtirish mumkinligini tekshiramiz va narxni alohida muhokama qilamiz."}},{"@type":"Question","name":"Server qayerda joylashgan?","acceptedAnswer":{"@type":"Answer","text":"Server joylashuvini shaxsan aniqlashtiring."}},{"@type":"Question","name":"Loyihani qanchalik tez ishga tushirish mumkin?","acceptedAnswer":{"@type":"Answer","text":"Talablar kelishilib, toʻlov qilingandan keyin ishga tushirish odatda bir necha daqiqa oladi. Javob vaqti xabarni qachon koʻrishimga bogʻliq."}},{"@type":"Question","name":"Ilovani ishga tushirishga yordam berasizmi?","acceptedAnswer":{"@type":"Answer","text":"Ha, oʻrnatish va sozlash boʻyicha yordam soʻrab murojaat qilishingiz mumkin. Odatda bu bepul, lekin murakkab vazifalar uchun qoʻshimcha toʻlov boʻlishi mumkin."}},{"@type":"Question","name":"Oʻyin serverini joylashtirish mumkinmi?","acceptedAnswer":{"@type":"Answer","text":"Mumkin, lekin oʻyin serverlari sezilarli darajada koʻproq resurs talab qiladi va qimmatroq turadi. Avval aniq loyihani muhokama qilish kerak."}},{"@type":"Question","name":"Qanday loyihalarni joylashtirish mumkin emas?","acceptedAnswer":{"@type":"Answer","text":"Spam, fishing, zararli dasturiy ta’minot, kazino, noqonuniy loyihalar va kulrang zonadagi narsalar. Manba kodi maxsus dasturiy ta’minot yordamida tekshiriladi. Shubhali holatlar buyurtmadan oldin muhokama qilinadi."}},{"@type":"Question","name":"Qanday bogʻlanish mumkin?","acceptedAnswer":{"@type":"Answer","text":"Telegramda yozing: @RimMirK. Muloqot tili muhim emas."}}]}</script>
+
+
+
+<script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+
+
+</head>
+
+<body>
+	<header class="site-header">
+	<div class="page-container">
+		<div class="site-header__top">
+			<a class="site-logo" href="/uz/#about">hosted.by.<span class="site-logo__accent">RimMirK</span>.dev</a>
+
+			<div aria-label="Til" class="language-switcher">
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/"
+					hreflang="ru"
+					lang="ru"
+					>RU</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/en/"
+					hreflang="en"
+					lang="en"
+					>EN</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/uk/"
+					hreflang="uk"
+					lang="uk"
+					>UK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/kk/"
+					hreflang="kk"
+					lang="kk"
+					>KK</a>
+				
+				<a
+					aria-current="true"
+					class="language-switcher__link"
+					href="/uz/"
+					hreflang="uz"
+					lang="uz"
+					>UZ</a>
+				
+			</div>
+		</div>
+
+		<nav aria-label="Asosiy menyu" class="main-nav">
+			<ul class="main-nav__list">
+				<li><a class="main-nav__link" href="/uz/#about">Bosh sahifa</a></li>
+				<li><a class="main-nav__link" href="/uz/#features">Ichida nima bor</a></li>
+				<li><a class="main-nav__link" href="/uz/#audience">Kimlar uchun</a></li>
+				<li><a class="main-nav__link" href="/uz/#how-it-works">Qanday boshlash</a></li>
+				<li><a class="main-nav__link" href="/uz/#pricing">Narxi</a></li>
+				<li><a class="main-nav__link" href="/uz/#faq">Savollar</a></li>
+				<li><a class="main-nav__link" href="/uz/rimtub/">RimTUB</a></li>
+				<li><a class="main-nav__link main-nav__link--accent" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">Hosting buyurtma qilish</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+	<main>
+		
+	<section class="page-section page-section--hero" id="about">
+	<div class="page-container hero">
+		<div class="hero__content">
+			<h1>Loyihalaringiz uchun arzon hosting</h1>
+			<p class="hero__text">Loyihangiz tayyor, lekin uni qayerda ishga tushirishni bilmayapsizmi? Yoki buyurtmachi sayt yoki bot olib, endi u bilan nima qilishni bilmay qoldimi? Men kichik loyihalarni oʻz hostingimda joylashtiraman: saytlar, API, Telegram-botlar va boshqa ilovalar. Vazifani men bilan muhokama qilasiz, sozlashdan keyin esa panelga kirish huquqini olasiz va loyihani mustaqil boshqara olasiz.</p>
+			<p class="hero__text">Bu dasturchilar, talabalar va toʻliq VPS ijaraga olmasdan oʻz loyihasini ishga tushirishi kerak boʻlgan odamlar uchun kichik shaxsiy xizmat. Bevosita ishlaymiz, savdo boʻlimisiz va tiketlarsiz.</p>
+			<div class="rimtub-promo">
+				<p class="rimtub-promo__title">RimTUB Hosted</p>
+				<p class="rimtub-promo__text">Alohida xizmat: RimTUB uchun nativ hosting. Ishga tushirish bir necha daqiqa oladi, sozlamalarni panelda o&#39;zingiz kiritasiz — parollar va tokenlarni menga yuborish shart emas.</p>
+				<a class="button button--secondary" href="/uz/rimtub/">RimTUB haqida batafsil</a>
+			</div>
+			<div class="button-group">
+				<a class="button" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank"
+					>Hosting buyurtma qilish</a
+				><a class="text-link" href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank"
+					>Mijozlar uchun Pterodactyl paneli</a
+				>
+			</div>
+			
+	<div class="trustpilot">
+		<div
+			class="trustpilot-widget"
+			data-businessunit-id="6b057033dfcbffc160f95269"
+			data-locale="en-US"
+			data-style-height="52px"
+			data-style-width="100%"
+			data-template-id="56278e9abfbbba0bdcd568bc"
+			data-theme="dark">
+			<a href="https://www.trustpilot.com/review/hosted.by.rimmirk.dev" rel="noopener" target="_blank">Trustpilot</a>
+		</div>
+	</div>
+
+
+		</div>
+		<div class="hero__terminal"><div aria-hidden="true" class="terminal-card">
+	<div class="terminal-card__bar">
+		<span class="terminal-card__dot"></span><span class="terminal-card__dot"></span
+		><span class="terminal-card__dot"></span>
+	</div>
+	<div class="terminal-card__body">
+		<span class="terminal-card__prompt">$</span> project --check<br /><span
+			class="terminal-card__status"
+			>ok</span
+		>
+		requirements discussed<br /><span class="terminal-card__status">ok</span> project reviewed<br /><span
+			class="terminal-card__status"
+			>ok</span
+		>
+		container prepared<br /><span class="terminal-card__status">ok</span> panel access<br /><span
+			class="terminal-card__prompt"
+			>$</span
+		>
+		<span class="terminal-card__status">_</span>
+	</div>
+</div>
+</div>
+	</div>
+</section>
+
+	<section class="page-section" id="summary">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/summary</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Qisqacha asosiy narsalar"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Qisqacha asosiy narsalar
+				</h2>
+				<dl class="summary-list">
+					
+						<dt class="summary-list__term">format</dt>
+						<dd class="summary-list__value">bitta loyiha uchun Docker-konteyner, VPS emas</dd>
+					
+						<dt class="summary-list__term">narx</dt>
+						<dd class="summary-list__value">kichik loyiha uchun odatda oyiga taxminan $1.50 – 5.00</dd>
+					
+						<dt class="summary-list__term">ishga tushirish</dt>
+						<dd class="summary-list__value">kelishuv va toʻlovdan keyin odatda bir necha daqiqa oladi</dd>
+					
+						<dt class="summary-list__term">davr</dt>
+						<dd class="summary-list__value">1 kundan ijara, Telegram’dagi billing-panelda mustaqil uzaytirish</dd>
+					
+						<dt class="summary-list__term">muhokama</dt>
+						<dd class="summary-list__value">shartlarni ishga tushirishdan oldin shaxsan kelishamiz</dd>
+					
+						<dt class="summary-list__term">aloqa</dt>
+						<dd class="summary-list__value">Telegram, istalgan tilda yozishingiz mumkin</dd>
+					
+				</dl>
+				<p class="summary__note">Avval aynan nimani ishga tushirish kerakligini muhokama qilamiz. Format mos kelsa, shartlarni kelishib olamiz va boshlaymiz.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="features">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/features</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Hosting qanday ishlaydi"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Hosting qanday ishlaydi
+				</h2>
+				<div class="content-columns">
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Har bir loyiha uchun alohida</h3>
+							<p class="feature-item__text">Har bir loyihaning oʻz Docker-konteyneri bor. Agar ikkita bot va bitta saytni joylashtirish kerak boʻlsa, bu uchta alohida loyiha hisoblanadi. Bunday format kichik ilovalar uchun qulay, lekin VPS oʻrnini bosmaydi: serverning oʻziga root-kirish yoʻq.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Pterodactyl orqali boshqarish</h3>
+							<p class="feature-item__text">Pterodactyl - oʻyin serverlari va ilovalarni boshqarish uchun qulay panel, shuningdek serverni qoʻlda sozlash bilan ovora boʻlmaslikning asosiy sabablaridan biri. Bitta interfeysdan loyihani ishga tushirish va toʻxtatish, konsolni kuzatish, fayllar bilan ishlash va ishga tushirishni sozlash mumkin. Oddiy vazifalar uchun har safar serverga SSH orqali ulanish shart emas.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Telegram’dagi billing-panel</h3>
+							<p class="feature-item__text">Serverlarni Telegram’dagi billing-panel orqali mustaqil boshqarish va ijarani 1 kundan boshlab olish mumkin. Buyurtma berish va balansni toʻldirish avvalgidek men orqali amalga oshiriladi, lekin bir kunga uzaytirish uchun menga yozish endi shart emas: buni panelda oʻzingiz qilasiz.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Qoʻshimcha imkoniyatlar</h3>
+							<p class="feature-item__text">Agar loyihaga qoʻshimcha portlar, ma’lumotlar bazasi yoki zaxira nusxalar kerak boʻlsa, buni oldindan muhokama qilish mumkin. Imkoniyat va narx aniq vazifaga bogʻliq.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Ishga tushirishda yordam</h3>
+							<p class="feature-item__text">Agar loyiha ishga tushmasa yoki fayllar va sozlamalar bilan nima qilishni bilmasangiz, yordam soʻrashingiz mumkin. Odatda bu bepul, lekin murakkab vazifalar uchun qoʻshimcha toʻlov talab qilinishi mumkin.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="stack">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/stack</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Nimalarni ishga tushirish mumkin"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Nimalarni ishga tushirish mumkin
+				</h2>
+				<ul class="check-list">
+					
+						<li class="check-list__item">Python va Node.js asosidagi Telegram-botlar</li>
+					
+						<li class="check-list__item">Saytlar va backend-ilovalar</li>
+					
+						<li class="check-list__item">API va boshqa kichik xizmatlar</li>
+					
+						<li class="check-list__item">Statik HTML-sahifalar</li>
+					
+						<li class="check-list__item">Oʻquv, shaxsiy va kichik mijoz loyihalari</li>
+					
+						<li class="check-list__item">Oʻyin serverlari - alohida muhokama asosida va resurs talablari tufayli qimmatroq</li>
+					
+						<li class="check-list__item">RimTUB — Telegram userbot (alohida xizmat)</li>
+					
+				</ul>
+				<p class="stack__note">Boshqa texnologiyalarni ham muhokama qilish mumkin. Ishga tushirish uchun mos Pterodactyl shabloni (Egg) kerak.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="audience">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/audience</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Kimlarga mos, kimlarga mos emas"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Kimlarga mos, kimlarga mos emas
+				</h2>
+				<div class="content-columns">
+					<div class="audience__column">
+						<h3>Quyidagilar sizga tegishli boʻlsa, mos keladi</h3>
+						<ul class="check-list">
+							
+								<li class="check-list__item">Telegram-botlar, saytlar yoki API ishlab chiqasiz</li>
+							
+								<li class="check-list__item">Oʻqiysiz va oʻquv loyihangizni joylashtirmoqchisiz</li>
+							
+								<li class="check-list__item">Oʻzingiz yoki kichik buyurtmachi uchun biror narsa qilyapsiz</li>
+							
+								<li class="check-list__item">Tayyor loyiha oldingiz, lekin uni qayerda ishga tushirishni bilmaysiz</li>
+							
+								<li class="check-list__item">Ilovalarni joylashtirish bilan endigina tanishyapsiz</li>
+							
+								<li class="check-list__item">VPS’ni mustaqil administratorlik qilishni xohlamaysiz</li>
+							
+								<li class="check-list__item">RimTUBni serverni qo&#39;lda sozlamasdan ishga tushirmoqchisiz</li>
+							
+						</ul>
+					</div>
+					<div class="audience__column">
+						<h3>Quyidagilar kerak boʻlsa, mos kelmaydi</h3>
+						<ul class="check-list check-list--negative">
+							
+								<li class="check-list__item">Resurs talablari yuqori boʻlgan katta loyihani joylashtirish</li>
+							
+								<li class="check-list__item">Toʻliq VPS va root-kirishga ega boʻlish</li>
+							
+								<li class="check-list__item">Katta jamoada yoki kompaniya nomidan ishlash</li>
+							
+								<li class="check-list__item">Shaxsiy muloqotsiz toʻliq avtomatik rasmiylashtirish</li>
+							
+								<li class="check-list__item">Skam, zararli yoki noqonuniy loyihalarni joylashtirish</li>
+							
+						</ul>
+						<p class="audience__note">Ishga tushirishdan oldin hammasi Telegramda shaxsan muhokama qilinadi. Agar bunday format sizga mos kelmasa, boshqa xizmatni tanlagan ma’qul.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="how-it-works">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/how-it-works</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Qanday boshlash mumkin"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Qanday boshlash mumkin
+				</h2>
+				<ol class="steps-list">
+					
+						<li class="steps-list__item"><span>Telegramda menga yozing va loyiha haqida qisqacha gapirib bering: bu nima, nimada yozilgan va hosting nima uchun kerak.</span></li>
+					
+						<li class="steps-list__item"><span>Men talablarni koʻrib chiqaman va loyiha joylashtirish uchun mos yoki mos emasligini aytaman. Agar qoʻshimcha resurslar yoki imkoniyatlar kerak boʻlsa, ularni alohida muhokama qilamiz.</span></li>
+					
+						<li class="steps-list__item"><span>Kelishsak, siz shartlar bilan tanishasiz. Barcha savollar va bahsli jihatlarni ish boshlanishidan oldin muhokama qilish mumkin.</span></li>
+					
+						<li class="steps-list__item"><span>Shartlar kelishilgach, kerakli ijara muddati uchun balansni men orqali toʻldirasiz.</span></li>
+					
+						<li class="steps-list__item"><span>Men konteynerni tayyorlayman va Pterodactyl paneliga kirish huquqini beraman. Keyin loyihani mustaqil boshqarasiz, ijarani Telegram’dagi billing-panelda uzaytirasiz yoki sozlash boʻyicha yordam soʻrab murojaat qilasiz.</span></li>
+					
+				</ol>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="pricing">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/pricing</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Bu qancha turadi"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Bu qancha turadi
+				</h2>
+				<div class="content-columns">
+					<div class="info-card">
+						<p class="info-card__price">$1.50 – 5.00</p>
+						<p class="pricing__monthly-label">kichik loyiha uchun oyiga</p>
+						<p class="pricing__approx-title">Taxminan boshqa valyutalarda:</p>
+						<ul class="pricing__approx-list">
+							
+								<li data-currency="UZS" data-price-range>18 000 – 60 000 soʻm</li>
+							
+								<li data-currency="UAH" data-price-range>70 – 230 UAH</li>
+							
+								<li data-currency="RUB" data-price-range>125 – 410 RUB</li>
+							
+								<li data-currency="KZT" data-price-range>690 – 2 290 KZT</li>
+							
+						</ul>
+						<p class="pricing__note">Boshqa valyutalardagi summalar taxminiy va kursga bogʻliq.</p>
+						<p class="pricing__text">Qat’iy tariflar yoʻq: narx loyihaga va kerakli resurslarga bogʻliq. Nimani ishga tushirmoqchi ekaningizni yozing, narxni birga muhokama qilamiz.</p>
+						<div class="button-group button-group--compact">
+							<a
+								class="button"
+								href="https://t.me/RimMirK"
+								rel="noopener noreferrer"
+								target="_blank"
+								>Buyurtma berish</a
+							>
+						</div>
+					</div>
+					<div class="pricing__details">
+						<h3>Sayt manzili</h3>
+						<p class="pricing__details-text">Oʻz domeningizdan foydalanishingiz yoki hosted.by.rimmirk.dev subdomenini oyiga taxminan $0.20 ga olishingiz mumkin. Subdomen uchun SSL/TLS narxga kiritilgan. Agar domen kerak boʻlmasa, bu bandni oʻtkazib yuborishingiz mumkin.</p>
+						<h3>Toʻlov</h3>
+						<p class="pricing__details-text">Buyurtma berish va balansni toʻldirish Telegramda men orqali amalga oshiriladi, shartlar va mavjud toʻlov usullarini ishga tushirishdan oldin kelishamiz. Keyin server va ijarani billing-panelda mustaqil boshqarishingiz mumkin, ijara 1 kundan boshlab mavjud.</p>
+						<div class="pricing__rimtub">
+							<h3>RimTUB Hosted</h3>
+							<p class="pricing__details-text">RimTUB uchun alohida xizmat: akkaunt uchun kuniga $0.05dan, qo&#39;shimcha akkaunt uchun kuniga $0.01. Shartlar va ishga tushirish alohida sahifada.</p>
+							<a class="text-link" href="/uz/rimtub/">RimTUB haqida batafsil</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="terms">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/terms</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Ish shartlari"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Ish shartlari
+				</h2>
+				<div class="content-columns">
+					
+						<div class="terms__item">
+							<h3>Shartlar</h3>
+							<p class="terms__text">Ish boshlashdan oldin siz shartnoma bilan tanishasiz. Unda asosiy kelishuvlar, tomonlarning majburiyatlari va ish tartibi mustahkamlab qoʻyilgan. Agar biror narsa savol tugʻdirsa, buni ishga tushirgandan keyin emas, oldindan muhokama qilamiz.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>Oldindan toʻlov</h3>
+							<p class="terms__text">Toʻlov balansni toʻldirish orqali oldindan kiritiladi, serverni esa 1 kundan boshlab ijaraga olish mumkin. Bu mening shaxsiy serverim, yirik kompaniya infratuzilmasi emas: men talabaman va bir necha oydan keyin nima boʻlishini oldindan bila olmayman. Shu sababli kafolatlay olmaydigan uzoq muddat davomida barqaror ishlashni va’da qilishni xohlamayman.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>Cheklovlar</h3>
+							<p class="terms__text">Spam, fishing, zararli dasturiy ta’minot, <strong>kazino</strong>, noqonuniy loyihalar va kulrang zonadagi narsalarni joylashtirmayman. Loyihalarning manba kodi maxsus dasturiy ta’minot yordamida tekshiriladi. Agar loyihaning vazifasi savol tugʻdirishi mumkin boʻlsa, uni buyurtmadan oldin muhokama qilgan ma’qul.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>RimTUB</h3>
+							<p class="terms__text">RimTUB uchun alohida foydalanish shartlari amal qiladi. Ular RimTUB Hosted sahifasida tavsiflangan.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="security">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/security</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Texnik tomoni"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Texnik tomoni
+				</h2>
+				<div class="content-columns">
+					
+						<div class="security__item">
+							<h3>Loyihalarni izolyatsiya qilish</h3>
+							<p class="security__text">Docker - eng keng tarqalgan konteynerlash texnologiyalaridan biri. Undan turli miqyosdagi kompaniyalar foydalanadi, chunki konteynerlar ilovalarni alohida muhitlarga joylashtirishga va ularni turli tizimlarda bashorat qilinadigan tarzda ishga tushirishga yordam beradi. Bu yerda har bir loyihaning oʻz fayllari va jarayonlari bor, Pterodactyl esa ishga tushirish va resurslarni boshqarishga yordam beradi. Bu qoʻshimcha izolyatsiya darajasi, sehrli qalqon emas: mutlaq xavfsizlikni na Docker, na boshqa biror texnologiya kafolatlaydi.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Joylashuv</h3>
+							<p class="security__text">Server joylashuvi va mavjud infratuzilmani shaxsan aniqlashtiring. Mijozlar uchun panel manzili: <a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">panel.hosted.by.rimmirk.dev</a>.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>RimTUB kirish ma&#39;lumotlari</h3>
+							<p class="security__text">RimTUB uchun barcha sozlamalar, telefon raqamlari, parollar va tokenlarni boshqaruv panelidagi qulay forma orqali o&#39;zingiz kiritasiz. Ularni menga aytish shart emas.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="me">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span><span class="terminal-window__path">~/me</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Bu ortida kim turibdi"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Bu ortida kim turibdi
+				</h2>
+				<p class="author__text">Men Python-dasturchiman, asosan Telegram-botlar va userbotlar bilan shugʻullanaman. Shu hostingda BARCHA loyihalarim ishlaydi, shu jumladan ushbu sayt ham. Agar siz ushbu sahifani oʻqiyotgan boʻlsangiz, bingo: hosting allaqachon ishlayapti va buni amalda koʻrsatib turibdi. Mijozlar loyihalarini oshkor qilmayman.</p>
+				<p class="author__text">Men ham RimTUB dasturchisiman — bu loyiha uchun shu yerda alohida hosting xizmati mavjud.</p>
+				<p class="author__text">Toʻgʻridan-toʻgʻri Telegram orqali aloqa: <a href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">@RimMirK</a>. Istalgan tilda yozishingiz mumkin. Xabarni koʻrishim bilan imkon qadar tez javob beraman.</p>
+				<p class="author__links"><a href="https://rimmirk.dev" rel="noopener" target="_blank">rimmirk.dev</a> <a href="https://github.com/RimMirK" rel="noopener" target="_blank">GitHub: RimMirK</a></p>
+				<p class="author__note">Men va loyihalarim haqida batafsil ma’lumot saytda, GitHub’da va Telegram profilimga mahkamlangan kanalda bor.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="faq">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span><span class="terminal-window__path">~/faq</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Boʻlim havolasini nusxalash: Koʻp beriladigan savollar"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Koʻp beriladigan savollar
+				</h2>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Bu VPS mi?</summary>
+						<p class="faq-item__answer">Yoʻq. Bu Pterodactyl orqali ilovalar hostingi: loyiha uchun alohida Docker-konteyner, serverning oʻziga root-kirishsiz.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">«Alohida konteyner» nima degani?</summary>
+						<p class="faq-item__answer">Bu bitta loyiha ishlaydigan alohida muhit. Bir nechta mustaqil ilova alohida joylashtiriladi va alohida buyurtma hisoblanadi.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Telegram-bot uchun mos keladimi?</summary>
+						<p class="faq-item__answer">Ha. Python va Node.js asosidagi Telegram-botlar ushbu hostingdagi eng keng tarqalgan loyihalardan hisoblanadi.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Sayt yoki API joylashtirish mumkinmi?</summary>
+						<p class="faq-item__answer">Ha, agar ilova Pterodactyl’da ishga tushirish uchun mos boʻlsa. Saytlar, API, backend va oddiy HTML-sahifalarni muhokama qilish mumkin.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Domenni ulash mumkinmi?</summary>
+						<p class="faq-item__answer">Ha, oʻz domeningizdan foydalanishingiz mumkin. Shuningdek, SSL/TLS bilan hosted.by.rimmirk.dev subdomenini ham muhokama qilish mumkin.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Bir nechta loyihani joylashtirish mumkinmi?</summary>
+						<p class="faq-item__answer">Ha. Har bir mustaqil loyiha alohida konteyner oladi va alohida rasmiylashtiriladi.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Egg nima?</summary>
+						<p class="faq-item__answer">Pterodactyl’dagi Egg - bu ilovani ishga tushirish shabloni. Joylashtirish uchun mos shablon kerak. Loyihangizga qaysi biri kerakligini bilmasangiz, yozing, birga aniqlaymiz.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Joylashtirish qancha turadi?</summary>
+						<p class="faq-item__answer">Qat’iy tariflar yoʻq. Narx loyiha talablariga bogʻliq; kichik oddiy ilova uchun moʻljal oyiga $1.50 – 5.00 ni tashkil etadi.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Serverni bir oydan kam muddatga ijaraga olish mumkinmi?</summary>
+						<p class="faq-item__answer">Ha. Telegram’dagi billing-panelda ijarani 1 kundan boshlab olish va mustaqil uzaytirish mumkin. Buyurtma berish va balansni toʻldirish avvalgidek men orqali amalga oshiriladi.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Panelga qanday kirish mumkin?</summary>
+						<p class="faq-item__answer">Shartlar kelishilib, toʻlov qilingandan keyin konteyner tayyorlanadi, soʻng men panelga kirish huquqini beraman: <a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">panel.hosted.by.rimmirk.dev</a>.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Qoʻshimcha resurslar kerak boʻlsa, nima qilish kerak?</summary>
+						<p class="faq-item__answer">Telegramda yozing. Shunday talablar bilan loyihani joylashtirish mumkinligini tekshiramiz va narxni alohida muhokama qilamiz.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Server qayerda joylashgan?</summary>
+						<p class="faq-item__answer">Server joylashuvini shaxsan aniqlashtiring.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Loyihani qanchalik tez ishga tushirish mumkin?</summary>
+						<p class="faq-item__answer">Talablar kelishilib, toʻlov qilingandan keyin ishga tushirish odatda bir necha daqiqa oladi. Javob vaqti xabarni qachon koʻrishimga bogʻliq.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Ilovani ishga tushirishga yordam berasizmi?</summary>
+						<p class="faq-item__answer">Ha, oʻrnatish va sozlash boʻyicha yordam soʻrab murojaat qilishingiz mumkin. Odatda bu bepul, lekin murakkab vazifalar uchun qoʻshimcha toʻlov boʻlishi mumkin.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Oʻyin serverini joylashtirish mumkinmi?</summary>
+						<p class="faq-item__answer">Mumkin, lekin oʻyin serverlari sezilarli darajada koʻproq resurs talab qiladi va qimmatroq turadi. Avval aniq loyihani muhokama qilish kerak.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Qanday loyihalarni joylashtirish mumkin emas?</summary>
+						<p class="faq-item__answer">Spam, fishing, zararli dasturiy ta’minot, <strong>kazino</strong>, noqonuniy loyihalar va kulrang zonadagi narsalar. Manba kodi maxsus dasturiy ta’minot yordamida tekshiriladi. Shubhali holatlar buyurtmadan oldin muhokama qilinadi.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Qanday bogʻlanish mumkin?</summary>
+						<p class="faq-item__answer">Telegramda yozing: <a href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">@RimMirK</a>. Muloqot tili muhim emas.</p>
+					</details>
+				
+			</div>
+		</div>
+	</div>
+</section>
+
+
+	</main>
+	<footer class="site-footer">
+	<div class="page-container site-footer__inner">
+		<span>Hosted by RimMirK. All rights reserved.</span>
+		<a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">Mijozlar uchun Pterodactyl paneli</a>
+		
+			<span
+				>Rossiyadagi toʻlov boʻyicha hamkor:
+				<a href="https://t.me/MRanuke" rel="noopener noreferrer" target="_blank"
+					>@MRanuke</a
+				></span
+			>
+		
+		
+			<span
+				>Sayt ishlab chiqish:
+				<a href="https://t.me/kingoffdarkness" rel="noopener" target="_blank"
+					>KingOffDarkness</a
+				></span
+			>
+		
+		<span
+			>Ochiq kod:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site" rel="noopener noreferrer" target="_blank">GitHub</a></span
+		>
+		<span
+			>Litsenziya:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site/blob/main/LICENSE" rel="noopener noreferrer" target="_blank"
+				>GNU GPL-3.0</a
+			></span
+		>
+	</div>
+</footer>
+
+	<script id="price-data" type="application/json">{"base":"USD","apiUrl":"https://open.er-api.com/v6/latest/{base}","refreshHours":6,"needed":["UAH","RUB","KZT","UZS"],"prices":{"monthlyFromCents":150,"monthlyToCents":500,"rimtubDailyCents":5,"rimtubExtraAccountDailyCents":1},"currencies":{"USD":{"symbol":"$","position":"before","decimals":2,"roundTo":0.01,"space":false},"UAH":{"symbol":"грн","position":"after","decimals":0,"roundTo":10,"space":true},"RUB":{"symbol":"руб.","position":"after","decimals":0,"roundTo":5,"space":true},"KZT":{"symbol":"₸","position":"after","decimals":0,"roundTo":10,"space":true},"UZS":{"symbol":"soʻm","position":"after","decimals":0,"roundTo":1000,"space":true}},"rates":{"USD":1,"UAH":45.057937,"RUB":82.142513,"KZT":458.0581,"UZS":11987.812365},"lang":"uz","symbolsByLanguage":{"en":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"},"uz":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"}}}</script>
+	<script src="/js/main.js" type="module"></script>
+</body>
+
+</html>

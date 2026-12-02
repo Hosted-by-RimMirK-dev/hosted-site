@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+<title>Хостинг для Telegram-ботів і сайтів від $1.50 | hosted.by.rimmirk.dev</title>
+<meta content="Доступний хостинг для невеликих проєктів: Telegram-ботів, сайтів, API та навчальних робіт. Окремий Docker-контейнер, панель Pterodactyl, від $1.50 на місяць." name="description" />
+<meta content="хостинг, хостинг telegram ботів, дешевий хостинг, хостинг для сайтів, хостинг API, Docker хостинг, Pterodactyl, хостинг для python бота, хостинг для студентів" name="keywords" />
+<meta content="RimMirK" name="author" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="googlebot" />
+<meta content="strict-origin-when-cross-origin" name="referrer" />
+<meta content="telephone=no" name="format-detection" />
+
+<link href="https://hosted.by.rimmirk.dev/uk/" rel="canonical" />
+
+<link href="https://hosted.by.rimmirk.dev/" hreflang="ru" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/en/" hreflang="en" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uk/" hreflang="uk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/kk/" hreflang="kk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uz/" hreflang="uz" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/" hreflang="x-default" rel="alternate" />
+
+
+<meta content="dark" name="color-scheme" />
+<meta content="#0b0e13" name="theme-color" />
+<meta content="hosted.by.rimmirk.dev" name="application-name" />
+<meta content="hosted.by" name="apple-mobile-web-app-title" />
+<meta content="yes" name="mobile-web-app-capable" />
+<meta content="yes" name="apple-mobile-web-app-capable" />
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style" />
+<meta content="#0d1117" name="msapplication-TileColor" />
+<meta content="/icons/mstile-150x150.png" name="msapplication-TileImage" />
+<meta content="/browserconfig.xml" name="msapplication-config" />
+
+<meta content="website" property="og:type" />
+<meta content="hosted.by.rimmirk.dev" property="og:site_name" />
+<meta content="https://hosted.by.rimmirk.dev/uk/" property="og:url" />
+<meta content="Хостинг для Telegram-ботів і сайтів від $1.50" property="og:title" />
+<meta content="Окремий Docker-контейнер і панель Pterodactyl для вашого бота, сайту чи API. Від $1.50 на місяць." property="og:description" />
+<meta content="uk_UA" property="og:locale" />
+
+
+<meta content="ru_RU" property="og:locale:alternate" />
+
+
+
+<meta content="en_US" property="og:locale:alternate" />
+
+
+
+
+
+<meta content="kk_KZ" property="og:locale:alternate" />
+
+
+
+<meta content="uz_UZ" property="og:locale:alternate" />
+
+
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image:secure_url" />
+<meta content="image/png" property="og:image:type" />
+<meta content="512" property="og:image:width" />
+<meta content="512" property="og:image:height" />
+<meta content="Логотип hosted.by.rimmirk.dev: значок терміналу" property="og:image:alt" />
+
+<meta content="summary" name="twitter:card" />
+<meta content="Хостинг для Telegram-ботів і сайтів від $1.50" name="twitter:title" />
+<meta content="Окремий Docker-контейнер і панель Pterodactyl для вашого бота, сайту чи API. Від $1.50 на місяць." name="twitter:description" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" name="twitter:image" />
+<meta content="Логотип hosted.by.rimmirk.dev: значок терміналу" name="twitter:image:alt" />
+
+<link href="/favicon.ico" rel="icon" sizes="any" />
+<link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+<link href="/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+<link href="/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="/icons/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png" />
+<link href="/icons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png" />
+<link href="/icons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png" />
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" />
+<link href="/icons/apple-touch-icon-57x57.png" rel="apple-touch-icon" sizes="57x57" />
+<link href="/icons/apple-touch-icon-60x60.png" rel="apple-touch-icon" sizes="60x60" />
+<link href="/icons/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72" />
+<link href="/icons/apple-touch-icon-76x76.png" rel="apple-touch-icon" sizes="76x76" />
+<link href="/icons/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114" />
+<link href="/icons/apple-touch-icon-120x120.png" rel="apple-touch-icon" sizes="120x120" />
+<link href="/icons/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144" />
+<link href="/icons/apple-touch-icon-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+<link href="/icons/apple-touch-icon-167x167.png" rel="apple-touch-icon" sizes="167x167" />
+<link href="/icons/apple-touch-icon-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+<link color="#58d68d" href="/icons/safari-pinned-tab.svg" rel="mask-icon" />
+<link href="/site.webmanifest" rel="manifest" />
+<link href="/css/main.css" rel="stylesheet" />
+
+<script>
+	;(function () {
+		const searchParams = new URLSearchParams(location.search)
+		const requestedLanguage = (searchParams.get('l') || '').toLowerCase()
+		const languagePaths = {"ru":"/","en":"/en/","uk":"/uk/","kk":"/kk/","uz":"/uz/"}
+
+		if (
+			!Object.prototype.hasOwnProperty.call(languagePaths, requestedLanguage) ||
+			(location.pathname !== '/' && location.pathname !== '/index.html')
+		) {
+			return
+		}
+
+		searchParams.delete('l')
+		const query = searchParams.toString()
+		location.replace(languagePaths[requestedLanguage] + (query ? '?' + query : '') + location.hash)
+	})()
+</script>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"hosted.by.rimmirk.dev","url":"https://hosted.by.rimmirk.dev/","inLanguage":"uk"}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Хостинг для невеликих проєктів","serviceType":"Web hosting","url":"https://hosted.by.rimmirk.dev/uk/","inLanguage":"uk","description":"Доступний хостинг для невеликих проєктів: Telegram-ботів, сайтів, API та навчальних робіт. Окремий Docker-контейнер, панель Pterodactyl, від $1.50 на місяць.","image":"https://hosted.by.rimmirk.dev/img/logo_512x512.png","provider":{"@type":"Person","name":"RimMirK","url":"https://rimmirk.dev","sameAs":["https://t.me/RimMirK","https://github.com/RimMirK"]},"areaServed":"Worldwide","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"1.50","highPrice":"5.00","description":"Місяць хостингу невеликого проєкту в окремому Docker-контейнері"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"uk","mainEntity":[{"@type":"Question","name":"Це VPS?","acceptedAnswer":{"@type":"Answer","text":"Ні. Це хостинг застосунків через Pterodactyl: окремий Docker-контейнер для проєкту, без root-доступу до самого сервера."}},{"@type":"Question","name":"Що означає «окремий контейнер»?","acceptedAnswer":{"@type":"Answer","text":"Це окреме середовище, в якому працює один проєкт. Кілька незалежних застосунків розміщуються окремо та вважаються окремими замовленнями."}},{"@type":"Question","name":"Чи підійде для Telegram-бота?","acceptedAnswer":{"@type":"Answer","text":"Так. Telegram-боти на Python та Node.js належать до найпоширеніших проєктів на цьому хостингу."}},{"@type":"Question","name":"Чи можна розмістити сайт або API?","acceptedAnswer":{"@type":"Answer","text":"Так, якщо застосунок підходить для запуску в Pterodactyl. Можна обговорити сайти, API, backend і прості HTML-сторінки."}},{"@type":"Question","name":"Чи можна підключити домен?","acceptedAnswer":{"@type":"Answer","text":"Так, можна використовувати свій домен. Також можна обговорити субдомен hosted.by.rimmirk.dev з SSL/TLS."}},{"@type":"Question","name":"Чи можна розмістити кілька проєктів?","acceptedAnswer":{"@type":"Answer","text":"Так. Кожен незалежний проєкт отримує окремий контейнер і оформлюється окремо."}},{"@type":"Question","name":"Що таке Egg?","acceptedAnswer":{"@type":"Answer","text":"Egg у Pterodactyl - це шаблон запуску застосунку. Для розміщення потрібен відповідний шаблон. Якщо не знаєте, який потрібен вашому проєкту, напишіть, і розберемося."}},{"@type":"Question","name":"Скільки коштує розміщення?","acceptedAnswer":{"@type":"Answer","text":"Фіксованих тарифів немає. Ціна залежить від вимог проєкту; для невеликого звичайного застосунку орієнтир становить $1.50 – 5.00 на місяць."}},{"@type":"Question","name":"Чи можна орендувати сервер менш ніж на місяць?","acceptedAnswer":{"@type":"Answer","text":"Так. У білінг-панелі в Telegram оренду можна брати від 1 дня та продовжувати самостійно. Замовлення і поповнення балансу при цьому, як і раніше, йдуть через мене."}},{"@type":"Question","name":"Як отримати доступ до панелі?","acceptedAnswer":{"@type":"Answer","text":"Після погодження умов та оплати готується контейнер, потім я видаю доступ до панелі: panel.hosted.by.rimmirk.dev."}},{"@type":"Question","name":"Що робити, якщо потрібні додаткові ресурси?","acceptedAnswer":{"@type":"Answer","text":"Напишіть у Telegram. Перевіримо, чи можна розмістити проєкт з такими вимогами, і окремо обговоримо вартість."}},{"@type":"Question","name":"Де розташований сервер?","acceptedAnswer":{"@type":"Answer","text":"Розташування сервера уточнюйте особисто."}},{"@type":"Question","name":"Як швидко можна запустити проєкт?","acceptedAnswer":{"@type":"Answer","text":"Після погодження вимог і оплати запуск зазвичай займає кілька хвилин. Час відповіді залежить від того, коли я побачу повідомлення."}},{"@type":"Question","name":"Чи допоможете запустити застосунок?","acceptedAnswer":{"@type":"Answer","text":"Так, можна звернутися по допомогу з установленням і налаштуванням. Зазвичай це безкоштовно, але для складних задач можлива доплата."}},{"@type":"Question","name":"Чи можна розмістити ігровий сервер?","acceptedAnswer":{"@type":"Answer","text":"Можливо, але ігрові сервери потребують помітно більше ресурсів і коштують дорожче. Спочатку потрібно обговорити конкретний проєкт."}},{"@type":"Question","name":"Які проєкти не можна розміщувати?","acceptedAnswer":{"@type":"Answer","text":"Спам, фішинг, шкідливе ПЗ, казино, незаконні проєкти та все, що перебуває в сірій зоні. Вихідний код перевіряється спеціальним ПЗ. Сумнівні випадки обговорюються до замовлення."}},{"@type":"Question","name":"Як зв’язатися?","acceptedAnswer":{"@type":"Answer","text":"Напишіть у Telegram: @RimMirK. Мова спілкування не має значення."}}]}</script>
+
+
+
+<script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+
+
+</head>
+
+<body>
+	<header class="site-header">
+	<div class="page-container">
+		<div class="site-header__top">
+			<a class="site-logo" href="/uk/#about">hosted.by.<span class="site-logo__accent">RimMirK</span>.dev</a>
+
+			<div aria-label="Мова" class="language-switcher">
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/"
+					hreflang="ru"
+					lang="ru"
+					>RU</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/en/"
+					hreflang="en"
+					lang="en"
+					>EN</a>
+				
+				<a
+					aria-current="true"
+					class="language-switcher__link"
+					href="/uk/"
+					hreflang="uk"
+					lang="uk"
+					>UK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/kk/"
+					hreflang="kk"
+					lang="kk"
+					>KK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/uz/"
+					hreflang="uz"
+					lang="uz"
+					>UZ</a>
+				
+			</div>
+		</div>
+
+		<nav aria-label="Головне меню" class="main-nav">
+			<ul class="main-nav__list">
+				<li><a class="main-nav__link" href="/uk/#about">Головна</a></li>
+				<li><a class="main-nav__link" href="/uk/#features">Що всередині</a></li>
+				<li><a class="main-nav__link" href="/uk/#audience">Для кого</a></li>
+				<li><a class="main-nav__link" href="/uk/#how-it-works">Як почати</a></li>
+				<li><a class="main-nav__link" href="/uk/#pricing">Вартість</a></li>
+				<li><a class="main-nav__link" href="/uk/#faq">Запитання</a></li>
+				<li><a class="main-nav__link" href="/uk/rimtub/">RimTUB</a></li>
+				<li><a class="main-nav__link main-nav__link--accent" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">Замовити хостинг</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+	<main>
+		
+	<section class="page-section page-section--hero" id="about">
+	<div class="page-container hero">
+		<div class="hero__content">
+			<h1>Доступний хостинг для ваших проєктів</h1>
+			<p class="hero__text">Є готовий проєкт, але незрозуміло, де його запустити? Або замовник отримав сайт чи бота і тепер не знає, що з ним робити? Я розміщую невеликі проєкти на своєму хостингу: сайти, API, Telegram-ботів та інші застосунки. Ви обговорюєте задачу зі мною, а після налаштування отримуєте доступ до панелі та можете керувати проєктом самостійно.</p>
+			<p class="hero__text">Це невеликий особистий сервіс для розробників, студентів і людей, яким потрібно запустити свій проєкт без оренди повноцінного VPS. Працюємо напряму, без відділу продажів і тікетів.</p>
+			<div class="rimtub-promo">
+				<p class="rimtub-promo__title">RimTUB Hosted</p>
+				<p class="rimtub-promo__text">Окрема послуга: нативний хостинг для RimTUB. Запуск займає пару хвилин, налаштування ви вводите самостійно в панелі — паролі й токени мені передавати не потрібно.</p>
+				<a class="button button--secondary" href="/uk/rimtub/">Докладніше про RimTUB</a>
+			</div>
+			<div class="button-group">
+				<a class="button" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank"
+					>Замовити хостинг</a
+				><a class="text-link" href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank"
+					>Панель Pterodactyl для клієнтів</a
+				>
+			</div>
+			
+	<div class="trustpilot">
+		<div
+			class="trustpilot-widget"
+			data-businessunit-id="6b057033dfcbffc160f95269"
+			data-locale="en-US"
+			data-style-height="52px"
+			data-style-width="100%"
+			data-template-id="56278e9abfbbba0bdcd568bc"
+			data-theme="dark">
+			<a href="https://www.trustpilot.com/review/hosted.by.rimmirk.dev" rel="noopener" target="_blank">Trustpilot</a>
+		</div>
+	</div>
+
+
+		</div>
+		<div class="hero__terminal"><div aria-hidden="true" class="terminal-card">
+	<div class="terminal-card__bar">
+		<span class="terminal-card__dot"></span><span class="terminal-card__dot"></span
+		><span class="terminal-card__dot"></span>
+	</div>
+	<div class="terminal-card__body">
+		<span class="terminal-card__prompt">$</span> project --check<br /><span
+			class="terminal-card__status"
+			>ok</span
+		>
+		requirements discussed<br /><span class="terminal-card__status">ok</span> project reviewed<br /><span
+			class="terminal-card__status"
+			>ok</span
+		>
+		container prepared<br /><span class="terminal-card__status">ok</span> panel access<br /><span
+			class="terminal-card__prompt"
+			>$</span
+		>
+		<span class="terminal-card__status">_</span>
+	</div>
+</div>
+</div>
+	</div>
+</section>
+
+	<section class="page-section" id="summary">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/summary</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Коротко про головне"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Коротко про головне
+				</h2>
+				<dl class="summary-list">
+					
+						<dt class="summary-list__term">формат</dt>
+						<dd class="summary-list__value">Docker-контейнер для одного проєкту, не VPS</dd>
+					
+						<dt class="summary-list__term">вартість</dt>
+						<dd class="summary-list__value">зазвичай близько $1.50 – 5.00 на місяць за невеликий проєкт</dd>
+					
+						<dt class="summary-list__term">запуск</dt>
+						<dd class="summary-list__value">зазвичай займає кілька хвилин після погодження та оплати</dd>
+					
+						<dt class="summary-list__term">період</dt>
+						<dd class="summary-list__value">оренда від 1 дня, продовження самостійно в білінг-панелі Telegram</dd>
+					
+						<dt class="summary-list__term">обговорення</dt>
+						<dd class="summary-list__value">умови погоджуємо особисто перед запуском</dd>
+					
+						<dt class="summary-list__term">зв’язок</dt>
+						<dd class="summary-list__value">Telegram, можна писати будь-якою мовою</dd>
+					
+				</dl>
+				<p class="summary__note">Спочатку обговоримо, що саме потрібно запустити. Якщо формат підходить, домовимося про умови й почнемо.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="features">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/features</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Як працює хостинг"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Як працює хостинг
+				</h2>
+				<div class="content-columns">
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Окремо для кожного проєкту</h3>
+							<p class="feature-item__text">У кожного проєкту свій Docker-контейнер. Якщо потрібно розмістити двох ботів і сайт, це три окремі проєкти. Такий формат зручний для невеликих застосунків, але не замінює VPS: root-доступу до самого сервера немає.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Керування через Pterodactyl</h3>
+							<p class="feature-item__text">Pterodactyl - зручна панель для керування ігровими серверами та застосунками, і одна з головних причин, чому не потрібно возитися із сервером вручну. З одного інтерфейсу можна запускати й зупиняти проєкт, стежити за консоллю, працювати з файлами та налаштовувати запуск. Не потрібно щоразу підключатися до сервера по SSH заради звичайних задач.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Білінг-панель у Telegram</h3>
+							<p class="feature-item__text">Серверами можна керувати самостійно через білінг-панель у Telegram, а оренду брати від 1 дня. Замовлення і поповнення балансу, як і раніше, йдуть через мене, але писати мені заради продовження на день більше не потрібно: це робиться в панелі.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Додаткові можливості</h3>
+							<p class="feature-item__text">Якщо проєкту потрібні додаткові порти, база даних або резервні копії, це можна обговорити заздалегідь. Можливість і вартість залежать від конкретної задачі.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Допомога із запуском</h3>
+							<p class="feature-item__text">Якщо проєкт не запускається або ви не впевнені, що робити з файлами та налаштуваннями, можна попросити допомоги. Зазвичай це безкоштовно, але за складні задачі може знадобитися доплата.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="stack">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/stack</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Що можна запустити"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Що можна запустити
+				</h2>
+				<ul class="check-list">
+					
+						<li class="check-list__item">Telegram-боти на Python та Node.js</li>
+					
+						<li class="check-list__item">Сайти та backend-застосунки</li>
+					
+						<li class="check-list__item">API та інші невеликі сервіси</li>
+					
+						<li class="check-list__item">Статичні HTML-сторінки</li>
+					
+						<li class="check-list__item">Навчальні, особисті та невеликі клієнтські проєкти</li>
+					
+						<li class="check-list__item">Ігрові сервери - за окремою домовленістю та дорожче через вимоги до ресурсів</li>
+					
+						<li class="check-list__item">RimTUB — Telegram-юзербот (окрема послуга)</li>
+					
+				</ul>
+				<p class="stack__note">Можна обговорити й інший стек. Для запуску потрібен відповідний шаблон Pterodactyl (Egg).</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="audience">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/audience</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Кому підійде, а кому ні"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Кому підійде, а кому ні
+				</h2>
+				<div class="content-columns">
+					<div class="audience__column">
+						<h3>Підійде, якщо ви</h3>
+						<ul class="check-list">
+							
+								<li class="check-list__item">Розробляєте Telegram-ботів, сайти або API</li>
+							
+								<li class="check-list__item">Навчаєтеся і хочете розмістити навчальний проєкт</li>
+							
+								<li class="check-list__item">Робите щось для себе або невеликого замовника</li>
+							
+								<li class="check-list__item">Отримали готовий проєкт, але не знаєте, де його запустити</li>
+							
+								<li class="check-list__item">Тільки починаєте розбиратися з розміщенням застосунків</li>
+							
+								<li class="check-list__item">Не хочете самостійно адмініструвати VPS</li>
+							
+								<li class="check-list__item">Хочете запустити RimTUB без ручного налаштування сервера</li>
+							
+						</ul>
+					</div>
+					<div class="audience__column">
+						<h3>Не підійде, якщо вам потрібно</h3>
+						<ul class="check-list check-list--negative">
+							
+								<li class="check-list__item">Розміщувати великий проєкт з високими вимогами до ресурсів</li>
+							
+								<li class="check-list__item">Отримати повноцінний VPS і root-доступ</li>
+							
+								<li class="check-list__item">Працювати у великій команді або від імені компанії</li>
+							
+								<li class="check-list__item">Повністю автоматичне оформлення без особистого спілкування</li>
+							
+								<li class="check-list__item">Розміщувати скам, шкідливі або незаконні проєкти</li>
+							
+						</ul>
+						<p class="audience__note">Перед запуском усе обговорюється особисто в Telegram. Якщо такий формат вам не підходить, краще обрати інший сервіс.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="how-it-works">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/how-it-works</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Як почати"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Як почати
+				</h2>
+				<ol class="steps-list">
+					
+						<li class="steps-list__item"><span>Напишіть мені в Telegram і коротко розкажіть про проєкт: що це, на чому написаний і для чого потрібен хостинг.</span></li>
+					
+						<li class="steps-list__item"><span>Я перегляну вимоги й скажу, чи підходить проєкт для розміщення. Якщо потрібні додаткові ресурси або можливості, обговоримо їх окремо.</span></li>
+					
+						<li class="steps-list__item"><span>Якщо ми домовилися, ви ознайомлюєтеся з умовами. Усі запитання та спірні моменти можна обговорити до початку роботи.</span></li>
+					
+						<li class="steps-list__item"><span>Після погодження умов ви поповнюєте баланс через мене на потрібний строк оренди.</span></li>
+					
+						<li class="steps-list__item"><span>Я готую контейнер і видаю доступ до панелі Pterodactyl. Далі ви керуєте проєктом самостійно, продовжуєте оренду в білінг-панелі Telegram або звертаєтеся по допомогу з налаштуванням.</span></li>
+					
+				</ol>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="pricing">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/pricing</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Скільки це коштує"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Скільки це коштує
+				</h2>
+				<div class="content-columns">
+					<div class="info-card">
+						<p class="info-card__price">$1.50 – 5.00</p>
+						<p class="pricing__monthly-label">на місяць за невеликий проєкт</p>
+						<p class="pricing__approx-title">Приблизно в інших валютах:</p>
+						<ul class="pricing__approx-list">
+							
+								<li data-currency="UAH" data-price-range>70 – 230 грн</li>
+							
+								<li data-currency="RUB" data-price-range>125 – 410 руб.</li>
+							
+								<li data-currency="KZT" data-price-range>690 – 2 290 ₸</li>
+							
+						</ul>
+						<p class="pricing__note">Суми в інших валютах приблизні та залежать від курсу.</p>
+						<p class="pricing__text">Фіксованих тарифів немає: ціна залежить від проєкту та необхідних ресурсів. Напишіть, що хочете запустити, і обговоримо вартість.</p>
+						<div class="button-group button-group--compact">
+							<a
+								class="button"
+								href="https://t.me/RimMirK"
+								rel="noopener noreferrer"
+								target="_blank"
+								>Замовити</a
+							>
+						</div>
+					</div>
+					<div class="pricing__details">
+						<h3>Домен</h3>
+						<p class="pricing__details-text">Можна використовувати власний домен або взяти субдомен hosted.by.rimmirk.dev приблизно за $0.20 на місяць. SSL/TLS для субдомену включено у вартість. Якщо домен не потрібен, цей пункт можна пропустити.</p>
+						<h3>Оплата</h3>
+						<p class="pricing__details-text">Замовлення і поповнення балансу йдуть через мене в Telegram, умови та доступні способи оплати погоджуємо перед запуском. Далі сервером і орендою можна керувати самостійно в білінг-панелі, оренда доступна від 1 дня.</p>
+						<div class="pricing__rimtub">
+							<h3>RimTUB Hosted</h3>
+							<p class="pricing__details-text">Окрема послуга для RimTUB: від $0.05 на день за акаунт, $0.01 на день за додатковий. Умови та запуск — на окремій сторінці.</p>
+							<a class="text-link" href="/uk/rimtub/">Докладніше про RimTUB</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="terms">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/terms</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Умови роботи"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Умови роботи
+				</h2>
+				<div class="content-columns">
+					
+						<div class="terms__item">
+							<h3>Умови</h3>
+							<p class="terms__text">Перед початком роботи ви ознайомлюєтеся з договором. У ньому закріплені основні домовленості, обов’язки сторін і порядок роботи. Якщо щось викликає запитання, обговорюємо це заздалегідь, а не після запуску.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>Передоплата</h3>
+							<p class="terms__text">Оплата вноситься наперед через поповнення балансу, а орендувати сервер можна від 1 дня. Це мій особистий сервер, а не інфраструктура великої компанії: я студент і не можу заздалегідь знати, що буде за кілька місяців. Тому не хочу обіцяти стабільну роботу на тривалий строк, який не можу гарантувати.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>Обмеження</h3>
+							<p class="terms__text">Не розміщую спам, фішинг, шкідливе ПЗ, <strong>казино</strong>, незаконні проєкти та все, що перебуває в сірій зоні. Вихідний код проєктів перевіряється спеціальним ПЗ. Якщо призначення проєкту може викликати запитання, краще обговорити його до замовлення.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>RimTUB</h3>
+							<p class="terms__text">Для RimTUB діють окремі умови використання. Вони описані на сторінці RimTUB Hosted.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="security">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/security</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Технічні деталі"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Технічні деталі
+				</h2>
+				<div class="content-columns">
+					
+						<div class="security__item">
+							<h3>Ізоляція проєктів</h3>
+							<p class="security__text">Docker - одна з найпоширеніших технологій контейнеризації. Його використовують компанії найрізноманітніших масштабів, тому що контейнери допомагають пакувати застосунки в окремі середовища та передбачувано запускати їх на різних системах. У кожного проєкту тут свої файли й процеси, а Pterodactyl допомагає керувати запуском і ресурсами. Це додатковий рівень ізоляції, а не чарівний щит: абсолютної безпеки не гарантує ні Docker, ні будь-яка інша технологія.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Розміщення</h3>
+							<p class="security__text">Розташування сервера та доступну інфраструктуру уточнюйте особисто. Адреса панелі для клієнтів: <a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">panel.hosted.by.rimmirk.dev</a>.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Доступи RimTUB</h3>
+							<p class="security__text">Усі налаштування, номери телефонів, паролі й токени для RimTUB ви вводите самостійно через зручну форму в панелі керування. Мені їх повідомляти не потрібно.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="me">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span><span class="terminal-window__path">~/me</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Про мене"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Про мене
+				</h2>
+				<p class="author__text">Я Python-розробник, здебільшого займаюся Telegram-ботами та юзерботами. На цьому хостингу працюють УСІ мої проєкти, включно з цим сайтом. Якщо ви читаєте цю сторінку, бінго: хостинг уже працює й показує це на практиці. Клієнтські проєкти я не розкриваю.</p>
+				<p class="author__text">Я також розробник RimTUB — проєкту, для якого тут є окрема послуга хостингу.</p>
+				<p class="author__text">Зв’язок напряму через Telegram: <a href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">@RimMirK</a>. Можна писати будь-якою мовою. Відповідаю ASAP, щойно побачу повідомлення.</p>
+				<p class="author__links"><a href="https://rimmirk.dev" rel="noopener" target="_blank">rimmirk.dev</a> <a href="https://github.com/RimMirK" rel="noopener" target="_blank">GitHub: RimMirK</a></p>
+				<p class="author__note">Докладна інформація про мене та мої проєкти є на сайті, GitHub і в каналі, закріпленому в профілі Telegram.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="faq">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span><span class="terminal-window__path">~/faq</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Поширені запитання"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Поширені запитання
+				</h2>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Це VPS?</summary>
+						<p class="faq-item__answer">Ні. Це хостинг застосунків через Pterodactyl: окремий Docker-контейнер для проєкту, без root-доступу до самого сервера.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Що означає «окремий контейнер»?</summary>
+						<p class="faq-item__answer">Це окреме середовище, в якому працює один проєкт. Кілька незалежних застосунків розміщуються окремо та вважаються окремими замовленнями.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи підійде для Telegram-бота?</summary>
+						<p class="faq-item__answer">Так. Telegram-боти на Python та Node.js належать до найпоширеніших проєктів на цьому хостингу.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи можна розмістити сайт або API?</summary>
+						<p class="faq-item__answer">Так, якщо застосунок підходить для запуску в Pterodactyl. Можна обговорити сайти, API, backend і прості HTML-сторінки.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи можна підключити домен?</summary>
+						<p class="faq-item__answer">Так, можна використовувати свій домен. Також можна обговорити субдомен hosted.by.rimmirk.dev з SSL/TLS.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи можна розмістити кілька проєктів?</summary>
+						<p class="faq-item__answer">Так. Кожен незалежний проєкт отримує окремий контейнер і оформлюється окремо.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Що таке Egg?</summary>
+						<p class="faq-item__answer">Egg у Pterodactyl - це шаблон запуску застосунку. Для розміщення потрібен відповідний шаблон. Якщо не знаєте, який потрібен вашому проєкту, напишіть, і розберемося.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Скільки коштує розміщення?</summary>
+						<p class="faq-item__answer">Фіксованих тарифів немає. Ціна залежить від вимог проєкту; для невеликого звичайного застосунку орієнтир становить $1.50 – 5.00 на місяць.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи можна орендувати сервер менш ніж на місяць?</summary>
+						<p class="faq-item__answer">Так. У білінг-панелі в Telegram оренду можна брати від 1 дня та продовжувати самостійно. Замовлення і поповнення балансу при цьому, як і раніше, йдуть через мене.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Як отримати доступ до панелі?</summary>
+						<p class="faq-item__answer">Після погодження умов та оплати готується контейнер, потім я видаю доступ до панелі: <a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">panel.hosted.by.rimmirk.dev</a>.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Що робити, якщо потрібні додаткові ресурси?</summary>
+						<p class="faq-item__answer">Напишіть у Telegram. Перевіримо, чи можна розмістити проєкт з такими вимогами, і окремо обговоримо вартість.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Де розташований сервер?</summary>
+						<p class="faq-item__answer">Розташування сервера уточнюйте особисто.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Як швидко можна запустити проєкт?</summary>
+						<p class="faq-item__answer">Після погодження вимог і оплати запуск зазвичай займає кілька хвилин. Час відповіді залежить від того, коли я побачу повідомлення.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи допоможете запустити застосунок?</summary>
+						<p class="faq-item__answer">Так, можна звернутися по допомогу з установленням і налаштуванням. Зазвичай це безкоштовно, але для складних задач можлива доплата.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи можна розмістити ігровий сервер?</summary>
+						<p class="faq-item__answer">Можливо, але ігрові сервери потребують помітно більше ресурсів і коштують дорожче. Спочатку потрібно обговорити конкретний проєкт.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Які проєкти не можна розміщувати?</summary>
+						<p class="faq-item__answer">Спам, фішинг, шкідливе ПЗ, <strong>казино</strong>, незаконні проєкти та все, що перебуває в сірій зоні. Вихідний код перевіряється спеціальним ПЗ. Сумнівні випадки обговорюються до замовлення.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Як зв’язатися?</summary>
+						<p class="faq-item__answer">Напишіть у Telegram: <a href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">@RimMirK</a>. Мова спілкування не має значення.</p>
+					</details>
+				
+			</div>
+		</div>
+	</div>
+</section>
+
+
+	</main>
+	<footer class="site-footer">
+	<div class="page-container site-footer__inner">
+		<span>Hosted by RimMirK. All rights reserved.</span>
+		<a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">Панель Pterodactyl для клієнтів</a>
+		
+			<span
+				>Партнер з оплати в РФ:
+				<a href="https://t.me/MRanuke" rel="noopener noreferrer" target="_blank"
+					>@MRanuke</a
+				></span
+			>
+		
+		
+			<span
+				>Розробка сайту:
+				<a href="https://t.me/kingoffdarkness" rel="noopener" target="_blank"
+					>KingOffDarkness</a
+				></span
+			>
+		
+		<span
+			>Відкритий код:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site" rel="noopener noreferrer" target="_blank">GitHub</a></span
+		>
+		<span
+			>Ліцензія:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site/blob/main/LICENSE" rel="noopener noreferrer" target="_blank"
+				>GNU GPL-3.0</a
+			></span
+		>
+	</div>
+</footer>
+
+	<script id="price-data" type="application/json">{"base":"USD","apiUrl":"https://open.er-api.com/v6/latest/{base}","refreshHours":6,"needed":["UAH","RUB","KZT","UZS"],"prices":{"monthlyFromCents":150,"monthlyToCents":500,"rimtubDailyCents":5,"rimtubExtraAccountDailyCents":1},"currencies":{"USD":{"symbol":"$","position":"before","decimals":2,"roundTo":0.01,"space":false},"UAH":{"symbol":"грн","position":"after","decimals":0,"roundTo":10,"space":true},"RUB":{"symbol":"руб.","position":"after","decimals":0,"roundTo":5,"space":true},"KZT":{"symbol":"₸","position":"after","decimals":0,"roundTo":10,"space":true},"UZS":{"symbol":"soʻm","position":"after","decimals":0,"roundTo":1000,"space":true}},"rates":{"USD":1,"UAH":45.057937,"RUB":82.142513,"KZT":458.0581,"UZS":11987.812365},"lang":"uk","symbolsByLanguage":{"en":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"},"uz":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"}}}</script>
+	<script src="/js/main.js" type="module"></script>
+</body>
+
+</html>

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+<title>RimTUB Hosted — хостинг для RimTUB | hosted.by.rimmirk.dev</title>
+<meta content="Нативний хостинг для RimTUB: запуск за пару хвилин, ізоляція Docker і зрозуміла панель. Налаштування, номери телефонів і токени ви вводите самостійно — передавати їх не потрібно." name="description" />
+<meta content="RimTUB, RimTUB Hosted, хостинг RimTUB, хостинг юзербота, Telegram юзербот, Pterodactyl, Docker" name="keywords" />
+<meta content="RimMirK" name="author" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="googlebot" />
+<meta content="strict-origin-when-cross-origin" name="referrer" />
+<meta content="telephone=no" name="format-detection" />
+
+<link href="https://hosted.by.rimmirk.dev/uk/rimtub/" rel="canonical" />
+
+<link href="https://hosted.by.rimmirk.dev/rimtub/" hreflang="ru" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/en/rimtub/" hreflang="en" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uk/rimtub/" hreflang="uk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/kk/rimtub/" hreflang="kk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uz/rimtub/" hreflang="uz" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/rimtub/" hreflang="x-default" rel="alternate" />
+
+
+<meta content="dark" name="color-scheme" />
+<meta content="#0b0e13" name="theme-color" />
+<meta content="hosted.by.rimmirk.dev" name="application-name" />
+<meta content="hosted.by" name="apple-mobile-web-app-title" />
+<meta content="yes" name="mobile-web-app-capable" />
+<meta content="yes" name="apple-mobile-web-app-capable" />
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style" />
+<meta content="#0d1117" name="msapplication-TileColor" />
+<meta content="/icons/mstile-150x150.png" name="msapplication-TileImage" />
+<meta content="/browserconfig.xml" name="msapplication-config" />
+
+<meta content="website" property="og:type" />
+<meta content="hosted.by.rimmirk.dev" property="og:site_name" />
+<meta content="https://hosted.by.rimmirk.dev/uk/rimtub/" property="og:url" />
+<meta content="RimTUB Hosted — нативний хостинг для RimTUB" property="og:title" />
+<meta content="Запустіть RimTUB за пару хвилин: ізоляція Docker, зрозуміла панель і налаштування, які ви вводите самостійно." property="og:description" />
+<meta content="uk_UA" property="og:locale" />
+
+
+<meta content="ru_RU" property="og:locale:alternate" />
+
+
+
+<meta content="en_US" property="og:locale:alternate" />
+
+
+
+
+
+<meta content="kk_KZ" property="og:locale:alternate" />
+
+
+
+<meta content="uz_UZ" property="og:locale:alternate" />
+
+
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image:secure_url" />
+<meta content="image/png" property="og:image:type" />
+<meta content="512" property="og:image:width" />
+<meta content="512" property="og:image:height" />
+<meta content="RimTUB Hosted на хостингу hosted.by.rimmirk.dev" property="og:image:alt" />
+
+<meta content="summary" name="twitter:card" />
+<meta content="RimTUB Hosted — нативний хостинг для RimTUB" name="twitter:title" />
+<meta content="Запустіть RimTUB за пару хвилин: ізоляція Docker, зрозуміла панель і налаштування, які ви вводите самостійно." name="twitter:description" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" name="twitter:image" />
+<meta content="RimTUB Hosted на хостингу hosted.by.rimmirk.dev" name="twitter:image:alt" />
+
+<link href="/favicon.ico" rel="icon" sizes="any" />
+<link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+<link href="/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+<link href="/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="/icons/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png" />
+<link href="/icons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png" />
+<link href="/icons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png" />
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" />
+<link href="/icons/apple-touch-icon-57x57.png" rel="apple-touch-icon" sizes="57x57" />
+<link href="/icons/apple-touch-icon-60x60.png" rel="apple-touch-icon" sizes="60x60" />
+<link href="/icons/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72" />
+<link href="/icons/apple-touch-icon-76x76.png" rel="apple-touch-icon" sizes="76x76" />
+<link href="/icons/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114" />
+<link href="/icons/apple-touch-icon-120x120.png" rel="apple-touch-icon" sizes="120x120" />
+<link href="/icons/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144" />
+<link href="/icons/apple-touch-icon-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+<link href="/icons/apple-touch-icon-167x167.png" rel="apple-touch-icon" sizes="167x167" />
+<link href="/icons/apple-touch-icon-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+<link color="#58d68d" href="/icons/safari-pinned-tab.svg" rel="mask-icon" />
+<link href="/site.webmanifest" rel="manifest" />
+<link href="/css/main.css" rel="stylesheet" />
+
+<script>
+	;(function () {
+		const searchParams = new URLSearchParams(location.search)
+		const requestedLanguage = (searchParams.get('l') || '').toLowerCase()
+		const languagePaths = {"ru":"/rimtub/","en":"/en/rimtub/","uk":"/uk/rimtub/","kk":"/kk/rimtub/","uz":"/uz/rimtub/"}
+
+		if (
+			!Object.prototype.hasOwnProperty.call(languagePaths, requestedLanguage) ||
+			(location.pathname !== '/' && location.pathname !== '/index.html')
+		) {
+			return
+		}
+
+		searchParams.delete('l')
+		const query = searchParams.toString()
+		location.replace(languagePaths[requestedLanguage] + (query ? '?' + query : '') + location.hash)
+	})()
+</script>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"hosted.by.rimmirk.dev","url":"https://hosted.by.rimmirk.dev/","inLanguage":"uk"}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"RimTUB Hosted","serviceType":"RimTUB hosting","url":"https://hosted.by.rimmirk.dev/uk/rimtub/","inLanguage":"uk","description":"Нативний хостинг для RimTUB: окремий Docker-контейнер, зрозуміла панель і самостійне налаштування доступів.","image":"https://hosted.by.rimmirk.dev/img/logo_512x512.png","provider":{"@type":"Person","name":"RimMirK","url":"https://rimmirk.dev","sameAs":["https://t.me/RimMirK","https://github.com/RimMirK"]},"areaServed":"Worldwide","offers":{"@type":"Offer","priceCurrency":"USD","price":"0.05","description":"День хостингу RimTUB з одним Telegram-акаунтом"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"uk","mainEntity":[{"@type":"Question","name":"Що таке RimTUB Hosted?","acceptedAnswer":{"@type":"Answer","text":"Це окрема послуга хостингу для RimTUB: готовий Docker-контейнер і панель керування, через яку ви самостійно налаштовуєте й запускаєте юзербота."}},{"@type":"Question","name":"Чи потрібно передавати вам пароль або номер телефону?","acceptedAnswer":{"@type":"Answer","text":"Ні. Номери телефонів, паролі й токени ви вводите самостійно у формі налаштувань у панелі. Мені ці дані повідомляти не потрібно."}},{"@type":"Question","name":"Скільки коштує RimTUB Hosted?","acceptedAnswer":{"@type":"Answer","text":"$0.05 на день за один Telegram-акаунт і $0.01 на день за кожен додатковий. Точні умови узгодимо перед запуском."}},{"@type":"Question","name":"Скільки ресурсів виділяється?","acceptedAnswer":{"@type":"Answer","text":"Базово — 300 МБ RAM і 300 МБ диска. Цього достатньо для кількох акаунтів; якщо потрібно більше, обговоримо окремо."}},{"@type":"Question","name":"Чи можна запустити кілька акаунтів?","acceptedAnswer":{"@type":"Answer","text":"Так. Кожен додатковий акаунт оплачується окремо, налаштування виконується в тій самій панелі."}},{"@type":"Question","name":"Це офіційний хостинг RimTUB?","acceptedAnswer":{"@type":"Answer","text":"Це окремий хостинг, який я підготував під RimTUB як розробник проєкту. Він не пов’язаний з іншими сервісами й працює на моєму сервері."}}]}</script>
+
+
+
+<script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+
+
+</head>
+
+<body>
+	<header class="site-header">
+	<div class="page-container">
+		<div class="site-header__top">
+			<a class="site-logo" href="/uk/#about">hosted.by.<span class="site-logo__accent">RimMirK</span>.dev</a>
+
+			<div aria-label="Мова" class="language-switcher">
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/rimtub/"
+					hreflang="ru"
+					lang="ru"
+					>RU</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/en/rimtub/"
+					hreflang="en"
+					lang="en"
+					>EN</a>
+				
+				<a
+					aria-current="true"
+					class="language-switcher__link"
+					href="/uk/rimtub/"
+					hreflang="uk"
+					lang="uk"
+					>UK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/kk/rimtub/"
+					hreflang="kk"
+					lang="kk"
+					>KK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/uz/rimtub/"
+					hreflang="uz"
+					lang="uz"
+					>UZ</a>
+				
+			</div>
+		</div>
+
+		<nav aria-label="Головне меню" class="main-nav">
+			<ul class="main-nav__list">
+				<li><a class="main-nav__link" href="/uk/#about">Головна</a></li>
+				<li><a class="main-nav__link" href="/uk/#features">Що всередині</a></li>
+				<li><a class="main-nav__link" href="/uk/#audience">Для кого</a></li>
+				<li><a class="main-nav__link" href="/uk/#how-it-works">Як почати</a></li>
+				<li><a class="main-nav__link" href="/uk/#pricing">Вартість</a></li>
+				<li><a class="main-nav__link" href="/uk/#faq">Запитання</a></li>
+				<li><a class="main-nav__link" href="/uk/rimtub/" aria-current="page">RimTUB</a></li>
+				<li><a class="main-nav__link main-nav__link--accent" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">Замовити хостинг</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+	<main>
+		
+<section class="page-section page-section--hero" id="rimtub-hero">
+	<div class="page-container hero">
+		<div class="hero__content">
+			<p class="rimtub-badge">RimTUB Hosted</p>
+			<h1>Нативний хостинг для RimTUB</h1>
+			<p class="hero__text">RimTUB Hosted — окрема послуга для тих, кому потрібен саме RimTUB. Запуск займає пару хвилин: ви отримуєте доступ до панелі, заповнюєте налаштування й запускаєте юзербота.</p>
+			<p class="hero__text">Не потрібно орендувати VPS, вручну готувати сервер і розбиратися з консоллю. Усе керування — у зрозумілій панелі Pterodactyl.</p>
+			<div class="button-group">
+				<a class="button" href="https://stage.hosted.rimtub.app/" rel="noopener noreferrer" target="_blank"
+					>Перейти на RimTUB Hosted</a
+				><a class="text-link" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank"
+					>Обговорити запуск</a
+				>
+			</div>
+		</div>
+		<div class="hero__terminal">
+			<div aria-hidden="true" class="terminal-card">
+				<div class="terminal-card__bar">
+					<span class="terminal-card__dot"></span>
+					<span class="terminal-card__dot"></span>
+					<span class="terminal-card__dot"></span>
+				</div>
+				<div class="terminal-card__body">
+					<span class="terminal-card__prompt">$</span> rimtub --hosted<br />
+					
+						<span class="terminal-card__status">ok</span> нативне середовище<br />
+					
+						<span class="terminal-card__status">ok</span> Docker-контейнер<br />
+					
+						<span class="terminal-card__status">ok</span> доступ до панелі<br />
+					
+						<span class="terminal-card__status">ok</span> дані вводите ви<br />
+					
+					<span class="terminal-card__prompt">$</span> <span class="terminal-card__status">_</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-features">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/features</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Чому RimTUB Hosted"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Чому RimTUB Hosted
+				</h2>
+				<div class="content-columns">
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Нативний хостинг</h3>
+							<p class="feature-item__text">RimTUB Hosted — це хостинг, спеціально підготовлений під RimTUB. Не потрібно шукати відповідний шаблон і збирати оточення вручну: контейнер уже налаштований під запуск юзербота.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Ізоляція Docker</h3>
+							<p class="feature-item__text">Кожен RimTUB працює в окремому Docker-контейнері. У нього свої файли, процеси й ресурси, тому проєкти не заважають один одному.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Зрозуміла панель</h3>
+							<p class="feature-item__text">Керування відбувається через Pterodactyl: запуск, зупинка, консоль, файли й налаштування — в одному інтерфейсі. Команди в консоль писати не обов’язково.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Підтримка розробника</h3>
+							<p class="feature-item__text">RimTUB — мій проєкт, тому допомога із запуском і налаштуванням іде від людини, яка знає його зсередини.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-how-it-works">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/how-it-works</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Як це працює"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Як це працює
+				</h2>
+				<ol class="steps-list">
+					
+						<li class="steps-list__item">Напишіть у Telegram і коротко розкажіть, що хочете запустити RimTUB.</li>
+					
+						<li class="steps-list__item">Я підготую окремий контейнер і видам доступ до панелі Pterodactyl.</li>
+					
+						<li class="steps-list__item">У панелі відкрийте RimTUB і заповніть форму налаштувань: номер телефону, токен бота та інші параметри.</li>
+					
+						<li class="steps-list__item">Паролі, номери телефонів і токени ви вводите самостійно. Мені їх повідомляти не потрібно.</li>
+					
+						<li class="steps-list__item">Запустіть контейнер і авторизуйтеся в Telegram за кодом із консолі. Після цього юзербот готовий до роботи.</li>
+					
+				</ol>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-pricing">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/pricing</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Вартість"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Вартість
+				</h2>
+				<div class="content-columns">
+					<div class="info-card">
+						<p class="info-card__price">$0.05</p>
+						<p class="pricing__monthly-label">на день за один Telegram-акаунт</p>
+						<p class="pricing__note">+ $0.01 на день за кожен додатковий акаунт</p>
+						<p class="pricing__text">Оплата подобова, через баланс. Точну вартість і доступні способи оплати узгодимо перед запуском.</p>
+						<div class="button-group button-group--compact">
+							<a
+								class="button"
+								href="https://stage.hosted.rimtub.app/"
+								rel="noopener noreferrer"
+								target="_blank"
+								>Перейти на RimTUB Hosted</a
+							>
+						</div>
+					</div>
+					<div class="pricing__details">
+						<h3>Що входить</h3>
+						<ul class="check-list">
+							
+								<li class="check-list__item">Один Telegram-акаунт для RimTUB</li>
+							
+								<li class="check-list__item">300 МБ RAM і 300 МБ дискового простору</li>
+							
+								<li class="check-list__item">Окремий Docker-контейнер</li>
+							
+								<li class="check-list__item">Доступ до панелі Pterodactyl</li>
+							
+								<li class="check-list__item">Допомога із запуском і налаштуванням</li>
+							
+						</ul>
+						<p class="pricing__details-text">Якщо потрібно більше акаунтів або ресурсів, це можна обговорити окремо.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-security">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/security</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Безпека й доступи"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Безпека й доступи
+				</h2>
+				<div class="content-columns">
+					
+						<div class="security__item">
+							<h3>Ви вводите дані самостійно</h3>
+							<p class="security__text">Усі налаштування, номери телефонів, паролі й токени ви вводите через зручну форму в панелі керування. Мені їх повідомляти не потрібно.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Окреме середовище</h3>
+							<p class="security__text">RimTUB працює у власному Docker-контейнері й не має доступу до інших проєктів і файлів на сервері.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Доступ лише у вас</h3>
+							<p class="security__text">Доступ до панелі видається особисто. Пароль від акаунта й токени залишаються у вас — я не зберігаю їх і не запитую.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-terms">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/terms</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Умови"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Умови
+				</h2>
+				<p class="terms__text">Для RimTUB діють окремі умови використання. Перед запуском ви знайомитеся з ними й можете поставити запитання. Загальні умови хостингу на цьому сайті також продовжують діяти.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-faq">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/faq</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Часті питання про RimTUB"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Часті питання про RimTUB
+				</h2>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Що таке RimTUB Hosted?</summary>
+						<p class="faq-item__answer">Це окрема послуга хостингу для RimTUB: готовий Docker-контейнер і панель керування, через яку ви самостійно налаштовуєте й запускаєте юзербота.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи потрібно передавати вам пароль або номер телефону?</summary>
+						<p class="faq-item__answer">Ні. Номери телефонів, паролі й токени ви вводите самостійно у формі налаштувань у панелі. Мені ці дані повідомляти не потрібно.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Скільки коштує RimTUB Hosted?</summary>
+						<p class="faq-item__answer">$0.05 на день за один Telegram-акаунт і $0.01 на день за кожен додатковий. Точні умови узгодимо перед запуском.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Скільки ресурсів виділяється?</summary>
+						<p class="faq-item__answer">Базово — 300 МБ RAM і 300 МБ диска. Цього достатньо для кількох акаунтів; якщо потрібно більше, обговоримо окремо.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Чи можна запустити кілька акаунтів?</summary>
+						<p class="faq-item__answer">Так. Кожен додатковий акаунт оплачується окремо, налаштування виконується в тій самій панелі.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Це офіційний хостинг RimTUB?</summary>
+						<p class="faq-item__answer">Це окремий хостинг, який я підготував під RimTUB як розробник проєкту. Він не пов’язаний з іншими сервісами й працює на моєму сервері.</p>
+					</details>
+				
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="page-section" id="rimtub-cta">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/rimtub/start</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Скопіювати посилання на розділ: Готові запустити RimTUB?"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Готові запустити RimTUB?
+				</h2>
+				<p class="terms__text">Напишіть у Telegram або перейдіть на сайт RimTUB Hosted — обговоримо запуск, ресурси й умови.</p>
+				<div class="button-group">
+					<a class="button" href="https://stage.hosted.rimtub.app/" rel="noopener noreferrer" target="_blank"
+						>Перейти на RimTUB Hosted</a
+					><a class="text-link" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank"
+						>Написати в Telegram</a
+					>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	</main>
+	<footer class="site-footer">
+	<div class="page-container site-footer__inner">
+		<span>Hosted by RimMirK. All rights reserved.</span>
+		<a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">Панель Pterodactyl для клієнтів</a>
+		
+			<span
+				>Партнер з оплати в РФ:
+				<a href="https://t.me/MRanuke" rel="noopener noreferrer" target="_blank"
+					>@MRanuke</a
+				></span
+			>
+		
+		
+			<span
+				>Розробка сайту:
+				<a href="https://t.me/kingoffdarkness" rel="noopener" target="_blank"
+					>KingOffDarkness</a
+				></span
+			>
+		
+		<span
+			>Відкритий код:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site" rel="noopener noreferrer" target="_blank">GitHub</a></span
+		>
+		<span
+			>Ліцензія:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site/blob/main/LICENSE" rel="noopener noreferrer" target="_blank"
+				>GNU GPL-3.0</a
+			></span
+		>
+	</div>
+</footer>
+
+	<script id="price-data" type="application/json">{"base":"USD","apiUrl":"https://open.er-api.com/v6/latest/{base}","refreshHours":6,"needed":["UAH","RUB","KZT","UZS"],"prices":{"monthlyFromCents":150,"monthlyToCents":500,"rimtubDailyCents":5,"rimtubExtraAccountDailyCents":1},"currencies":{"USD":{"symbol":"$","position":"before","decimals":2,"roundTo":0.01,"space":false},"UAH":{"symbol":"грн","position":"after","decimals":0,"roundTo":10,"space":true},"RUB":{"symbol":"руб.","position":"after","decimals":0,"roundTo":5,"space":true},"KZT":{"symbol":"₸","position":"after","decimals":0,"roundTo":10,"space":true},"UZS":{"symbol":"soʻm","position":"after","decimals":0,"roundTo":1000,"space":true}},"rates":{"USD":1,"UAH":45.057937,"RUB":82.142513,"KZT":458.0581,"UZS":11987.812365},"lang":"uk","symbolsByLanguage":{"en":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"},"uz":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"}}}</script>
+	<script src="/js/main.js" type="module"></script>
+</body>
+
+</html>

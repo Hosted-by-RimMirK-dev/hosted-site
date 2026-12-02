@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+<title>Hosting for Telegram Bots &amp; Websites from $1.50 | hosted.by.rimmirk.dev</title>
+<meta content="Affordable hosting for small projects: Telegram bots, websites, APIs and student work. Separate Docker container, Pterodactyl panel, from $1.50 per month." name="description" />
+<meta content="hosting, telegram bot hosting, cheap hosting, website hosting, API hosting, Docker hosting, Pterodactyl, python bot hosting, student hosting" name="keywords" />
+<meta content="RimMirK" name="author" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots" />
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="googlebot" />
+<meta content="strict-origin-when-cross-origin" name="referrer" />
+<meta content="telephone=no" name="format-detection" />
+
+<link href="https://hosted.by.rimmirk.dev/en/" rel="canonical" />
+
+<link href="https://hosted.by.rimmirk.dev/" hreflang="ru" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/en/" hreflang="en" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uk/" hreflang="uk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/kk/" hreflang="kk" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/uz/" hreflang="uz" rel="alternate" />
+
+<link href="https://hosted.by.rimmirk.dev/" hreflang="x-default" rel="alternate" />
+
+
+<meta content="dark" name="color-scheme" />
+<meta content="#0b0e13" name="theme-color" />
+<meta content="hosted.by.rimmirk.dev" name="application-name" />
+<meta content="hosted.by" name="apple-mobile-web-app-title" />
+<meta content="yes" name="mobile-web-app-capable" />
+<meta content="yes" name="apple-mobile-web-app-capable" />
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style" />
+<meta content="#0d1117" name="msapplication-TileColor" />
+<meta content="/icons/mstile-150x150.png" name="msapplication-TileImage" />
+<meta content="/browserconfig.xml" name="msapplication-config" />
+
+<meta content="website" property="og:type" />
+<meta content="hosted.by.rimmirk.dev" property="og:site_name" />
+<meta content="https://hosted.by.rimmirk.dev/en/" property="og:url" />
+<meta content="Hosting for Telegram bots and websites from $1.50" property="og:title" />
+<meta content="A separate Docker container and Pterodactyl panel for your bot, website or API. From $1.50 per month." property="og:description" />
+<meta content="en_US" property="og:locale" />
+
+
+<meta content="ru_RU" property="og:locale:alternate" />
+
+
+
+
+
+<meta content="uk_UA" property="og:locale:alternate" />
+
+
+
+<meta content="kk_KZ" property="og:locale:alternate" />
+
+
+
+<meta content="uz_UZ" property="og:locale:alternate" />
+
+
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" property="og:image:secure_url" />
+<meta content="image/png" property="og:image:type" />
+<meta content="512" property="og:image:width" />
+<meta content="512" property="og:image:height" />
+<meta content="hosted.by.rimmirk.dev logo: terminal icon" property="og:image:alt" />
+
+<meta content="summary" name="twitter:card" />
+<meta content="Hosting for Telegram bots and websites from $1.50" name="twitter:title" />
+<meta content="A separate Docker container and Pterodactyl panel for your bot, website or API. From $1.50 per month." name="twitter:description" />
+<meta content="https://hosted.by.rimmirk.dev/img/logo_512x512.png" name="twitter:image" />
+<meta content="hosted.by.rimmirk.dev logo: terminal icon" name="twitter:image:alt" />
+
+<link href="/favicon.ico" rel="icon" sizes="any" />
+<link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+<link href="/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+<link href="/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="/icons/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png" />
+<link href="/icons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png" />
+<link href="/icons/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png" />
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" />
+<link href="/icons/apple-touch-icon-57x57.png" rel="apple-touch-icon" sizes="57x57" />
+<link href="/icons/apple-touch-icon-60x60.png" rel="apple-touch-icon" sizes="60x60" />
+<link href="/icons/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72" />
+<link href="/icons/apple-touch-icon-76x76.png" rel="apple-touch-icon" sizes="76x76" />
+<link href="/icons/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114" />
+<link href="/icons/apple-touch-icon-120x120.png" rel="apple-touch-icon" sizes="120x120" />
+<link href="/icons/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144" />
+<link href="/icons/apple-touch-icon-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+<link href="/icons/apple-touch-icon-167x167.png" rel="apple-touch-icon" sizes="167x167" />
+<link href="/icons/apple-touch-icon-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+<link color="#58d68d" href="/icons/safari-pinned-tab.svg" rel="mask-icon" />
+<link href="/site.webmanifest" rel="manifest" />
+<link href="/css/main.css" rel="stylesheet" />
+
+<script>
+	;(function () {
+		const searchParams = new URLSearchParams(location.search)
+		const requestedLanguage = (searchParams.get('l') || '').toLowerCase()
+		const languagePaths = {"ru":"/","en":"/en/","uk":"/uk/","kk":"/kk/","uz":"/uz/"}
+
+		if (
+			!Object.prototype.hasOwnProperty.call(languagePaths, requestedLanguage) ||
+			(location.pathname !== '/' && location.pathname !== '/index.html')
+		) {
+			return
+		}
+
+		searchParams.delete('l')
+		const query = searchParams.toString()
+		location.replace(languagePaths[requestedLanguage] + (query ? '?' + query : '') + location.hash)
+	})()
+</script>
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"hosted.by.rimmirk.dev","url":"https://hosted.by.rimmirk.dev/","inLanguage":"en"}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Hosting for small projects","serviceType":"Web hosting","url":"https://hosted.by.rimmirk.dev/en/","inLanguage":"en","description":"Affordable hosting for small projects: Telegram bots, websites, APIs and student work. Separate Docker container, Pterodactyl panel, from $1.50 per month.","image":"https://hosted.by.rimmirk.dev/img/logo_512x512.png","provider":{"@type":"Person","name":"RimMirK","url":"https://rimmirk.dev","sameAs":["https://t.me/RimMirK","https://github.com/RimMirK"]},"areaServed":"Worldwide","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"1.50","highPrice":"5.00","description":"One month of hosting for a small project in a separate Docker container"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is this a VPS?","acceptedAnswer":{"@type":"Answer","text":"No. It's application hosting via Pterodactyl: a separate Docker container for the project, without root access to the server itself."}},{"@type":"Question","name":"What does “separate container” mean?","acceptedAnswer":{"@type":"Answer","text":"It's a separate environment in which one project runs. Several independent apps are hosted separately and count as separate orders."}},{"@type":"Question","name":"Is it suitable for a Telegram bot?","acceptedAnswer":{"@type":"Answer","text":"Yes. Telegram bots in Python and Node.js are among the most common projects on this hosting."}},{"@type":"Question","name":"Can I host a website or an API?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the application is suitable for running in Pterodactyl. We can discuss websites, APIs, backends, and simple HTML pages."}},{"@type":"Question","name":"Can I connect a domain?","acceptedAnswer":{"@type":"Answer","text":"Yes, you can use your own domain. We can also discuss the hosted.by.rimmirk.dev subdomain with SSL/TLS."}},{"@type":"Question","name":"Can I host several projects?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each independent project gets a separate container and is arranged separately."}},{"@type":"Question","name":"What is an Egg?","acceptedAnswer":{"@type":"Answer","text":"An Egg in Pterodactyl is an application startup template. A suitable template is needed for hosting. If you don't know which one your project needs, write to me and we'll figure it out."}},{"@type":"Question","name":"How much does hosting cost?","acceptedAnswer":{"@type":"Answer","text":"There are no fixed plans. The price depends on the project's requirements; for a small, typical application the guideline is $1.50 – 5.00 per month."}},{"@type":"Question","name":"Can I rent a server for less than a month?","acceptedAnswer":{"@type":"Answer","text":"Yes. In the billing panel in Telegram you can rent from 1 day and extend the rental yourself. Orders and balance top-ups still go through me."}},{"@type":"Question","name":"How do I get panel access?","acceptedAnswer":{"@type":"Answer","text":"After the terms are agreed and payment is made, the container is prepared, and then I give you access to the panel: panel.hosted.by.rimmirk.dev."}},{"@type":"Question","name":"What if I need additional resources?","acceptedAnswer":{"@type":"Answer","text":"Write to me on Telegram. We'll check whether a project with such requirements can be hosted, and discuss the cost separately."}},{"@type":"Question","name":"Where is the server located?","acceptedAnswer":{"@type":"Answer","text":"Ask me about the server location directly."}},{"@type":"Question","name":"How quickly can a project be launched?","acceptedAnswer":{"@type":"Answer","text":"After the requirements are agreed and payment is made, launch usually takes a couple of minutes. The response time depends on when I see your message."}},{"@type":"Question","name":"Will you help me launch my application?","acceptedAnswer":{"@type":"Answer","text":"Yes, you can ask for help with installation and setup. It's usually free, but complex tasks may require an extra fee."}},{"@type":"Question","name":"Can I host a game server?","acceptedAnswer":{"@type":"Answer","text":"Possibly, but game servers require noticeably more resources and cost more. First, we need to discuss the specific project."}},{"@type":"Question","name":"Which projects can't be hosted?","acceptedAnswer":{"@type":"Answer","text":"Spam, phishing, malware, casinos, illegal projects, and anything in a gray area. The source code is checked with special software. Questionable cases are discussed before ordering."}},{"@type":"Question","name":"How can I contact you?","acceptedAnswer":{"@type":"Answer","text":"Write to me on Telegram: @RimMirK. The language doesn't matter."}}]}</script>
+
+
+
+<script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+
+
+</head>
+
+<body>
+	<header class="site-header">
+	<div class="page-container">
+		<div class="site-header__top">
+			<a class="site-logo" href="/en/#about">hosted.by.<span class="site-logo__accent">RimMirK</span>.dev</a>
+
+			<div aria-label="Language" class="language-switcher">
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/"
+					hreflang="ru"
+					lang="ru"
+					>RU</a>
+				
+				<a
+					aria-current="true"
+					class="language-switcher__link"
+					href="/en/"
+					hreflang="en"
+					lang="en"
+					>EN</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/uk/"
+					hreflang="uk"
+					lang="uk"
+					>UK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/kk/"
+					hreflang="kk"
+					lang="kk"
+					>KK</a>
+				
+				<a
+					
+					class="language-switcher__link"
+					href="/uz/"
+					hreflang="uz"
+					lang="uz"
+					>UZ</a>
+				
+			</div>
+		</div>
+
+		<nav aria-label="Main menu" class="main-nav">
+			<ul class="main-nav__list">
+				<li><a class="main-nav__link" href="/en/#about">Home</a></li>
+				<li><a class="main-nav__link" href="/en/#features">Features</a></li>
+				<li><a class="main-nav__link" href="/en/#audience">Who it&#39;s for</a></li>
+				<li><a class="main-nav__link" href="/en/#how-it-works">Getting started</a></li>
+				<li><a class="main-nav__link" href="/en/#pricing">Pricing</a></li>
+				<li><a class="main-nav__link" href="/en/#faq">FAQ</a></li>
+				<li><a class="main-nav__link" href="/en/rimtub/">RimTUB</a></li>
+				<li><a class="main-nav__link main-nav__link--accent" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">Order hosting</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+	<main>
+		
+	<section class="page-section page-section--hero" id="about">
+	<div class="page-container hero">
+		<div class="hero__content">
+			<h1>Affordable hosting for your projects</h1>
+			<p class="hero__text">Have a project but don&#39;t know where to run it? Or maybe a client received a website or a bot and now has no idea what to do with it? I host small projects on my own hosting: websites, APIs, Telegram bots, and other apps. You discuss the task with me, and after setup you get access to the panel and can manage the project yourself.</p>
+			<p class="hero__text">This is a small personal service for developers, students, and people who need to launch their own project without renting a full-fledged VPS. We work directly, with no sales department and no tickets.</p>
+			<div class="rimtub-promo">
+				<p class="rimtub-promo__title">RimTUB Hosted</p>
+				<p class="rimtub-promo__text">A separate service: native hosting for RimTUB. Launch takes a couple of minutes, and you enter the settings yourself in the panel — no need to share passwords or tokens with me.</p>
+				<a class="button button--secondary" href="/en/rimtub/">More about RimTUB</a>
+			</div>
+			<div class="button-group">
+				<a class="button" href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank"
+					>Order hosting</a
+				><a class="text-link" href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank"
+					>Pterodactyl client panel</a
+				>
+			</div>
+			
+	<div class="trustpilot">
+		<div
+			class="trustpilot-widget"
+			data-businessunit-id="6b057033dfcbffc160f95269"
+			data-locale="en-US"
+			data-style-height="52px"
+			data-style-width="100%"
+			data-template-id="56278e9abfbbba0bdcd568bc"
+			data-theme="dark">
+			<a href="https://www.trustpilot.com/review/hosted.by.rimmirk.dev" rel="noopener" target="_blank">Trustpilot</a>
+		</div>
+	</div>
+
+
+		</div>
+		<div class="hero__terminal"><div aria-hidden="true" class="terminal-card">
+	<div class="terminal-card__bar">
+		<span class="terminal-card__dot"></span><span class="terminal-card__dot"></span
+		><span class="terminal-card__dot"></span>
+	</div>
+	<div class="terminal-card__body">
+		<span class="terminal-card__prompt">$</span> project --check<br /><span
+			class="terminal-card__status"
+			>ok</span
+		>
+		requirements discussed<br /><span class="terminal-card__status">ok</span> project reviewed<br /><span
+			class="terminal-card__status"
+			>ok</span
+		>
+		container prepared<br /><span class="terminal-card__status">ok</span> panel access<br /><span
+			class="terminal-card__prompt"
+			>$</span
+		>
+		<span class="terminal-card__status">_</span>
+	</div>
+</div>
+</div>
+	</div>
+</section>
+
+	<section class="page-section" id="summary">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/summary</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: At a glance"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					At a glance
+				</h2>
+				<dl class="summary-list">
+					
+						<dt class="summary-list__term">format</dt>
+						<dd class="summary-list__value">Docker container for a single project, not a VPS</dd>
+					
+						<dt class="summary-list__term">cost</dt>
+						<dd class="summary-list__value">usually around $1.50 – 5.00 per month for a small project</dd>
+					
+						<dt class="summary-list__term">launch</dt>
+						<dd class="summary-list__value">usually takes a couple of minutes after agreement and payment</dd>
+					
+						<dt class="summary-list__term">period</dt>
+						<dd class="summary-list__value">rental from 1 day, renewed by yourself in the Telegram billing panel</dd>
+					
+						<dt class="summary-list__term">discussion</dt>
+						<dd class="summary-list__value">we agree on the terms personally before launch</dd>
+					
+						<dt class="summary-list__term">contact</dt>
+						<dd class="summary-list__value">Telegram, you can write in any language</dd>
+					
+				</dl>
+				<p class="summary__note">First, we&#39;ll discuss what exactly you need to run. If the format suits you, we&#39;ll agree on the terms and get started.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="features">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/features</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: How the hosting works"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					How the hosting works
+				</h2>
+				<div class="content-columns">
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Separate for each project</h3>
+							<p class="feature-item__text">Each project has its own Docker container. If you need to host two bots and a website, that&#39;s three separate projects. This format is convenient for small apps, but it doesn&#39;t replace a VPS: there&#39;s no root access to the server itself.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Management via Pterodactyl</h3>
+							<p class="feature-item__text">Pterodactyl is a convenient panel for managing game servers and applications, and one of the main reasons you don&#39;t have to fiddle with a server by hand. From a single interface you can start and stop the project, watch the console, work with files, and configure startup. There&#39;s no need to connect to the server over SSH every time for routine tasks.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Telegram billing panel</h3>
+							<p class="feature-item__text">You can manage your servers yourself through the billing panel in Telegram and rent from 1 day. Orders and balance top-ups still go through me, but there&#39;s no need to message me to extend by a day: you do it in the panel.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Additional features</h3>
+							<p class="feature-item__text">If your project needs extra ports, a database, or backups, this can be discussed in advance. Availability and cost depend on the specific task.</p>
+						</div>
+					
+						<div class="feature-item">
+							<h3 class="feature-item__title">Help with launching</h3>
+							<p class="feature-item__text">If a project won&#39;t start or you&#39;re not sure what to do with the files and settings, you can ask for help. It&#39;s usually free, but complex tasks may require an extra fee.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="stack">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/stack</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: What you can run"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					What you can run
+				</h2>
+				<ul class="check-list">
+					
+						<li class="check-list__item">Telegram bots in Python and Node.js</li>
+					
+						<li class="check-list__item">Websites and backend applications</li>
+					
+						<li class="check-list__item">APIs and other small services</li>
+					
+						<li class="check-list__item">Static HTML pages</li>
+					
+						<li class="check-list__item">Educational, personal, and small client projects</li>
+					
+						<li class="check-list__item">Game servers - by separate arrangement and more expensive due to resource requirements</li>
+					
+						<li class="check-list__item">RimTUB — Telegram userbot (separate service)</li>
+					
+				</ul>
+				<p class="stack__note">Other stacks can be discussed too. A suitable Pterodactyl template (Egg) is required to run a project.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="audience">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/audience</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: Who it&#39;s for—and who it&#39;s not"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Who it&#39;s for—and who it&#39;s not
+				</h2>
+				<div class="content-columns">
+					<div class="audience__column">
+						<h3>A good fit if you</h3>
+						<ul class="check-list">
+							
+								<li class="check-list__item">Develop Telegram bots, websites, or APIs</li>
+							
+								<li class="check-list__item">Are studying and want to host a study project</li>
+							
+								<li class="check-list__item">Are building something for yourself or a small client</li>
+							
+								<li class="check-list__item">Have a ready-made project but don&#39;t know where to run it</li>
+							
+								<li class="check-list__item">Are just starting to figure out application hosting</li>
+							
+								<li class="check-list__item">Don&#39;t want to administer a VPS yourself</li>
+							
+								<li class="check-list__item">Want to run RimTUB without setting up a server manually</li>
+							
+						</ul>
+					</div>
+					<div class="audience__column">
+						<h3>Not a good fit if you need</h3>
+						<ul class="check-list check-list--negative">
+							
+								<li class="check-list__item">Host a large project with high resource requirements</li>
+							
+								<li class="check-list__item">Get a full-fledged VPS and root access</li>
+							
+								<li class="check-list__item">Work in a large team or on behalf of a company</li>
+							
+								<li class="check-list__item">Fully automatic sign-up without personal communication</li>
+							
+								<li class="check-list__item">Host scam, malicious, or illegal projects</li>
+							
+						</ul>
+						<p class="audience__note">Everything is discussed personally on Telegram before launch. If this format doesn&#39;t suit you, it&#39;s better to choose another service.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="how-it-works">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/how-it-works</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: Getting started"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Getting started
+				</h2>
+				<ol class="steps-list">
+					
+						<li class="steps-list__item"><span>Message me on Telegram and briefly tell me about the project: what it is, what it&#39;s written in, and what you need hosting for.</span></li>
+					
+						<li class="steps-list__item"><span>I&#39;ll look at the requirements and tell you whether the project is suitable for hosting. If extra resources or features are needed, we&#39;ll discuss them separately.</span></li>
+					
+						<li class="steps-list__item"><span>If we agree, you review the terms. All questions and disputed points can be discussed before work begins.</span></li>
+					
+						<li class="steps-list__item"><span>After the terms are agreed, you top up your balance through me for the rental period you need.</span></li>
+					
+						<li class="steps-list__item"><span>I prepare the container and give you access to the Pterodactyl panel. After that, you manage the project yourself, extend the rental in the Telegram billing panel, or ask for help with setup.</span></li>
+					
+				</ol>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="pricing">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/pricing</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: Pricing"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Pricing
+				</h2>
+				<div class="content-columns">
+					<div class="info-card">
+						<p class="info-card__price">$1.50 – 5.00</p>
+						<p class="pricing__monthly-label">per month for a small project</p>
+						<p class="pricing__approx-title">Approximately in other currencies:</p>
+						<ul class="pricing__approx-list">
+							
+								<li data-currency="UAH" data-price-range>70 – 230 UAH</li>
+							
+								<li data-currency="RUB" data-price-range>125 – 410 RUB</li>
+							
+								<li data-currency="KZT" data-price-range>690 – 2 290 KZT</li>
+							
+						</ul>
+						<p class="pricing__note">Amounts in other currencies are approximate and depend on the exchange rate.</p>
+						<p class="pricing__text">There are no fixed plans: the price depends on the project and the resources needed. Tell me what you want to run, and we&#39;ll discuss the cost.</p>
+						<div class="button-group button-group--compact">
+							<a
+								class="button"
+								href="https://t.me/RimMirK"
+								rel="noopener noreferrer"
+								target="_blank"
+								>Order</a
+							>
+						</div>
+					</div>
+					<div class="pricing__details">
+						<h3>Domain name</h3>
+						<p class="pricing__details-text">You can use your own domain or take a hosted.by.rimmirk.dev subdomain for about $0.20 per month. SSL/TLS is included in the price for the subdomain. If you don&#39;t need a domain, you can skip this.</p>
+						<h3>Payment</h3>
+						<p class="pricing__details-text">Orders and balance top-ups go through me in Telegram; the terms and available payment methods are agreed before launch. After that, you can manage the server and the rental yourself in the billing panel, with rentals available from 1 day.</p>
+						<div class="pricing__rimtub">
+							<h3>RimTUB Hosted</h3>
+							<p class="pricing__details-text">A separate service for RimTUB: from $0.05 per day per account, $0.01 per day for each extra account. Terms and launch details are on the dedicated page.</p>
+							<a class="text-link" href="/en/rimtub/">More about RimTUB</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="terms">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/terms</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: Terms of service"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Terms of service
+				</h2>
+				<div class="content-columns">
+					
+						<div class="terms__item">
+							<h3>Terms</h3>
+							<p class="terms__text">Before starting work, you review the agreement. It sets out the main arrangements, the parties&#39; obligations, and the way we work. If anything raises questions, we discuss it in advance, not after launch.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>Prepayment</h3>
+							<p class="terms__text">Payment is made in advance by topping up the balance, and you can rent a server from 1 day. This is my personal server, not the infrastructure of a large company: I&#39;m a student and can&#39;t know in advance what will happen in a few months. So I don&#39;t want to promise stable operation for a long period that I can&#39;t guarantee.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>Restrictions</h3>
+							<p class="terms__text">I don&#39;t host spam, phishing, malware, <strong>casinos</strong>, illegal projects, and anything in a gray area. Project source code is checked with special software. If a project&#39;s purpose might raise questions, it&#39;s better to discuss it before ordering.</p>
+						</div>
+					
+						<div class="terms__item">
+							<h3>RimTUB</h3>
+							<p class="terms__text">Separate terms apply to RimTUB. They are described on the RimTUB Hosted page.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="security">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span
+				><span class="terminal-window__path">~/security</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: Technical details"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Technical details
+				</h2>
+				<div class="content-columns">
+					
+						<div class="security__item">
+							<h3>Project isolation</h3>
+							<p class="security__text">Docker is one of the most widespread containerization technologies. It&#39;s used by companies of all sizes, because containers help package applications into separate environments and run them predictably on different systems. Each project here has its own files and processes, and Pterodactyl helps manage startup and resources. This is an additional layer of isolation, not a magic shield: neither Docker nor any other technology guarantees absolute security.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>Server location</h3>
+							<p class="security__text">Ask me directly about the server location and available infrastructure. Client panel address: <a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">panel.hosted.by.rimmirk.dev</a>.</p>
+						</div>
+					
+						<div class="security__item">
+							<h3>RimTUB access</h3>
+							<p class="security__text">You enter all RimTUB settings, phone numbers, passwords and tokens yourself through a convenient form in the control panel. You do not need to send them to me.</p>
+						</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="me">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span><span class="terminal-window__path">~/me</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: About me"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					About me
+				</h2>
+				<p class="author__text">I&#39;m a Python developer, mostly working on Telegram bots and userbots. ALL my projects run on this hosting, including this website. If you&#39;re reading this page, bingo: the hosting is already working and showing it in practice. I don&#39;t disclose client projects.</p>
+				<p class="author__text">I am also the developer of RimTUB — the project that has a dedicated hosting service here.</p>
+				<p class="author__text">Direct contact via Telegram: <a href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">@RimMirK</a>. You can write in any language. I reply ASAP, as soon as I see your message.</p>
+				<p class="author__links"><a href="https://rimmirk.dev" rel="noopener" target="_blank">rimmirk.dev</a> <a href="https://github.com/RimMirK" rel="noopener" target="_blank">GitHub: RimMirK</a></p>
+				<p class="author__note">Detailed information about me and my projects is available on my website, on GitHub, and in the channel pinned in my Telegram profile.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+	<section class="page-section" id="faq">
+	<div class="page-container">
+		<div class="terminal-window">
+			<div class="terminal-window__bar">
+				<span class="terminal-window__dot"></span><span class="terminal-window__dot"></span
+				><span class="terminal-window__dot"></span><span class="terminal-window__path">~/faq</span>
+			</div>
+			<div class="terminal-window__body">
+				<h2
+					aria-label="Copy link to section: Frequently asked questions"
+					class="section-title section-title--copyable"
+					role="button"
+					tabindex="0">
+					Frequently asked questions
+				</h2>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Is this a VPS?</summary>
+						<p class="faq-item__answer">No. It&#39;s application hosting via Pterodactyl: a separate Docker container for the project, without root access to the server itself.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">What does “separate container” mean?</summary>
+						<p class="faq-item__answer">It&#39;s a separate environment in which one project runs. Several independent apps are hosted separately and count as separate orders.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Is it suitable for a Telegram bot?</summary>
+						<p class="faq-item__answer">Yes. Telegram bots in Python and Node.js are among the most common projects on this hosting.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Can I host a website or an API?</summary>
+						<p class="faq-item__answer">Yes, if the application is suitable for running in Pterodactyl. We can discuss websites, APIs, backends, and simple HTML pages.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Can I connect a domain?</summary>
+						<p class="faq-item__answer">Yes, you can use your own domain. We can also discuss the hosted.by.rimmirk.dev subdomain with SSL/TLS.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Can I host several projects?</summary>
+						<p class="faq-item__answer">Yes. Each independent project gets a separate container and is arranged separately.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">What is an Egg?</summary>
+						<p class="faq-item__answer">An Egg in Pterodactyl is an application startup template. A suitable template is needed for hosting. If you don&#39;t know which one your project needs, write to me and we&#39;ll figure it out.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">How much does hosting cost?</summary>
+						<p class="faq-item__answer">There are no fixed plans. The price depends on the project&#39;s requirements; for a small, typical application the guideline is $1.50 – 5.00 per month.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Can I rent a server for less than a month?</summary>
+						<p class="faq-item__answer">Yes. In the billing panel in Telegram you can rent from 1 day and extend the rental yourself. Orders and balance top-ups still go through me.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">How do I get panel access?</summary>
+						<p class="faq-item__answer">After the terms are agreed and payment is made, the container is prepared, and then I give you access to the panel: <a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">panel.hosted.by.rimmirk.dev</a>.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">What if I need additional resources?</summary>
+						<p class="faq-item__answer">Write to me on Telegram. We&#39;ll check whether a project with such requirements can be hosted, and discuss the cost separately.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Where is the server located?</summary>
+						<p class="faq-item__answer">Ask me about the server location directly.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">How quickly can a project be launched?</summary>
+						<p class="faq-item__answer">After the requirements are agreed and payment is made, launch usually takes a couple of minutes. The response time depends on when I see your message.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Will you help me launch my application?</summary>
+						<p class="faq-item__answer">Yes, you can ask for help with installation and setup. It&#39;s usually free, but complex tasks may require an extra fee.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Can I host a game server?</summary>
+						<p class="faq-item__answer">Possibly, but game servers require noticeably more resources and cost more. First, we need to discuss the specific project.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">Which projects can&#39;t be hosted?</summary>
+						<p class="faq-item__answer">Spam, phishing, malware, <strong>casinos</strong>, illegal projects, and anything in a gray area. The source code is checked with special software. Questionable cases are discussed before ordering.</p>
+					</details>
+				
+					<details class="faq-item">
+						<summary class="faq-item__question">How can I contact you?</summary>
+						<p class="faq-item__answer">Write to me on Telegram: <a href="https://t.me/RimMirK" rel="noopener noreferrer" target="_blank">@RimMirK</a>. The language doesn&#39;t matter.</p>
+					</details>
+				
+			</div>
+		</div>
+	</div>
+</section>
+
+
+	</main>
+	<footer class="site-footer">
+	<div class="page-container site-footer__inner">
+		<span>Hosted by RimMirK. All rights reserved.</span>
+		<a href="https://panel.hosted.by.rimmirk.dev" rel="noopener" target="_blank">Pterodactyl client panel</a>
+		
+			<span
+				>Payment partner in Russia:
+				<a href="https://t.me/MRanuke" rel="noopener noreferrer" target="_blank"
+					>@MRanuke</a
+				></span
+			>
+		
+		
+			<span
+				>Website development:
+				<a href="https://t.me/kingoffdarkness" rel="noopener" target="_blank"
+					>KingOffDarkness</a
+				></span
+			>
+		
+		<span
+			>Open source:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site" rel="noopener noreferrer" target="_blank">GitHub</a></span
+		>
+		<span
+			>License:
+			<a href="https://github.com/Hosted-by-RimMirK-dev/hosted-site/blob/main/LICENSE" rel="noopener noreferrer" target="_blank"
+				>GNU GPL-3.0</a
+			></span
+		>
+	</div>
+</footer>
+
+	<script id="price-data" type="application/json">{"base":"USD","apiUrl":"https://open.er-api.com/v6/latest/{base}","refreshHours":6,"needed":["UAH","RUB","KZT","UZS"],"prices":{"monthlyFromCents":150,"monthlyToCents":500,"rimtubDailyCents":5,"rimtubExtraAccountDailyCents":1},"currencies":{"USD":{"symbol":"$","position":"before","decimals":2,"roundTo":0.01,"space":false},"UAH":{"symbol":"грн","position":"after","decimals":0,"roundTo":10,"space":true},"RUB":{"symbol":"руб.","position":"after","decimals":0,"roundTo":5,"space":true},"KZT":{"symbol":"₸","position":"after","decimals":0,"roundTo":10,"space":true},"UZS":{"symbol":"soʻm","position":"after","decimals":0,"roundTo":1000,"space":true}},"rates":{"USD":1,"UAH":45.057937,"RUB":82.142513,"KZT":458.0581,"UZS":11987.812365},"lang":"en","symbolsByLanguage":{"en":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"},"uz":{"UAH":"UAH","RUB":"RUB","KZT":"KZT"}}}</script>
+	<script src="/js/main.js" type="module"></script>
+</body>
+
+</html>
