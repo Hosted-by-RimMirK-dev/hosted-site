@@ -5,9 +5,15 @@ on:
   push:
     branches:
       - main
+  schedule:
+    - cron: '17 1 * * *'
 
 permissions:
   contents: write
+
+concurrency:
+  group: hosted-site-deploy
+  cancel-in-progress: false
 
 env:
   PTERO_API_URL: ${{ secrets.PTERO_API_URL }}
@@ -17,35 +23,41 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
-
       - name: Install dependencies
         run: npm ci
-
+      - name: Update exchange rates
+        run: npm run rates
       - name: Build
         run: npm run build
-
-      - name: Deploy to build branch
+      - name: Check
+        run: npm run check
+      - name: Publish build branch
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: build
-          force_orphan: true
-
-      - name: Restart Pterodactyl server
+      - name: Restart production server
         run: |
-          curl --fail-with-body -X POST "$PTERO_API_URL/api/client/servers/$PTERO_SERVER_ID/power" \
+          curl --fail-with-body --retry 3 -X POST "$PTERO_API_URL/api/client/servers/7c90e626/power" \
             -H "Authorization: Bearer $PTERO_API_KEY" \
             -H "Accept: application/vnd.pterodactyl.v1+json" \
             -H "Content-Type: application/json" \
             -d '{"signal":"restart"}'
+      - name: Restart existing Pterodactyl server
+        run: |
+          if [ "$PTERO_SERVER_ID" != "7c90e626" ]; then
+            curl --fail-with-body --retry 3 -X POST "$PTERO_API_URL/api/client/servers/$PTERO_SERVER_ID/power" \
+              -H "Authorization: Bearer $PTERO_API_KEY" \
+              -H "Accept: application/vnd.pterodactyl.v1+json" \
+              -H "Content-Type: application/json" \
+              -d '{"signal":"restart"}'
+          fi
