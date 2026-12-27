@@ -45,19 +45,10 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: build
-      - name: Restart production server
+      - name: Restart Pterodactyl server
         run: |
-          curl --fail-with-body --retry 3 -X POST "$PTERO_API_URL/api/client/servers/7c90e626/power" \
+          curl --fail-with-body --retry 3 -X POST "$PTERO_API_URL/api/client/servers/$PTERO_SERVER_ID/power" \
             -H "Authorization: Bearer $PTERO_API_KEY" \
             -H "Accept: application/vnd.pterodactyl.v1+json" \
             -H "Content-Type: application/json" \
             -d '{"signal":"restart"}'
-      - name: Restart existing Pterodactyl server
-        run: |
-          if [ "$PTERO_SERVER_ID" != "7c90e626" ]; then
-            curl --fail-with-body --retry 3 -X POST "$PTERO_API_URL/api/client/servers/$PTERO_SERVER_ID/power" \
-              -H "Authorization: Bearer $PTERO_API_KEY" \
-              -H "Accept: application/vnd.pterodactyl.v1+json" \
-              -H "Content-Type: application/json" \
-              -d '{"signal":"restart"}'
-          fi
