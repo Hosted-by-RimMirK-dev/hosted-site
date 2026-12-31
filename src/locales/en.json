@@ -476,7 +476,7 @@
 				},
 				{
 					"id": "rimtub-included-2",
-					"text": "300 MB RAM and 300 MB disk space"
+					"text": "256 MB RAM and 256 MB disk space"
 				},
 				{
 					"id": "rimtub-included-3",
@@ -545,7 +545,7 @@
 				{
 					"id": "rimtub-q4",
 					"question": "How many resources are included?",
-					"answer": "By default, 300 MB RAM and 300 MB disk. That is enough for several accounts; if you need more, we will discuss it separately."
+					"answer": "By default, 256 MB RAM and 256 MB disk. That is enough for several accounts; if you need more, we will discuss it separately."
 				},
 				{
 					"id": "rimtub-q5",
