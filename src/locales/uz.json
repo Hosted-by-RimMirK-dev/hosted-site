@@ -481,7 +481,7 @@
 				},
 				{
 					"id": "rimtub-included-2",
-					"text": "300 MB RAM va 300 MB disk maydoni"
+					"text": "256 MB RAM va 256 MB disk maydoni"
 				},
 				{
 					"id": "rimtub-included-3",
@@ -550,7 +550,7 @@
 				{
 					"id": "rimtub-q4",
 					"question": "Qancha resurs ajratiladi?",
-					"answer": "Asosan — 300 MB RAM va 300 MB disk. Bu bir nechta akkauntga yetadi; ko'proq kerak bo'lsa, alohida muhokama qilamiz."
+					"answer": "Asosan — 256 MB RAM va 256 MB disk. Bu bir nechta akkauntga yetadi; ko'proq kerak bo'lsa, alohida muhokama qilamiz."
 				},
 				{
 					"id": "rimtub-q5",
